@@ -1,0 +1,194 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Internet of Things/INF60271
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Suprapto M.T., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini memberikan pengenalan tentang konsep, teknologi, dan aplikasi Internet of Things (IoT). Mahasiswa akan mempelajari arsitektur, protokol, dan
+pertimbangan keamanan dasar dari sistem IoT. Mereka juga akan menjelajahi berbagai perangkat IoT, jaringan sensor, analisis data, dan integrasi cloud. Latihan
+praktis dan proyek juga akan disertakan untuk memperkuat konsep teoritis.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar Internet of Things, arsitektur sistem IoT,
+dan protokol komunikasi yang digunakan.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+2
+Mahasiswa mampu merancang sistem IoT yang melibatkan sensor, aktuator, dan
+perangkat komunikasi sesuai kebutuhan aplikasi.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+3
+Mahasiswa mampu mengimplementasikan dan mengintegrasikan perangkat keras dan
+perangkat lunak dalam sistem IoT menggunakan platform yang relevan.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+4
+Mahasiswa mampu menguji, menganalisis, dan mengevaluasi performa serta
+keamanan sistem IoT berdasarkan standar teknis dan kebutuhan pengguna.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Pengenalan IoT
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+2 1 Arsitektur dan Komunikasi IoT
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+3 2 Perangkat dan Sensor pada IoT
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+4 1 Protokol Komunikasi
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2
+5 1 Protokol komunikasi
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+6 3
+Pengelolaan dan Analisis Data dalam
+IoT
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2
+7 3 Embedded System
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+8 3 Embedded System
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2
+9 1 Ujian Tengah Semester Kuis/Evaluasi UTS 2 x 50 menit 1, 2
+10 3 Integrasi IoT dengan Cloud
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+11 3 Pengembangan Aplikasi Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1, 2
+12 3 Pengembangan Aplikasi Tugas/Kerja Mandiri Tugas 2 x 50 menit 1, 2
+13 3 Aplikasi dan Studi Kasus IoT
+1. Ceramah
+2. Diskusi
+Studi Kasus 2 x 50 menit 1, 2
+14 3 Aplikasi dan Studi Kasus IoT
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50 menit 1, 2
+15 4 Implikasi Etika, Hukum, dan Sosial
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2
+16 4 UJIAN AKHIR SEMESTER
+1. Tugas/Kerja Mandiri
+2. Kuis/Evaluasi
+UAS 2 x 50 menit 1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 1.0 1.0 1.0 2.0
+b. Kuis 5 1.2 1.2 1.2 1.4
+c. Tugas 10 2.5 2.5 2.5 2.5
+d. UTS 10 2.5 2.5 2.5 2.5
+e. UAS 20 5.0 5.0 5.0 5.0
+2. Partisipatif
+a. Studi Kasus 50 12.0 12.0 12.0 14.0
+b. Team Based Project 0
+TOTAL 100 24.2 24.2 24.2 27.4
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60271-Internet of Things (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 3 700
+3 Demonstrasi 3 560
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 12 1200
+7 Diskusi 12 2720
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 2 380
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5560 menit
+Total dalam Jam 92.67 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Shyam S. Chakraborty, "Internet of Things (IoT): Applications, Challenges, and Opportunities", CRC Press, 2020.
+1.
+Janakiraman G., K. Venkatachalam, and Lakshmi G., "Internet of Things: Challenges and Opportunities", Springer, 2020.
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Suprapto M.T., Ph.D.
+NIP: 197507102005011002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60271-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

@@ -1,0 +1,369 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Interaksi Manusia Komputer/INF60242
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu :
+1. Dr. Sigit Pambudi S.Pd., M.Eng.
+2. Dr. Ratna Wardani M.T.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membahas konsep, prinsip, dan teknik dalam merancang antarmuka pengguna yang efektif dan efisien melalui pemahaman perilaku manusia
+dalam berinteraksi dengan komputer. Mahasiswa akan mempelajari user-centered design, usability, heuristic evaluation, serta teknik prototyping dan user testing.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu memahami konsep dasar interaksi manusia dan komputer
+serta prinsip-prinsip desain antarmuka pengguna dalam pengembangan sistem
+informasi.
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang
+konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menerapkan metode user research untuk memperoleh
+kebutuhan pengguna serta menyusun persona dan skenario interaksi.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang
+dimiliki untuk mengambil keputusan yang tepat dalam menyelesaikan
+suatu permasalahan pekerjaan.
+3
+Mahasiswa mampu menganalisis kebutuhan pengguna dan merancang
+prototipe antarmuka interaktif dengan mempertimbangkan prinsip desain,
+usability, dan aksesibilitas.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+4
+Mahasiswa mampu menganalisis kualitas antarmuka dengan melakukan
+evaluasi usability menggunakan metode heuristik dan pengujian pengguna.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia,
+atau jaringan komputer.
+5
+Mahasiswa mampu menyusun laporan dan mempresentasikan hasil rancangan
+antarmuka secara sistematis dan profesional.
+Lulusan mampu menunjukkan keterampilan komunikasi yang efektif
+dengan pemangku kepentingan.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengantar Interaksi
+Manusia Komputer
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Mahasiswa memahami peran
+IMK dalam pengembangan
+sistem dan keterkaitannya
+dengan perilaku pengguna.
+Kemampuan menjelaskan
+konsep dasar IMK secara
+lisan/tertulis.
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+2 1
+Model Interaksi
+Manusia-Komputer
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Mahasiswa mampu
+menjelaskan berbagai model
+interaksi dan menerapkannya
+dalam analisis interaksi.
+Kecermatan menguraikan
+model interaksi dan
+contohnya.
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 3
+3 1
+Prinsip Desain
+Antarmuka Pengguna
+1. Ceramah
+2. Membaca
+Referensi
+Mahasiswa mampu
+mengidentifikasi dan
+menerapkan prinsip desain
+dalam antarmuka.
+Ketepatan mengidentifikasi
+prinsip pada contoh
+antarmuka.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3, 4
+4 1
+Faktor Manusia dalam
+Desain
+1. Ceramah
+2. Diskusi
+Mahasiswa memahami
+keterbatasan dan kekuatan
+manusia dalam interaksi
+dengan komputer.
+Kemampuan menganalisis
+desain berdasar faktor
+manusia.
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+5 2
+User-Centered Design
+(UCD)
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Mahasiswa memahami
+filosofi dan langkah UCD
+dalam pengembangan
+sistem.
+Kemampuan menjelaskan
+UCD dan langkah-
+langkahnya.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2, 5
+6 2 Metode User Research
+1. Ceramah
+2. Diskusi
+Mahasiswa mampu memilih
+dan menerapkan metode riset
+pengguna.
+Ketepatan memilih metode
+sesuai konteks.
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2
+7 2
+Persona dan Skenario
+Interaksi
+1. Ceramah
+2. Demonstrasi
+3. Tugas/Kerja
+Mandiri
+Mahasiswa dapat membuat
+persona dan skenario
+interaksi yang representatif.
+Kualitas persona dan
+skenario yang dibuat.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2, 5
+8 1, 2
+Ujian Tengah
+Semester
+Kuis/Evaluasi
+Mahasiswa mengerjakan soal
+ujian secara tertulis.
+Ketepatan dan
+kelengkapan jawaban.
+UTS
+2 x 50
+menit
+1, 2, 3, 4,
+5
+9 3
+Analisis Kebutuhan
+Pengguna
+1. Ceramah
+2. Diskusi
+Mahasiswa mampu
+menyusun daftar kebutuhan
+pengguna yang terstruktur.
+Kelengkapan dan relevansi
+kebutuhan yang
+diidentifikasi.
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2
+10 3
+Wireframe dan Low-
+Fidelity Prototyping
+1. Ceramah
+2. Diskusi
+Mahasiswa mampu membuat
+wireframe awal antarmuka.
+Kesesuaian wireframe
+dengan kebutuhan
+pengguna.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+4, 5
+11 3
+Prinsip Usability dan
+Aksesibilitas
+1. Ceramah
+2. Diskusi
+Mahasiswa mampu
+mengidentifikasi perbaikan
+desain untuk meningkatkan
+usability.
+Ketepatan analisis usability
+dan aksesibilitas.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2, 4
+12 4 Heuristic Evaluation
+1. Ceramah
+2. Diskusi
+Mahasiswa dapat melakukan
+evaluasi heuristik pada
+antarmuka.
+Kelengkapan hasil evaluasi
+dan rekomendasi
+perbaikan.
+Kehadiran/Keaktifan
+2 x 50
+menit
+4
+13 4 User Testing
+1. Ceramah
+2. Demonstrasi
+Mahasiswa mampu
+merancang dan
+melaksanakan pengujian
+pengguna.
+Kualitas rencana dan
+pelaksanaan user testing.
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 2
+14 5
+Pelaporan dan
+Presentasi Rancangan
+Antarmuka
+1. Ceramah
+2. Demonstrasi
+Mahasiswa mampu
+menyusun laporan yang
+sistematis dan
+mempresentasikan dengan
+efektif.
+Kelengkapan laporan dan
+kualitas presentasi.
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+2, 5
+15 1, 5
+Etika dan Tren Terkini
+dalam IMK
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Mahasiswa memahami
+tantangan etis dan tren
+teknologi dalam IMK.
+Kemampuan menganalisis
+tren dan isu etis.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2, 3
+16
+1, 2, 3,
+4, 5
+Ujian Akhir Semester Kuis/Evaluasi
+Mahasiswa mengerjakan
+ujian akhir tertulis mencakup
+seluruh materi.
+Ketepatan dan
+kelengkapan jawaban.
+UAS
+2 x 50
+menit
+1, 2, 3, 4,
+5
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 0
+c. Tugas 20
+d. UTS 10
+e. UAS 10
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60242-Interaksi Manusia Komputer (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 1 136
+3 Demonstrasi 3 536
+4 Membaca Referensi 5 572
+5 Term Paper 0 0
+6 Ceramah 14 2116
+7 Diskusi 10 1344
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 2 672
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5376 menit
+Total dalam Jam 89.6 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Dix, A., Finlay, J., Abowd, G., & Beale, R. (2004). Human-Computer Interaction (3rd ed.). Pearson.
+1.
+Preece, J., Rogers, Y., & Sharp, H. (2015). Interaction Design: Beyond Human-Computer Interaction (4th ed.). Wiley.
+2.
+Norman, D. A. (2013). The Design of Everyday Things (Revised ed.). Basic Books.
+3.
+Shneiderman, B., & Plaisant, C. (2010). Designing the User Interface (5th ed.). Addison-Wesley.
+4.
+Cooper, A., Reimann, R., & Cronin, D. (2007). About Face 3: The Essentials of Interaction Design. Wiley.
+5.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Sigit Pambudi S.Pd., M.Eng.
+NIP: 198902152023211011
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60242-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

@@ -1,0 +1,451 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Pemrograman 2/INF60210
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Drs. Totok Sukardiyono M.T.,
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata Kuliah Praktik Pemrograman 2 sebagai pendamping dari mata kuliah Pemrograman 2, praktikum ini memberikan pengalaman langsung dalam
+mengimplementasikan konsep-konsep OOP ke dalam program-program fungsional yang lebih kompleks. Mahasiswa akan membangun aplikasi yang menerapkan
+pewarisan, polimorfisme, antarmuka, grafis AWT, SWING, JavaFX, dan pengelolaan file teks (membuat, membaca, dan mengedit file txt). Dengan pendekatan
+praktik mingguan, debugging terbimbing, dan evaluasi proyek mini, mata kuliah ini memperkuat keterampilan teknis dan ketelitian dalam pengembangan program.
+, Praktikum ini juga menekankan kerja individu dan ketekunan dalam menyelesaikan masalah nyata.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu merancang dan mengimplementasikan solusi berorientasi objek dengan
+mendefinisikan class, object, method, dan encapsulation untuk memodelkan entitas dunia nyata.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menerapkan konsep pewarisan (inheritance), polimorfisme, dan antarmuka
+(interface) untuk membangun hierarki kelas yang logis, fleksibel, dan dapat diperluas (extensible).
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu menganalisis dan memanfaatkan berbagai struktur data dinamis dari Java
+Collections Framework (seperti ArrayList, LinkedList, Set, Map) untuk mengelola data secara
+efisien sesuai kebutuhan.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+4
+Mahasiswa mampu mengimplementasikan dan menganalisis algoritma fundamental, termasuk
+teknik rekursi, serta algoritma pencarian (searching) dan pengurutan (sorting) untuk mengolah
+data dalam suatu koleksi.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Kontrak Kuliah dan Memahami
+lingkungan praktikum Java dan
+review OOP (JDK, IDE, struktur
+program Java, review konsep
+OOP, class dan object)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Membaca Referensi
+Instalasi IDE dan
+menjalankan
+program Java
+Program dapat
+dikompilasi dan
+dijalankan
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 5, 9,
+10
+2 1
+Membuat class, object dan
+Constructor (Class, Object, dan
+Constructor)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Membaca Referensi
+Membuat class,
+object, dan
+constructor
+Class, object dan
+constructor
+berfungsi sesuai
+desain
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4, 8,
+9, 10
+3 1
+Menerapkan encapsulation
+(Access Modifier, Getter, dan
+Setter)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Membaca Referensi
+Membuat class
+terenkapsulasi
+(Membuat sistem
+data pegawai)
+Penggunaan
+modifier tepat dan
+Encapsulation
+diterapkan dengan
+benar
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4, 8,
+9, 10
+4 1
+Mengembangkan relasi antar
+objek (Association dan
+Aggregation)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Membaca Referensi
+Membuat sistem
+akademik sederhana
+Relasi class sesuai
+kebutuhan
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4, 8,
+9, 10
+5 2
+Mengimplementasikan
+inheritance (Superclass dan
+Subclass)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Membaca Referensi
+Membuat hierarki
+pewarisan
+(kendaraan)
+Pewarisan berjalan
+benar
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4, 8,
+9, 10
+6 2
+Mengimplementasikan
+polymorphism (Overriding dan
+Dynamic Binding)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja Mandiri
+5. Membaca Referensi
+Membuat
+polymorphism
+(sistem pembayaran)
+Polymorphism
+berjalan baik
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4, 8,
+9, 10
+7 2
+Mengimplementasikan interface
+dan Abstract Class (Interface
+dan Abstract Class)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja Mandiri
+5. Membaca Referensi
+Membuat Interface
+dan hierarki abstract
+class (sistem
+perangkat elektronik)
+Interface dan
+desain abstract
+class digunakan
+tepa
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4, 8,
+9, 10
+8 1, 2
+Ujian Tengah Semester (UTS)
+Evaluasi OOP
+1. Tugas/Kerja Mandiri
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Menyelesaiakan Soal
+Praktik tentang OOP
+Program sesuai
+spesifikasi
+1. Kehadiran/Keaktifan
+2. UTS
+2 x 50
+menit
+1, 2, 3, 4, 8,
+9, 10
+9 3
+Membuat GUI menggunakan
+AWT (Frame, Label, TextField,
+Button)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Membaca Referensi
+Membuat form (input
+data)
+GUI AWT berjalan
+baik
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 2, 3, 4, 8,
+9, 10
+10 3
+Mengelola tata letak GUI
+(FlowLayout, BorderLayout,
+GridLayout)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Membaca Referensi
+Mendesain form
+transaksi
+Layout sesuai
+rancangan
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4, 8,
+9, 10
+11 3
+Membuat GUI menggunakan
+Swing (JFrame, JPanel, JLabel,
+JTextField, JButton)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Membaca Referensi
+Membuat aplikasi
+biodata
+GUI SWING
+berjalan baik
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4, 8,
+9, 10
+12 3
+Mengimplementasikan event
+handling (ActionListener,
+MouseListener, KeyListener)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Membaca Referensi
+Membuat kalkulator
+GUI
+Event berjalan
+sesuai fungsi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 2, 3, 4, 5,
+6, 7
+13 3
+Menggunakan Collection
+Framework (ArrayList,
+LinkedList, HashSet)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Membaca Referensi
+Membuat aplikasi
+inventori
+Data tersimpan
+dan dikelola
+dengan benar
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 2, 3, 4, 5,
+8, 9, 10
+14 4
+Menggunakan Map, Searching
+dan Sorting (HashMap,
+Collections.sort(), Comparator)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Membaca Referensi
+Membuat fitur
+pencarian dan
+pengurutan
+Searching dan
+sorting berjalan
+benar
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 2, 3, 4, 5,
+8, 9, 10
+15 4
+JavaFX dan File Handling
+(JavaFX, Stage, Scene,
+FileReader, FileWriter,
+BufferedReader, BufferedWriter)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja Mandiri
+5. Membaca Referensi
+Membuat aplikasi
+CRUD dengan file txt
+Program dapat
+membaca dan
+menulis file txt
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 2, 3, 4, 5,
+6, 7, 8, 9, 10
+16
+1, 2, 3,
+4
+UAS (Integrasi seluruh konsep)
+1. Tugas/Kerja Mandiri
+2. Membaca Referensi
+Membangun aplikasi
+Akurasi & kinerja
+aplikasi
+1. Kehadiran/Keaktifan
+2. UAS
+2 x 50
+menit
+1, 2, 3, 4, 5,
+6, 7, 8, 9, 10
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 10 2.5 2.5 2.5 2.5
+b. Kuis 0
+c. Tugas 15 3.5 4.5 3.5 3.5
+d. UTS 10 5.0 5.0
+e. UAS 15 2.0 3.0 4.0 6.0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50 12.0 10.0 15.0 13.0
+TOTAL 100 25 25 25 25
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60210-Praktik Pemrograman 2 (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 11 1100
+2 Tugas/Kerja Mandiri 13 1430
+3 Demonstrasi 14 320
+4 Membaca Referensi 16 1350
+5 Term Paper 0 0
+6 Ceramah 14 840
+7 Diskusi 14 290
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 30
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5360 menit
+Total dalam Jam 89.33 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+https://besmart.uny.ac.id/v2/course/view.php?id=8979
+1.
+Liang, D.Y. (Pearson, 2019). Introduction to Java Programming and Data Structures, Comprehensive Version, Eleventh Edition, Global Edition. New York:
+2.
+Pearson
+Herbert Schildt, Java: The Complete Reference, McGraw-Hill Education, 11th Edition, 2019
+3.
+Cay S. Horstmann, Core Java Volume II: Advanced Features, Pearson Education, 11th Edition, 2019
+4.
+Oracle Corporation, Java SE Documentation, Oracle Press, versi terbaru. https://www.oracle.com/java/technologies/javase-documentation.html dan
+5.
+https://docs.oracle.com/en/java/javase/
+OpenJFX Community, JavaFX Documentation, 2020. https://www.oracle.com/java/technologies/javase/javafx-docs.html
+6.
+tutorialspoint (2025). JavaFX Tutorial. https://www.tutorialspoint.com/javafx/index.htm
+7.
+geeksforgeeks (2025). Java Tutorial. https://www.geeksforgeeks.org/java/java/
+8.
+educba (2025). Java Tutorial. https://www.educba.com/software-development/software-development-tutorials/java-tutorial/
+9.
+w3schools (2025) Java Tutorial. https://www.w3schools.com/java/
+10.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Drs. Totok Sukardiyono M.T.,
+NIP: 196709301993031005
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60210-2025-2-I.1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

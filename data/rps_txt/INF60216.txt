@@ -1,0 +1,259 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Pemrograman Web/INF60216
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Adi Dewanto S.T., M.Kom.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+MK Pemrograman Web, memiliki bobot 2 sks, membahas konsep dasar mengenai internet, web, dan protocol, serta teknologi client-side seperti HTML, CSS,
+JavaScript dan teknologi server-side seperti PHP yang digunakan dalam pembuatan aplikasi web, baik web statis maupun web dinamis (terhubung ke basis data
+seperti MySQL) Mata kuliah ini diajarkan melalui metode pembelajaran ceramah, diskusi, demonstrasi, praktik, dan penugasan Tujuannya mahasiswa S1
+Teknologi Informasi dapat menerangkan dan mengimplementasikan konsep serta teknologi pemrograman web dalam membuat web statis dan web dinamis
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Menjelaskan konsep dasar arsitektur client-server serta elemen-elemen
+utama dalam pengembangan web.
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang konsep
+dasar sains dan rekayasa.
+2
+Menggunakan HTML dan CSS untuk membangun antarmuka web yang
+terstruktur dan menarik.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+3
+Menerapkan JavaScript untuk menambah interaktivitas dan manipulasi
+elemen web.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang dimiliki untuk
+mengambil keputusan yang tepat dalam menyelesaikan suatu permasalahan
+pekerjaan.
+4
+Mengembangkan aplikasi web sederhana menggunakan framework
+modern berbasis praktik dan menyelesaikan proyek akhir.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Mahasiswa mampu menjelaskan pengertian
+web, pemrograman web, dan teknologinya
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1
+2 1, 2
+Mahasiswa mampu menjelaskan dan
+menerapkan tag-tag, elemen-elemen, dan
+pembuatan input form beserta tabel sederhana
+dalam HTML, javascript, dan CSS
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+Tugas
+2 x 50
+menit
+1
+3 1, 2
+Mahasiswa mampu menjelaskan dan
+menerapkan tag-tag, elemen-elemen, dan
+pembuatan input form beserta tabel sederhana
+dalam HTML, javascript, dan CSS
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+4 1, 2, 3
+Mahasiswa mampu menjelaskan dan
+menerapkan tag-tag, elemen-elemen, dan
+pembuatan input form beserta tabel sederhana
+dalam HTML, javascript, dan CSS
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+Tugas
+2 x 50
+menit
+1, 2
+5 2, 3
+Mahasiswa mampu menjelaskan dan
+menerapkan penggunaan PHP
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+6 4
+Mahasiswa mampu menjelaskan dan
+menerapkan penggunaan PHP
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3
+7 3
+Mahasiswa mampu menjelaskan dan
+menerapkan penggunaan PHP
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+Tugas
+2 x 50
+menit
+3
+8 3
+Mahasiswa mampu menjelaskan dan
+menerapkan penggunaan PHP
+Kuis/Evaluasi UTS
+2 x 50
+menit
+3
+9 3
+Mahasiswa mampu menjelaskan dan
+menerapkan penggunaan PHP
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+10 3
+Mahasiswa mampu menjelaskan dan
+menerapkan penggunaan PHP
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3
+11 3
+Mahasiswa mampu menjelaskan dan
+menerapkan penggunaan PHP
+Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3
+12 4
+Mahasiswa mampu memanfaatkan konsep
+basis data dalam pemrograman web
+Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 2, 3
+13 4
+Mahasiswa mampu memanfaatkan konsep
+basis data dalam pemrograman web
+Tugas/Kerja Mandiri Proyek
+2 x 50
+menit
+1, 2, 3
+14 4
+Mahasiswa mampu memanfaatkan konsep
+basis data dalam pemrograman web
+Tugas/Kerja Mandiri Proyek
+2 x 50
+menit
+1, 2, 3
+15 4
+Mahasiswa mampu memanfaatkan konsep
+basis data dalam pemrograman web
+Kerja Lapangan Proyek
+2 x 50
+menit
+1, 2, 3
+16
+1, 2, 3,
+4
+Mahasiswa mampu memanfaatkan konsep
+basis data dalam pemrograman web
+Kuis/Evaluasi UAS
+2 x 50
+menit
+1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 10 10.0
+b. Kuis 0
+c. Tugas 20 5.0 5.0 5.0 5.0
+d. UTS 10 5.0 5.0
+e. UAS 10 5.0 5.0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50 10.0 10.0 10.0 20.0
+TOTAL 100 30 20 20 30
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60216-Pemrograman Web (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 12 4017
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 9 900
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 1 118
+10 Kuis/Evaluasi 2 360
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5395 menit
+Total dalam Jam 89.92 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Rudyanto Arief 2011 Pemrograman Web Dinamis Menggunakan PHP dan MySQL Yogyakarta: Penerbit Andi
+1.
+Rosihan Ari 2007 CSS Tutorial
+2.
+Achmad Solichin Pemrograman Web dengan PHP dan MySQL http://achmatimnet
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Adi Dewanto S.T., M.Kom.
+NIP: 197212282005011001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60216-2025-2-J1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

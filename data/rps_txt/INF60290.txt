@@ -1,0 +1,462 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Machine Learning/INF60290
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Ir. Drs. Masduki Zakarijah M.T.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Machine Learning membahas konsep, metode, dan penerapan algoritma Machine learning untuk pengolahan data dan pengambilan keputusan
+cerdas. Mata kuliah ini menekankan kemampuan analisis data, pemodelan, evaluasi kinerja model, serta penerapan machine learning pada permasalahan nyata
+di bidang teknologi informasi. Mahasiswa mempelajari supervised learning, unsupervised learning, serta pengantar deep learning, kemampuan praksis
+pemrograman menggunakan Python dan library machine learning merupakan pendalalaman materi utama.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Menjelaskan konsep dasar dan tujuan dari machine learning (supervised, unsupervised,
+dan reinforcement learning), karakteristik data set, serta memilih algoritma machine
+learning yang sesuai berdasarkan permasalahan dan jenis data
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+2
+Mengimplementasikan algoritma supervised learning, unsupervised learning, dan
+reinforcement learning menggunakan bahasa pemrograman
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+3
+Menganalisis hasil dan keterbatasan model machine learning yang dikembangkan dalam
+konteks aplikasi
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+4
+Mengevaluasi dan tuning model machine learning menggunakan metrik evaluasi yang
+sesuai (accuracy, precision, recall, RMSE)
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Konsep Machune
+Learning
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Ceramah, Diskusi
+Menjelaskan definisi Machine
+Learning Membedakan AI,
+Machine Learning, dan Deep
+Learning. Menyebutkan
+contoh penerapan Machine
+Learning.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+2 2
+Mesin Prediksi
+(Prediksi Variabel
+tunggal)
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+-Menganalisis mesin
+prediksi variabel tunggal, -
+berdiskusi, dan -
+menerapkan regresi linear
+variabel tunggal
+-Menganalisis konsep relasi -
+Menganalisis mesin prediksi
+tunggal -menerapkan mesin
+prediksi tunggal kedalam
+kasus nyata
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+3 2
+Mesin Prediksi
+(Prediksi Variabel
+jamak)
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+-Konsep regresi linear
+variabel jamak -
+Menerapkan persamaan
+regresi jamak -
+Menginterpretasikan hasil
+prediksi model.
+.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+4 2, 3
+Project mesin
+prediksi
+1. Ceramah
+2. Diskusi
+3. Resitasi
+4. Kuis/Evaluasi
+-Menerapkan mesin prediksi
+kedalam kasus nyata
+-Mengevaluasi performa
+model.pada mesin prediksi
+1. Studi Kasus
+2. Proyek
+2 x 50
+menit
+1, 2, 3
+5 2
+Klasifikasi (Native
+Bayes)
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+-Tutorial dan Diskusi
+-Menerapkan klasifikasi N-
+Bayes
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+6 2
+Klasifikasi
+(algoritma k-
+Nearest Neighbor.)
+1. Ceramah
+2. Diskusi
+3.
+Eksperimen/Praktek
+4. Tugas/Kerja
+Mandiri
+-Menentukan nilai k yang
+sesuai. -Mengklasifikasikan
+data baru menggunakan k-
+NN.
+-Mampu menghitung nilai k -
+Mampu mngklasifikasi data
+baru
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+7 2, 3
+Artificial Neural
+Network (konsep &
+penerapannya)
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+-Mendeskrepsikan konsep
+neuron buatan -Topologi
+Jaringan Syaraf Artificial
+-tugas
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+8 2, 3
+Ragam dan
+topologi jaringan
+pada Artificial
+Neural Network
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+-Menganalisis ragam
+algoritma pembelajaran -
+Membandingkan antar
+ragam algoritma
+pembelajaran
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+9 3, 4
+Algoritma
+pembelajaran
+Perceptron
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Menganalisis algoritma
+pembelajaran perceptron
+Menerapkan algoritma
+pembelajaran perceptron
+-Mampu menganalisis
+algoritma pembelajaran
+perceptron -mampu
+meenerapkan algoritma
+pembelajaran perceptron
+dengan studi kasus neuron
+tunggal
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+10 3, 4
+Project algoritma
+Perceptron (2-
+Variabel masukan)
+menggunakan
+bahasa
+Pemrograman
+Phyton
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja
+Mandiri
+-Project ANN dengan
+neuron tunggal untuk 2
+masukan
+-mampu menerapkan ANN
+dengan neuron tunggal untuk
+2 masukan menggunakan
+bahasa Phyton
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+11 3, 4
+Project algoritma
+Perceptron (4-
+Variabel masukan)
+menggunakan
+bahasa
+Pemrograman
+Phyton
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Term Paper
+-Project ANN dengan
+neuron tunggal untuk 4
+masukan
+-Mampu menerapkan ANN
+dengan neuron tunggal untuk
+4 masukan menggunakan
+bahasa Phyton
+Proyek
+2 x 50
+menit
+1, 2, 3
+12 2, 4
+Pengantar Logika
+Fuzzy
+1. Ceramah
+2. Resitasi
+3. Term Paper
+-Mendeskripsikan logika
+fuzzy, -basis aturan fuzzy, -
+Fuzzifikasi dan defuzzifikasi
+-mesin penarik kesimpulan
+fuzzy
+-Mampu menjelaskan
+kembali tentang konsep
+logka fuzzy.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+13 3, 4
+Convolutional
+Neural Network
+(CNN): Konsep
+Dasar dan
+Arsitektur
+1. Ceramah
+2. Diskusi
+3. Resitasi
+4. Membaca
+Referensi
+-Struktur dasar CNN -
+Convolution Operation -
+Pooling Layer
+-Menjelaskan fungsi
+Convolution Layer. -
+Menganalisis fungsi Pooling
+Layer. -Mengidentifikasi
+komponen CNN. -
+Menganalisis keunggulan
+CNN dibanding ANN.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+14 4
+Penerapan CNN
+untuk Klasifikasi
+Citra
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+-Dataset Citra -Penerapan
+CNN sederhana -Evaluasi
+Model
+-Menggunakan dataset citra
+sederhana. -Menjalankan
+model CNN menggunakan
+Python. -Mengamati proses
+training dan evaluasi model. -
+Menginterpretasikan hasil
+klasifikasi.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+15
+1, 2, 3,
+4
+Project Akhir
+Machine learning
+1.
+Eksperimen/Praktek
+2. Tugas/Kerja
+Mandiri
+3. Term Paper
+-Proyek penggunaan
+Machine Learning dalam
+kehidupan sehari-hari
+-Mampu menerapkan salah
+satu bagian dalam bahaasan
+machine learning untuk
+diselesaikan mulai dari
+identifikasi masalah sampai
+dengan luaran yang
+dihasilkan dan diakhiri
+dengan presentasi.
+Proyek
+2 x 50
+menit
+1, 2, 3
+16
+1, 2, 3,
+4
+Project Akhir
+Machine learning &
+Presentasi
+1.
+Eksperimen/Praktek
+2. Tugas/Kerja
+Mandiri
+3. Term Paper
+-Penyelesaian proyek
+pekan yang lalu -Presentasi
+Hasil
+-Penilaian akhir
+1.
+Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 10 1.0 3.0 3.0 3.0
+b. Kuis 0
+c. Tugas 10 1.0 3.0 2.0 4.0
+d. UTS 10 1.0 3.0 3.0 3.0
+e. UAS 20 2.0 6.0 6.0 6.0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50 5.0 15.0 15.0 15.0
+TOTAL 100 10 30 29 31
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60290-Machine Learning (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 3 480
+2 Tugas/Kerja Mandiri 12 2040
+3 Demonstrasi 1 60
+4 Membaca Referensi 6 660
+5 Term Paper 4 478
+6 Ceramah 13 900
+7 Diskusi 13 420
+8 Resitasi 3 300
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 120
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5458 menit
+Total dalam Jam 90.97 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Silin Chen, dkk., 2023, Deep Learning and Machine Learning - Python Data Structures and Mathematics Fundamental: From Theory. to Practice
+1.
+ASTON ZHANG, ZACHARY C. LIPTON, MU LI, AND ALEXANDER J. SMOLA .2020., Dive into Deep Learning.
+2.
+Aquib Javed Khan, et.all., 2023., Learning: Machine Learning., free e-book, stack overflow contributor.
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Ir. Drs. Masduki Zakarijah M.T.
+NIP: 196409171989011001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60290-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

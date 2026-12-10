@@ -1,0 +1,267 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Administrasi Jaringan/INF60252
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Teguh Puji Widianto S.Kom., M.Cs.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membahas konsep, teknik, dan praktik dalam mengelola dan mengadministrasikan jaringan komputer berbasis sistem operasi jaringan (Windows
+Server dan Linux Server). Mahasiswa akan mempelajari bagaimana melakukan instalasi, konfigurasi, pengelolaan sumber daya jaringan, keamanan jaringan,
+serta monitoring dan troubleshooting. Fokus utama mata kuliah ini adalah penguasaan keterampilan administratif untuk mendukung operasional jaringan yang
+andal, aman, dan efisien di lingkungan pendidikan maupun industri.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Memahami ruang lingkup tugas seorang administrator jaringan komputer
+secara global dan mampu merencanakan sistim jaringan
+Lulusan mampu menunjukkan ketaatannya kepada Tuhan Yang Maha Esa
+dalam melaksanakan tanggung jawabnya, berperan sebagai warga negara
+yang bangga dan cinta tanah air, sehat jasmani dan rohani.
+2
+Mahasiswa mampu mengimplementasikan sistem monitoring, keamanan
+dasar jaringan (firewall, user access control), dan melakukan
+troubleshooting terhadap permasalahan jaringan.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+3
+Mahasiswa mampu mengimplementasikan sistem monitoring, keamanan
+dasar jaringan (firewall, user access control), dan melakukan
+troubleshooting terhadap permasalahan jaringan.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+4
+Mahasiswa mampu melakukan strategi pemulihan jaringan dan data
+dalam menghadapi gangguan kritis
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar
+Indikator
+Penilaian
+Teknik
+Penilaian
+Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengantar Virtualisasi &
+Pengenalan Proxmox VE
+Demonstrasi
+Demo konsep virtualisasi, instalasi
+Proxmox di server/laptop, eksplorasi GUI
+Proxmox
+Proyek
+2 x 50
+menit
+1, 2
+2 1
+Instalasi Proxmox VE &
+Manajemen Storage
+Demonstrasi
+Instalasi Proxmox, konfigurasi jaringan
+bridge, menambah storage (LVM,
+Directory, NFS)
+Proyek
+2 x 50
+menit
+1, 2
+3 2 Pembuatan Virtual Machine (VM) Demonstrasi
+Membuat VM Linux/Windows, konfigurasi
+CPU, RAM, disk, jaringan
+Proyek
+2 x 50
+menit
+1, 2
+4 2
+Pembuatan Container (LXC) &
+Perbandingan VM vs LXC
+Demonstrasi
+Deploy LXC, uji performa, penggunaan
+template, konfigurasi jaringan LXC
+Proyek
+2 x 50
+menit
+1, 2
+5 3
+Instalasi Linux Server pada
+Proxmox
+Demonstrasi
+Install Ubuntu Server/AlmaLinux,
+manajemen user, update package
+Proyek
+2 x 50
+menit
+1, 2
+6 3
+Konfigurasi Layanan SSH, FTP,
+dan Firewall Linux
+Demonstrasi
+Setup SSH hardening, FTP server,
+firewall UFW/iptables
+Proyek
+2 x 50
+menit
+1, 2
+7 3
+Konfigurasi DNS Server (Bind9 /
+dnsmasq)
+Demonstrasi
+Membuat DNS master, zona forward,
+zona reverse, testing nslookup
+Proyek
+2 x 50
+menit
+1, 2
+8 3
+Implementasi pembuatan VM
+dan konfigurasi layanan dasar
+Kuis/Evaluasi Ujian individu di lab UTS
+2 x 50
+menit
+1, 2
+9 3
+Konfigurasi DHCP Server (ISC-
+DHCP / dnsmasq)
+Demonstrasi
+Setup DHCP pool, static lease, pengujian
+dinamis di jaringan virtual
+Proyek
+2 x 50
+menit
+1, 2
+10 3
+Konfigurasi Web Server
+(Apache/Nginx)
+Demonstrasi
+Deploy website, virtual host, testing
+HTTP/HTTPS
+Proyek
+2 x 50
+menit
+1, 2
+11 3
+Routing dan VLAN Virtual di
+Proxmox
+Demonstrasi
+Routing antar VM, VLAN tag pada Linux
+Bridge, simulasi jaringan multi-subnet
+Proyek
+2 x 50
+menit
+1, 2
+12 4
+Monitoring Sistem (Proxmox
+Metrics, Zabbix, Grafana)**
+Demonstrasi
+Setup agent, monitoring VM resource,
+dashboard
+Proyek
+2 x 50
+menit
+1, 2
+13 4
+Snapshot, Backup, Restore, dan
+Clone pada Proxmox
+Demonstrasi
+Full backup, incremental backup, clone
+VM, simulasi failure
+Proyek
+2 x 50
+menit
+1, 2
+14 4
+High Availability Cluster
+(Optional jika ada banyak node)
+Demonstrasi
+Membuat cluster Proxmox, failover,
+migrasi VM (live migration)
+Proyek
+2 x 50
+menit
+1, 2
+15 4
+Troubleshooting Jaringan dan
+VM
+Demonstrasi
+Analisis log, network debugging (ping,
+traceroute, tcpdump)
+Proyek
+2 x 50
+menit
+1, 2
+16 3, 4
+Membangun Sistem Jaringan
+Lengkap di Proxmox
+Kuis/Evaluasi
+Ujian: membangun layanan (DNS +
+DHCP + Web + SSH) dalam topologi
+virtual
+UAS
+2 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 0
+c. Tugas 40
+d. UTS 0
+e. UAS 0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60252-Praktik Administrasi Jaringan (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 14 5040
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 0 0
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 2 560
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5600 menit
+Total dalam Jam 93.33 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Nemeth E, Snyder G, Hein T, Whaley B. UNIX and Linux System Administration Handbook. 5th ed. Upper Saddle River: Addison-Wesley; 2017.
+1.
+Lammle T. CompTIA Network+ Study Guide: Exam N10-008. Hoboken: Wiley; 2022.
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Teguh Puji Widianto S.Kom., M.Cs.
+NIP: 1198711292023091081
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60252-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

@@ -1,0 +1,389 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Teknologi Hijau/TEK60203
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Ir. Drs. Eko Marpanaji M.T., IPU, ASEAN Eng.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+mata kuliah yang dirancang untuk mengintegrasikan prinsip-prinsip keberlanjutan dan perlindungan lingkungan ke dalam praktik dan pengembangan teknologi
+informasi. Tujuan utamanya adalah membekali mahasiswa dengan pengetahuan dan keterampilan untuk merancang, mengembangkan, dan mengelola sistem TI
+yang efisien secara energi dan ramah lingkungan. Mata kuliah ini membahas berbagai aspek teknologi hijau (green technology) dalam konteks bidang Teknologi
+Informasi. Mahasiswa akan mempelajari bagaimana industri TI, dari pusat data hingga perangkat keras pengguna, memiliki dampak signifikan terhadap
+lingkungan dan bagaimana dampak tersebut dapat dikurangi.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar teknologi hijau dan prinsip
+keberlanjutan dalam pengembangan teknologi informasi.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+2
+Mahasiswa mampu mengidentifikasi dampak lingkungan dari produk dan proses
+teknologi serta strategi mitigasinya.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+3
+Mahasiswa mampu menerapkan pendekatan ramah lingkungan dalam
+perancangan dan implementasi sistem teknologi informasi.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+4
+Mahasiswa mampu menunjukkan sikap peduli lingkungan dan tanggung jawab
+sosial dalam praktik profesional di bidang teknologi informasi.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1, 4
+Pengantar Teknologi
+Hijau
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Memahami konsep dasar dan
+pentingnya Teknologi Hijau dalam
+konteks global.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+2 1, 2
+Prinsip dan Praktik
+Teknologi Hijau
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+Menjelajahi prinsip-prinsip dasar dan
+praktik terbaik dalam Teknologi Hijau
+Mahasiswa
+diberikan soap
+terkait dengan
+prinsip-prinsip
+dasar
+Teknologi
+Hijau.
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+3 1, 2
+Desain Hijau untuk
+Sistem Teknologi
+Informasi
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+Memahami desain hijau dalam
+pengembangan sistem IT.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+4 1, 2, 3
+Penggunaan dan
+Pembuangan IT yang
+Ramah Lingkungan
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Kuis/Evaluasi
+Strategi penggunaan IT yang ramah
+lingkungan dan praktik pembuangan
+perangkat IT yang bertanggung
+jawab.
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2, 3
+5 1, 2, 3
+Efisiensi Energi di Pusat
+Data
+1. Ceramah
+2. Diskusi
+3. Resitasi
+4. Tugas/Kerja
+Mandiri
+5. Membaca
+Referensi
+Metrik efisiensi energi pusat data dan
+tren terbaru
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+6 3, 4
+Pelaporan Emisi Gas
+Rumah Kaca
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+Teknik pelaporan emisi gas rumah
+kaca dan pentingnya dalam
+Teknologi Hijau
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+7 3, 4
+Strategi dan Kebijakan
+Teknologi Hijau
+1. Ceramah
+2. Diskusi
+3. Resitasi
+4. Tugas/Kerja
+Mandiri
+Mengembangkan strategi dan
+kebijakan Teknologi Hijau dalam
+organisasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50
+menit
+1, 2, 3
+8 1, 4
+Membangun Kapabilitas
+ICT Berkelanjutan
+1. Diskusi
+2. Resitasi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+5. Term Paper
+Kerangka kerja untuk mengukur
+kematangan kapabilitas ICT
+berkelanjutan.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+9 1, 3, 4
+Teknologi Hijau dalam
+Telekomunikasi
+1. Ceramah
+2. Resitasi
+3. Tugas/Kerja
+Mandiri
+4. Kuis/Evaluasi
+Dampak perangkat telekomunikasi
+terhadap emisi karbon. Strategi untuk
+mengurangi dampak lingkungan dari
+telekomunikasi.
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2, 3
+10 2, 3, 4
+Inovasi dan Tren Masa
+Depan dalam Teknologi
+Hijau
+1. Diskusi
+2. Membaca
+Referensi
+3. Term Paper
+Tren dan inovasi terbaru dalam
+Teknologi Hijau
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2, 3
+11 1, 2, 4
+Peran IT dalam
+Keberlanjutan
+Perusahaan
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+4. Term Paper
+Tanggung jawab sosial perusahaan
+dan peran IT.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+12 3, 4
+Strategi Implementasi
+Teknologi Hijau
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+Strategi berpikir, perencanaan, dan
+implementasi inisiatif hijau
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+13 3, 4
+Mengelola Teknologi
+Hijau
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja
+Mandiri
+5. Kuis/Evaluasi
+6. Membaca
+Referensi
+Mengidentifikasi inisiatif Teknologi
+Hijau dan mengkomunikasikan
+proposal hijau.
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2, 3
+14 1, 4
+Alat dan Standar
+Keberlanjutan Teknologi
+Hijau
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja
+Mandiri
+Eksplorasi alat dan standar
+keberlanjutan yang digunakan dalam
+Teknologi Hijau
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+15 2, 3, 4 Outlook Teknologi Hijau
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja
+Mandiri
+5. Membaca
+Referensi
+Tren utama keberlanjutan dan
+Teknologi Hijau di masa depan.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+4. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+16 1, 4
+Teknologi Web
+Semantik untuk
+Keberlanjutan
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+4. Membaca
+Referensi
+Penggunaan teknologi web semantik
+dalam sistem produksi yang
+berkelanjutan
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 5
+c. Tugas 10
+d. UTS 10
+e. UAS 20
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK TEK60203-Teknologi Hijau (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 14 2040
+3 Demonstrasi 3 560
+4 Membaca Referensi 9 380
+5 Term Paper 3 730
+6 Ceramah 13 420
+7 Diskusi 14 570
+8 Resitasi 4 400
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 4 90
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5190 menit
+Total dalam Jam 86.5 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Mobbs, P. (2012). Green IT: A Practical Guide for Sustainable Technology. Association for Progressive Communications (APC).
+1.
+Baroudi, C., Hill, J., Reinhold, A., & Senxian, J. (2009). Green IT For Dummies. Wiley.
+2.
+Murugesan, S. (2008). Harnessing Green IT: Principles and Practices. IEEE IT Professional Magazine.
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Ir. Drs. Eko Marpanaji M.T., IPU, ASEAN Eng.
+NIP: 196706081993031001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-TEK60203-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

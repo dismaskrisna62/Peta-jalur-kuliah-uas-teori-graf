@@ -1,0 +1,200 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Desain Web/INF60268
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Ramadhana Setiyawan M.Cs.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Matakuliah desain web bertujuan agar mahasiswa mampu merancang dan membangun situs web yang indah dengan mempelajari prinsip dasar desain yaitu
+branding, tekrstur, teori warna, dan tipografi Mahasiswa juga akan mempelajari dan mengaplikasikan HTML dan CSS, yang merupakan bahasa kode umum yang
+digunakan untuk semua situs web modern
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu membuat struktur halaman web menggunakan HTML dan menerapkan
+gaya visual menggunakan CSS untuk menghasilkan tampilan antarmuka yang menarik dan
+fungsional.
+Lulusan mampu mendesain sistem informasi, multimedia,
+atau jaringan komputer di bidang teknologi informasi.
+2
+Mahasiswa mampu mengimplementasikan desain antarmuka dari prototipe (mockup) menjadi
+halaman web statis yang responsif dengan menggunakan framework seperti Bootstrap atau
+Tailwind CSS.
+Lulusan mampu mendesain sistem informasi, multimedia,
+atau jaringan komputer di bidang teknologi informasi.
+3
+Mahasiswa mampu menyelesaikan proyek desain web dalam tim, menunjukkan kemampuan
+komunikasi, kerja sama, dan tanggung jawab dalam pengelolaan proyek secara profesional.
+Lulusan mampu mendesain sistem informasi, multimedia,
+atau jaringan komputer di bidang teknologi informasi.
+4
+Mahasiswa mampu menguji dan mengevaluasi hasil desain web berdasarkan prinsip UX (User
+Experience) dan aksesibilitas, serta memberikan solusi untuk perbaikan.
+Lulusan mampu mendesain sistem informasi, multimedia,
+atau jaringan komputer di bidang teknologi informasi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1, 2
+Prinsip -prinsip desain web dan tujuan
+membuat halaman web
+Diskusi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 2
+2 1, 2 Designing and Planning Web Pages Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+3 1, 3 Pembuatan simpel desain
+1. Ceramah
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 2
+4 1, 2 Konsep dan Cara Kerja Web Demonstrasi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 4
+5 1, 2 Layout dan Composition
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+6 1, 2, 3 Color Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+7 1, 2 Typography Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2
+8 1, 2 Imagery Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+9 1, 2
+UEQ (USER EXPERIENCE
+QUESTIONNAIRE)
+Diskusi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 3
+10 1, 4
+Implementasi UEQ (USER
+EXPERIENCE QUESTIONNAIRE)
+1. Ceramah
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. UTS
+2 x 50 menit 1, 3
+11 1, 2
+Memahami Kebutuhan dan
+Ekspektasi Client dalam
+Pengembangan Desain Web
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 3
+12 1, 2, 3
+Pengumpulan Kebutuhan dan Riset
+Pengguna
+1. Ceramah
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 4
+13 1, 2, 3 Wireframe dan Userflow Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+14 1, 3
+Desain Visual dan Pembuatan
+Prototipe
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 2
+15 1, 4 Pengujian Desain Ceramah
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 3
+16 1, 2, 3, 4 Pengembangan Proyek web desain Demonstrasi
+1. Kehadiran/Keaktifan
+2. Proyek
+3. UAS
+2 x 50 menit 1, 3, 4
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 15
+b. Kuis 5
+c. Tugas 5
+d. UTS 10
+e. UAS 15
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60268-Praktik Desain Web (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 2 340
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 7 2520
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 9 900
+7 Diskusi 3 1800
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5560 menit
+Total dalam Jam 92.67 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Beaird, Jason and George, James, The Priciples of Beautiful Web Design, Andi Offset, Yogyakarta, 2016
+1.
+Campbell, Marc, Dreamweaver 8 Design and Construction, O'Reilly, 2006
+2.
+Harris, Andy, PHP/MySQL Programming for the Absolute Beginner, Premier Press, 2003
+3.
+Robbins Jennifer, Niederst Learning Web Design, Third Edition, A Beginner's Guide to (X)HTML, Style Sheets, and Web Graphics, O'Reilly Media, Inc,
+4.
+USA, 2007
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Ramadhana Setiyawan M.Cs.
+NIP: 1199801182023091085
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60268-2025-1-J
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

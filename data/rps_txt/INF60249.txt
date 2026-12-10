@@ -1,0 +1,305 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Manajemen Sistem Informasi/INF60249
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Muhammad Resa Arif Yudianto M.Kom.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+MK Manajemen Sistem Informasi, memiliki bobot 2 sks Materi unit melengkapi pengetahuan siswa terapan dengan landasan manajemen teknologi teoretis Materi
+meliputi sistem informasi dalam organisasi, perencanaan sistem informasi, sistem perusahaan dalam konteks, sistem untuk mendukung operasi dan manajemen,
+pengembangan kebijakan dan manajemen direktif, dan ekonomi teknologi Siswa diperkenalkan pada aspek praktis dari bidang ini melalui serangkaian studi kasus
+organisasi Topik disajikan dari buku teks dan bacaan yang relevan dari literatur kontemporer untuk menyajikan sudut pandang yang berbeda Matakuliah ini
+memberikan mahasiswa landasan menyeluruh dalam manajemen teknologi dalam konteks organisasi, menempatkan penekanan khusus pada perspektif Chief
+Information Officer
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar manajemen sistem informasi,
+termasuk peran strategis SI dalam organisasi.
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+2
+Mahasiswa mampu menganalisis kebutuhan sistem informasi dan merancang
+solusi yang mendukung proses bisnis organisasi.
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+3
+Mahasiswa mampu mengimplementasikan dan mengevaluasi sistem informasi
+menggunakan pendekatan manajerial dan teknologi yang sesuai.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+4
+Mahasiswa mampu menunjukkan kemampuan komunikasi, kolaborasi, dan
+tanggung jawab profesional dalam pengelolaan proyek sistem informasi.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1, 2
+Terbagi menjadi tipe sistem informasi dan pembentuk
+sistem informasi yang terdiri atas lima komponen:
+perangkat keras, perangkat lunak, data, orang, dan
+proses serta tahapan pengembangan sistem dan
+implementasinya.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1
+2 1, 2
+transaction Processing System, Office Automation
+System, Knowledge Management System
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1
+3 1, 2
+transaction Processing System, Office Automation
+System, Knowledge Management System
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+4 1, 2
+transaction Processing System, Office Automation
+System, Knowledge Management System
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 2
+5 1, 2
+terbagi menjadi tipe sistem informasi dan pembentuk
+sistem informasi yang terdiri atas lima komponen:
+perangkat keras, perangkat lunak, data, orang, dan
+proses serta tahapan pengembangan sistem dan
+implementasinya.
+1. Ceramah
+2. Diskusi
+Kehadiran/Keaktifan
+2 x 50
+menit
+1
+6 1, 2
+terbagi menjadi tipe sistem informasi dan pembentuk
+sistem informasi yang terdiri atas lima komponen:
+perangkat keras, perangkat lunak, data, orang, dan
+proses serta tahapan pengembangan sistem dan
+implementasinya.
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+7 1, 2
+terbagi menjadi tipe sistem informasi dan pembentuk
+sistem informasi yang terdiri atas lima komponen:
+perangkat keras, perangkat lunak, data, orang, dan
+proses serta tahapan pengembangan sistem dan
+implementasinya.
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+8 1, 2
+terbagi menjadi tipe sistem informasi dan pembentuk
+sistem informasi yang terdiri atas lima komponen:
+perangkat keras, perangkat lunak, data, orang, dan
+proses serta tahapan pengembangan sistem dan
+implementasinya.
+Kuis/Evaluasi UTS
+2 x 50
+menit
+1
+9 1, 2, 3
+terbagi menjadi tipe sistem informasi dan pembentuk
+sistem informasi yang terdiri atas lima komponen:
+perangkat keras, perangkat lunak, data, orang, dan
+proses serta tahapan pengembangan sistem dan
+implementasinya.
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+Tugas
+2 x 50
+menit
+1, 2
+10 1, 2, 3
+terbagi menjadi tipe sistem informasi dan pembentuk
+sistem informasi yang terdiri atas lima komponen:
+perangkat keras, perangkat lunak, data, orang, dan
+proses serta tahapan pengembangan sistem dan
+implementasinya.
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50
+menit
+1, 2
+11 1, 2, 3
+terbagi menjadi tipe sistem informasi dan pembentuk
+sistem informasi yang terdiri atas lima komponen:
+perangkat keras, perangkat lunak, data, orang, dan
+proses serta tahapan pengembangan sistem dan
+implementasinya.
+1. Ceramah
+2. Kuis/Evaluasi
+Kuis
+2 x 50
+menit
+1, 2
+12 1, 2, 3
+terbagi menjadi tipe sistem informasi dan pembentuk
+sistem informasi yang terdiri atas lima komponen:
+perangkat keras, perangkat lunak, data, orang, dan
+proses serta tahapan pengembangan sistem dan
+implementasinya.
+1. Ceramah
+2. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2
+13
+1, 2, 3,
+4
+terbagi menjadi tipe sistem informasi dan pembentuk
+sistem informasi yang terdiri atas lima komponen:
+perangkat keras, perangkat lunak, data, orang, dan
+proses serta tahapan pengembangan sistem dan
+implementasinya.
+1. Ceramah
+2. Diskusi
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+14
+1, 2, 3,
+4
+terbagi menjadi tipe sistem informasi dan pembentuk
+sistem informasi yang terdiri atas lima komponen:
+perangkat keras, perangkat lunak, data, orang, dan
+proses serta tahapan pengembangan sistem dan
+implementasinya.
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+Tugas
+2 x 50
+menit
+1, 2
+15
+1, 2, 3,
+4
+terbagi menjadi tipe sistem informasi dan pembentuk
+sistem informasi yang terdiri atas lima komponen:
+perangkat keras, perangkat lunak, data, orang, dan
+proses serta tahapan pengembangan sistem dan
+implementasinya.
+1. Ceramah
+2. Diskusi
+Studi Kasus
+2 x 50
+menit
+1, 2
+16
+1, 2, 3,
+4
+terbagi menjadi tipe sistem informasi dan pembentuk
+sistem informasi yang terdiri atas lima komponen:
+perangkat keras, perangkat lunak, data, orang, dan
+proses serta tahapan pengembangan sistem dan
+implementasinya.
+Kuis/Evaluasi UAS
+2 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 10
+c. Tugas 15
+d. UTS 10
+e. UAS 15
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60249-Manajemen Sistem Informasi (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 4 1020
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 14 1400
+7 Diskusi 8 2336
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 4 477
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5233 menit
+Total dalam Jam 87.22 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Handaru Jati, Sistem Informasi : Konsep dan Implementasi, UNY Press, 2022, Yogyakarta
+1.
+H. A. Rusdiana, Sistem Informasi Manajemen, PUSTAKA SETIA, 2014, Bandung
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Muhammad Resa Arif Yudianto M.Kom.
+NIP: 199603022024061001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60249-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

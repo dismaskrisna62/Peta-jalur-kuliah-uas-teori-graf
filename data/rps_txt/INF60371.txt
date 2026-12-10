@@ -1,0 +1,187 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Capstone Project/INF60371
+Jumlah SKS : 3
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Dra. Umi Rochayati M.T.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Capstone project dirancang untuk memberikan mahasiswa pengalaman langsung dalam memecahkan masalah teknik yang kompleks secara lengkap.
+Melalui capstone project, mahasiswa dapat mengintegrasikan teori dan ketrampilan yang telah mereka pelajari selama masa studi.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Merancang solusi rekayasa yang kreatif dan tepat guna, berdasarkan
+permasalahan riil di lapangan
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+2
+Menerapkan alat, metode, atau teknologi terkini dalam proses desain
+dan
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+3
+Mengintegrasikan pengetahuan multidisiplin dalam penyusunan proyek
+ermasuk etika profesi
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+4
+Bekerja secara tim, menyusun laporan teknis, dan mempresentasikan
+hasil proyek secara profesional
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian Bentuk/ Metode Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengarahan Capstone
+Project
+1. Ceramah
+2. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+2 1, 2, 3 Perencanaan proyek Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+3 1, 2, 3 Analisis kebutuhan
+1. Eksperimen/Praktek
+2. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+4 1, 2, 3 Analisis kebutuhan
+1. Eksperimen/Praktek
+2. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+5 1, 2, 3 Desain sistem Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+6 2, 3, 4 Implementasi proyek Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+7 2, 3, 4 Implementasi proyek
+1. Demonstrasi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+8 2, 3, 4 Implementasi proyek
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+9 2, 3, 4 Implementasi proyek
+1. Demonstrasi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+10 2, 3, 4 Pengujian sistem
+1. Demonstrasi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+11 2, 3, 4 Pengujian sistem
+1. Demonstrasi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+12 2, 3, 4 Revisi dan validasi
+1. Eksperimen/Praktek
+2. Kerja Lapangan
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+13 2, 3, 4 Revisi dan validasi
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+14 2, 3, 4 Revisi dan validasi
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1
+15 4 Laporan dan presentasi Term Paper
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Proyek
+3 x 50 menit 1
+16 4 Laporan dan presentasi Term Paper
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Proyek
+3 x 50 menit 1
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 10 2.5 2.5 2.5 2.5
+b. Kuis 0
+c. Tugas 40 10.0 10.0 10.0 10.0
+d. UTS 0
+e. UAS 0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50 12.5 12.5 12.5 12.5
+TOTAL 100 25 25 25 25
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60371-Capstone Project (3 sks) = 134.4 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 12 2040
+2 Tugas/Kerja Mandiri 3 1800
+3 Demonstrasi 4 1440
+4 Membaca Referensi 3 360
+5 Term Paper 2 1200
+6 Ceramah 1 100
+7 Diskusi 1 600
+8 Resitasi 0 0
+9 Kerja Lapangan 1 600
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 8140 menit
+Total dalam Jam 135.67 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Fakultas Teknik UNY (2024), Panduan Capstone Design & Project.
+1.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Dra. Umi Rochayati M.T.
+NIP: 196305281987102001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60371-2025-2-I.1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

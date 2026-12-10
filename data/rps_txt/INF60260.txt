@@ -1,0 +1,317 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Jaringan Terdistribusi/INF60260
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Rangga Bayu Rinawan S.Pd., M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Praktik Jaringan Terdistribusi, berbobot 2 sks, Mata kuliah ini bertujuan untuk implementasi keahlian teknis Jaringan Client-Server, Protokol Standar
+untuk Open Systems, Interkoneksi Jaringan baik lokal, Internet, maupun wireless dan bergerak, Pengenalan Jaringan Terdistribusi, Komputasi Terdistribusi dan
+Bahayanya, Middleware standar yang sering digunakan dalam membangun aplikasi sistem terdistribusi seperti Common Object Request Broker Architecture
+(CORBA), Remote Method Invocations (RMI), Remote Procedure Call (RPC), dan Distributed Common Object Model (DCOM), Pengenalan Basis Data
+Terdistribusi, Strategi Pengolahan Data Terdistribusi dan Pengaruh Pengolahan Terdistribusi pada Organisasi, Manajemen QoS, dan Keamanan Jaringan
+Tujuannya mahasiswa dapat memiliki keahlian teknis komunikasi Jaringan Client-Server
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menerapkan arsitektur perangkat keras
+yang diperlukan dalam membangun jaringan terdistribusi
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+2
+Mahasiswa mampu menyajikan sebuah jaringan
+terdistribusi untuk sebuah aplikasi
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan solusi dalam
+pemanfaatan teknologi.
+3 Mahasiswa mampu membangun database terdistribusi
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan solusi dalam
+pemanfaatan teknologi.
+4 Mahasiswa mampu mengelola file terdistribusi
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan solusi dalam
+pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pendahuluan, kontrak perkuliahan, ruang lingkup
+Praktik Jaringan Terdistribusi, capaian
+pembelajaran, sistem penilaian, aturan
+praktikum, dan gambaran umum arsitektur
+jaringan terdistribusi.
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+2 1
+Internet addressing, konsep IP address, subnet
+mask, gateway, DNS, konfigurasi alamat IP, dan
+peran pengalamatan dalam jaringan terdistribusi.
+1. Ceramah
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+3 1
+Review internet addressing, subnetting,
+konfigurasi IP, pengujian koneksi,
+troubleshooting alamat jaringan, dan validasi
+konektivitas antar perangkat.
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+4 1
+Konsep TCP/IP, lapisan protokol TCP/IP, fungsi
+IP, TCP, UDP, port, socket, komunikasi client-
+server, dan peran TCP/IP dalam jaringan
+terdistribusi.
+1. Ceramah
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+5 1, 2
+Eksplorasi jaringan, identifikasi node, pengujian
+konektivitas, pemetaan jaringan, konfigurasi
+layanan dasar, dan analisis kesiapan jaringan
+untuk aplikasi terdistribusi.
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 4
+6 2
+Socket programming, data stream, komunikasi
+client-server, pengiriman dan penerimaan data,
+TCP socket, dan implementasi komunikasi
+aplikasi terdistribusi.
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+7 2
+Task dan thread dalam aplikasi jaringan,
+multithreading, pemrosesan paralel pada server,
+pengelolaan request client, dan efisiensi layanan
+aplikasi terdistribusi.
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+8 2, 3
+Multiclient server, koneksi banyak client,
+manajemen request client, penyimpanan data
+client, integrasi server dengan database
+sederhana, dan pengujian layanan aplikasi
+terdistribusi.
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+9 2, 4
+Time milis, pencatatan waktu sistem, timestamp,
+sinkronisasi sederhana, log aktivitas aplikasi,
+penyimpanan log, dan pengelolaan file log pada
+aplikasi terdistribusi.
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 5
+10 2, 3
+Remote Procedure Call/RPC, XML sebagai
+format pertukaran data, komunikasi antar
+layanan, pemanggilan fungsi jarak jauh, dan
+integrasi RPC dengan akses database
+sederhana.
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+11 2, 4
+SOAP, struktur pesan SOAP, layanan web,
+komunikasi client-server berbasis service,
+pertukaran data, dan pemanfaatan SOAP untuk
+layanan akses file terdistribusi.
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 5
+12 2, 3
+WSDL, deskripsi layanan web, endpoint, operasi
+layanan, format pesan, integrasi layanan web
+dengan database, dan dokumentasi layanan
+aplikasi terdistribusi.
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+13 3, 4
+Praktik database terdistribusi, konfigurasi
+database pada beberapa node, koneksi aplikasi
+ke database, file sharing, pengelolaan file
+terdistribusi, akses client-server, permission, dan
+pengujian layanan database serta file
+terdistribusi.
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3, 5
+14 2, 4
+REST, RESTful service, HTTP method,
+endpoint, request-response, JSON, akses
+resource, layanan file melalui REST, dan
+pengujian API sederhana.
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 5
+15 2, 3, 4
+Pengembangan REST lanjutan, integrasi REST
+API dengan database, pengelolaan file melalui
+API, operasi CRUD, pengujian endpoint, validasi
+data, dan penyajian aplikasi jaringan
+terdistribusi.
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2, 3, 4, 5
+16
+1, 2, 3,
+4
+Uji jaringan terdistribusi, pengujian konfigurasi
+jaringan, pengujian aplikasi client-server,
+pengujian database terdistribusi, pengujian file
+terdistribusi, evaluasi performa sederhana,
+presentasi hasil, dan refleksi praktik.
+1. Demonstrasi
+2. Kuis/Evaluasi
+1. Proyek
+2. UAS
+2 x 50
+menit
+1, 2, 3, 4, 5
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 10 2.0 2.0 3.0 3.0
+b. Kuis 20 5.0 5.0 5.0 5.0
+c. Tugas 20 5.0 5.0 5.0 5.0
+d. UTS 0
+e. UAS 0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50 12.0 12.0 13.0 13.0
+TOTAL 100 24 24 26 26
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60260-Praktik Jaringan Terdistribusi (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 12 1800
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 15 2458
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 15 968
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 150
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5376 menit
+Total dalam Jam 89.6 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Red Hat. (2025). Network File System/NFS Documentation. Red Hat Enterprise Linux Documentation
+1.
+Coulouris, G., Dollimore, J., Kindberg, T., & Blair, G. (2012). Distributed Systems: Concepts and Design (5th ed.). Boston: Addison-Wesley
+2.
+Özsu, M. T., & Valduriez, P. (2020). Principles of Distributed Database Systems (4th ed.). Cham: Springer
+3.
+Docker Inc. (2025). Docker Networking Overview. Docker Documentation
+4.
+Red Hat. (2025). Network File System/NFS Documentation. Red Hat Enterprise Linux Documentation
+5.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Rangga Bayu Rinawan S.Pd., M.Pd.
+NIP: 1199210232023091074
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60260-2025-2-J
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

@@ -1,0 +1,217 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Tugas Akhir Sarjana/MKK60801
+Jumlah SKS : 8
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Nurkhamid S.Si., M.Kom., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Tugas Akhir Sarjana S-1 Teknologi Informasi mengharuskan mahasiswa untuk menerapkan pengetahuan dan keterampilan yang diperoleh selama
+perkuliahan dalam menyelesaikan sebuah proyek teknik mesin. Mahasiswa akan melakukan penelitian, perancangan, atau pengembangan solusi teknik
+berdasarkan masalah nyata di industri. Tugas akhir ini melibatkan laporan teknis dan presentasi sebagai bentuk evaluasi hasil karya.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar metode ilmiah dan
+peranannya dalam sains dan rekayasa TI
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+2
+Mahasiswa mampu mengidentifikasi permasalahan dan merumuskan
+tujuan penelitian
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+3 Mahasiswa mampu merancang proposal penelitian
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+4
+Mahasiswa mampu menyusun dan mempresentasikan hasil rancangan
+penelitian secara komunikatif dan etis
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian Bentuk/ Metode Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Pemilihan Topik Tugas Akhir
+1. Diskusi
+2. Tugas/Kerja Mandiri
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+8 x 50 menit 1
+2 2 Pengumpulan Data dan Informasi
+1. Diskusi
+2. Kerja Lapangan
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+8 x 50 menit 2
+3 3
+Metodologi Penelitian Teknik
+Elektronika
+1. Diskusi
+2. Tugas/Kerja Mandiri
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+8 x 50 menit 2
+4 4 Penulisan proposal (bab 1 dan 2)
+1. Diskusi
+2. Tugas/Kerja Mandiri
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+8 x 50 menit 1
+5 1 Desain Produk dan Pengujian
+1. Diskusi
+2. Kerja Lapangan
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+8 x 50 menit 1
+6 2 Desain Analisis Data
+1. Diskusi
+2. Tugas/Kerja Mandiri
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+8 x 50 menit 1, 2
+7 3 Penulisan proposal (bab 3)
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Presentasi
+8 x 50 menit 2
+8 4 Pengembangan karya tugas akhir
+1. Diskusi
+2. Demonstrasi
+3. Eksperimen/Praktek
+4. Tugas/Kerja Mandiri
+1. Tugas
+2. Proyek
+8 x 50 menit 1
+9 1 Pengujian karya tugas akhir
+1. Eksperimen/Praktek
+2. Kerja Lapangan
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+8 x 50 menit 2
+10 2 Analisis hasil pengujian
+1. Diskusi
+2. Tugas/Kerja Mandiri
+3. Membaca Referensi
+1. Tugas
+2. Proyek
+8 x 50 menit 2
+11 3
+Penulisan Bab 4: Analisis dan
+Pembahasan
+1. Diskusi
+2. Kerja Lapangan
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+Tugas 8 x 50 menit 1
+12 4
+Penarikan kesimpulan dan
+penulisan Bab 5
+1. Diskusi
+2. Tugas/Kerja Mandiri
+3. Membaca Referensi
+Tugas 8 x 50 menit 1
+13 1
+Finalisasi laporan Tugas Akhir dan
+penyiapan presentasi
+1. Diskusi
+2. Kerja Lapangan
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+8 x 50 menit 2
+14 3
+Pengajuan Tugas Akhir dan
+Prosedur Ujian
+1. Kerja Lapangan
+2. Tugas/Kerja Mandiri
+Tugas 8 x 50 menit 1
+15 3 Presentasi Tugas Akhir
+1. Diskusi
+2. Kerja Lapangan
+3. Tugas/Kerja Mandiri
+1. Tugas
+2. Presentasi
+8 x 50 menit 1, 2
+16 4 Revisi dan Perbaikan Tugas Akhir
+1. Kerja Lapangan
+2. Tugas/Kerja Mandiri
+3. Membaca Referensi
+Tugas 8 x 50 menit 1
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 5
+1. Kognitif
+a. Kehadiran 10 10.0
+b. Kuis 0
+c. Tugas 0
+d. UTS 0
+e. UAS 40 40.0
+2. Partisipatif
+a. Studi Kasus 50 25.0 25.0
+b. Team Based Project 0
+TOTAL 100 0 25 35 40
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK MKK60801-Tugas Akhir Sarjana (8 sks) = 358.4 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 3 510
+2 Tugas/Kerja Mandiri 16 8400
+3 Demonstrasi 1 360
+4 Membaca Referensi 11 1380
+5 Term Paper 0 0
+6 Ceramah 0 0
+7 Diskusi 13 6100
+8 Resitasi 0 0
+9 Kerja Lapangan 8 3900
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 20650 menit
+Total dalam Jam 344.17 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Universitas Negeri Yogyakarta (UNY). (2020). Panduan Penulisan Tugas Akhir Program Sarjana Terapan Teknik Mesin. Universitas Negeri Yogyakarta.
+1.
+Universitas Negeri Yogyakarta (UNY). (2022). Pedoman Tugas Akhir dan Skripsi bagi Mahasiswa Teknik Mesin. Fakultas Teknik, Universitas Negeri
+2.
+Yogyakarta
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Nurkhamid S.Si., M.Kom., Ph.D.
+NIP: 196807071997021001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-MKK60801-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

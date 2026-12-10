@@ -1,0 +1,515 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Pancasila/MWK60208
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Prof. Saefur Rochmat S.Pd., M.IR., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Memperkenalkan Pancasila tidak secara indoktrinasi, tetapi secara akademis, yakni menerapkan paradigma Pancasila selaras dengan perkembangan ilmu
+pengetahuan, teknologi, dan seni (ipteks). Dengan demikian, Pancasila sebagai ideologi terbuka dialektikakan dengan perkembangan ipteks sehingga paradigma
+Pancasila ditawarkan sebagai alternatif terhadap teori-teori yang ada. Sejalan dengan itu paradigma Pancasila menjadi kaca mata dalam memaknai kehidupan
+bermasyarakat, berbangsa dan bernegara, serta dalam berinteraksi dengan bangsa lain: dalam berkehidupan aktif, tetapi tetap memiliki identitas.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan nilai-nilai dasar Pancasila sebagai
+ideologi dan dasar negara Republik Indonesia.
+Lulusan mampu mengembangkan jaringan kerja sama dengan pemangku
+kepentingan.
+2
+Mahasiswa mampu menganalisis relevansi nilai-nilai Pancasila dalam
+kehidupan berbangsa, bernegara, dan dalam konteks teknologi informasi.
+Lulusan mampu menunjukkan kinerja yang independen, berkualitas, dan dapat
+terukur.
+3
+Mahasiswa mampu menerapkan nilai-nilai Pancasila dalam pengambilan
+keputusan etis dan profesional di bidang teknologi informasi.
+Lulusan mampu menunjukkan ketaatannya kepada Tuhan Yang Maha Esa
+dalam melaksanakan tanggung jawabnya, berperan sebagai warga negara
+yang bangga dan cinta tanah air, sehat jasmani dan rohani.
+4
+Mahasiswa mampu menunjukkan sikap toleran, adil, dan bertanggung
+jawab sebagai wujud pengamalan nilai-nilai Pancasila dalam kehidupan
+akademik dan sosial.
+Lulusan mampu menunjukkan ketaatannya kepada Tuhan Yang Maha Esa
+dalam melaksanakan tanggung jawabnya, berperan sebagai warga negara
+yang bangga dan cinta tanah air, sehat jasmani dan rohani.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1
+1, 2, 3,
+4
+Pengantar
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Mahasiswa mendapatkan
+gambaran materi
+perkuliahan
+Mahasiswa mendapatkan
+gambaran materi
+perkuliahan
+Kehadiran/Keaktifan
+2 x 50
+menit
+9, 13, 15, 18
+2
+1, 2, 3,
+4
+Pancasila sebagai
+Solusi Krisis Era
+Modern
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+4. Term Paper
+Mahasiswa memahami
+paradigma Pancasila
+sebagai landasan negara
+Mahasiswa memahami
+paradigma Pancasila
+sebagai landasan negara
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 3, 13, 18,
+22
+3
+1, 2, 3,
+4
+Pancasila sebagai
+Third Way: Sintesa
+Paradigma Liberal
+Kapitalisme dan
+Paradigma Sosialisme
+Komunisme
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+4. Term Paper
+Mahasiswa memahami
+Paradigma Pancasila vs
+Paradigma Liberal
+Kapitalisme dan
+Paradigma Sosial
+Komunisme
+Mahasiswa memahami
+Paradigma Pancasila vs
+Paradigma Liberal
+Kapitalisme dan
+Paradigma Sosial
+Komunisme
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+3, 18, 21
+4
+1, 2, 3,
+4
+Keluarga sebagai
+Team: Paradigma
+Hubungan Suami Isteri
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+Mahasiswa memahami
+keterkaitan Pancasila,
+Kebudayaan, dan Ilmu
+Pengetahuan
+Mahasiswa memahami
+keterkaitan Pancasila,
+Kebudayaan, dan Ilmu
+Pengetahuan
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+18, 20
+5
+1, 2, 3,
+4
+Paradigma Pancasila
+sebagai Paradigma
+Ilmu Ke-Indonesia-an
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+Mahasiswa memahami
+Paradigma Pancasila
+sebagai Paradigma Ilmu
+Ke-Indonesia-an
+Mahasiswa memahami
+Paradigma Pancasila
+sebagai Paradigma Ilmu
+Ke-Indonesia-an
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+18
+6
+1, 2, 3,
+4
+Pancasila sebagai
+Ideologi Terbuka
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+Mahasiswa memahami
+Negara Pancasila sebagai
+Nation State
+Mahasiswa memahami
+Negara Pancasila sebagai
+Nation State
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+7, 8, 10
+7
+1, 2, 3,
+4
+Pancasila dan Agama
+1. Diskusi
+2. Membaca
+Referensi
+Mahasiswa memahami
+Pancasila sebagai Ideologi
+Terbuka
+Mahasiswa memahami
+Pancasila sebagai Ideologi
+Terbuka
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+7, 8, 16, 17,
+20
+8
+1, 2, 3,
+4
+UTS
+1. Kuis/Evaluasi
+2. Membaca
+Referensi
+3. Term Paper
+UTS UTS UTS
+2 x 50
+menit
+1, 2, 3, 4, 7,
+8, 10, 12,
+13, 15, 16,
+17, 18
+9
+1, 2, 3,
+4
+Pancasila dan Nation
+State
+1. Diskusi
+2. Membaca
+Referensi
+Mahasiswa memahami
+Pancasila dan Civil
+Religion
+Mahasiswa memahami
+Pancasila dan Civil
+Religion
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+1, 5, 6, 9,
+10, 11, 14,
+16, 17, 18
+10
+1, 2, 3,
+4
+Pancasila dan Welfare
+State
+1. Diskusi
+2. Membaca
+Referensi
+Mahasiswa memahami
+konsep Pancasila dan
+Welfare State
+Mahasiswa memahami
+konsep Pancasila dan
+Welfare State
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+9, 10, 11,
+12, 16, 19,
+20, 21
+11
+1, 2, 3,
+4
+Pancasila sebagai
+Civil Religion
+1. Diskusi
+2. Membaca
+Referensi
+Mahasiswa memahami
+konsep Pancasila sebagai
+Paradigma Pendidikan:
+Pendidikan Transformatif
+Mahasiswa memahami
+konsep Pancasila sebagai
+Paradigma Pendidikan:
+Pendidikan Transformatif
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+13, 18
+12
+1, 2, 3,
+4
+Pancasila,
+Kebudayaan, Ilmu
+Pengetahuan
+1. Diskusi
+2. Membaca
+Referensi
+Mahasiswa memahami
+Pancasila sebagai
+Paradigma Ilmu-Ilmu
+Sosial
+Mahasiswa memahami
+Pancasila sebagai
+Paradigma Ilmu-Ilmu
+Sosial
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+4, 5, 6, 9,
+11, 18
+13
+1, 2, 3,
+4
+Pancasila sebagai
+Paradigma Ilmu-Ilmu
+Humaniora
+1. Diskusi
+2. Membaca
+Referensi
+3. Term Paper
+Mahasiswa memahami
+Pancasila sebagai
+Paradigma Ilmu-Ilmu
+Humaniora
+Mahasiswa memahami
+Pancasila sebagai
+Paradigma Ilmu-Ilmu
+Humaniora
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+4, 5, 17
+14
+1, 2, 3,
+4
+Pancasila sebagai
+Paradigma Ekonomi:
+Ekonomi Pancasila
+1. Diskusi
+2. Membaca
+Referensi
+3. Term Paper
+Mahasiswa memahami
+Pancasila sebagai
+Paradigma Ekonomi:
+Ekonomi Pancasila
+Mahasiswa memahami
+Pancasila sebagai
+Paradigma Ekonomi:
+Ekonomi Pancasila
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+10
+15
+1, 2, 3,
+4
+Pancasila sebagai
+Paradigma Hukum
+1. Diskusi
+2. Membaca
+Referensi
+3. Term Paper
+Mahasiswa memahami
+Pancasila sebagai
+Paradigma Hukum
+Mahasiswa memahami
+Pancasila sebagai
+Paradigma Hukum
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+2, 3, 20
+16
+1, 2, 3,
+4
+Pengetahuan dan
+Kolaborasi
+1. Diskusi
+2. Membaca
+Referensi
+Pengetahuan dan
+Kolaborasi
+Pengetahuan dan
+Kolaborasi
+UAS
+2 x 50
+menit
+2, 3, 9, 10,
+11, 12, 14,
+18, 21
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 0
+c. Tugas 0
+d. UTS 25 10.0 5.0 5.0 5.0
+e. UAS 25 10.0 5.0 5.0 5.0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50 15.0 15.0 10.0 10.0
+TOTAL 100 35 25 20 20
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK MWK60208-Pancasila (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 6 840
+3 Demonstrasi 0 0
+4 Membaca Referensi 16 1760
+5 Term Paper 6 1100
+6 Ceramah 1 100
+7 Diskusi 15 1500
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 100
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5400 menit
+Total dalam Jam 90 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Rukiyati eds, 2016, Pancasila, Yogyakarta: UNY press.
+1.
+Soeroso H. Prawirohardjo, Anton Bakker, dan Slamat Sutrisno Eds., 1987, Pancasila sebagai Orientasi Pengembangan Ilmu, Yogyakarta: Kedaulatan
+2.
+Rakyat.
+Oetojo Oesman dan Alfian eds., 1991, Pancasila sebagai Ideologi: dalam berbagai bidang kehidupan bermasyarakat, berbangsa, dan bernegara, Jakarta:
+3.
+BP 7 Pusat.
+Daoed Joesoef, 1987, Pancasila, kebudayaan, dan ilmu pengetahuan, dalam Soeroso H. Prawirohardjo, Anton Bakker, dan Slamat Sutrisno Eds., 1987,
+4.
+Pancasila sebagai Orientasi Pengembangan Ilmu, Yogyakarta: Kedaulatan Rakyat.
+Koentowijoyo, 1987, Pancasila sebagai orientasi pengembangan Humaniora Indonesia, dalam Soeroso H. Prawirohardjo, Anton Bakker, dan Slamat
+5.
+Sutrisno Eds., 1987, Pancasila sebagai Orientasi Pengembangan Ilmu, Yogyakarta: Kedaulatan Rakyat.
+Anton Bakker, 1987, ilmu ilmu sosial yang menempatkan manusia sebagai subjek, dalam Soeroso H. Prawirohardjo, Anton Bakker, dan Slamat Sutrisno
+6.
+Eds., 1987, Pancasila sebagai Orientasi Pengembangan Ilmu, Yogyakarta: Kedaulatan Rakyat.
+Moerdiono, 1991, Pancasila sebagai ideologi, dalam Oetojo Oesman dan Alfian eds., 1991, Pancasila sebagai Ideologi: dalam berbagai bidang kehidupan
+7.
+bermasyarakat, berbangsa, dan bernegara, Jakarta: BP 7 Pusat.
+Moerdiono, 1991, Pancasila sebagai ideologi terbuka, dalam Oetojo Oesman dan Alfian eds., 1991, Pancasila sebagai Ideologi: dalam berbagai bidang
+8.
+kehidupan bermasyarakat, berbangsa, dan bernegara, Jakarta: BP 7 Pusat.
+Barnett, Tony, 1995, Sociology and Development, London: Routledge.
+9.
+Gamble, Andrew, 1981, An Introduction to Modern Social and Political Thought, London: Macmillan Education.
+10.
+Huff, Toby E., 1998, The Rise of Modern Sciences, Cambridge: Cambridge University Press.
+11.
+Imandiar, Yudistira Perdana., 2023, "Pidato Soekarno Jadi Memori Dunia, Basarah: Pancasila Diakui Dunia"
+12.
+selengkapnya https://news.detik.com/berita/d-6740035/pidato-soekarno-jadi-memori-dunia-basarah-pancasila-diakui-dunia [Diakses 16 Februari 2025].
+Kaelan. (2013). Pendidikan Pancasila. Yogyakarta: Paradigma.
+13.
+Kuntowijoyo, 1991, Paradigma Islam: Interpretasi untuk Aksi, Bandung: Mizan.
+14.
+Notonagoro. (1975). Pancasila secara Ilmiah Populer. Jakarta: Bina Aksara.
+15.
+Saefur Rochmat, 2014, "The Fiqh Paradigm for Pancasila State: Abdurrahman Wahid's Thought on Islam and the Republic of Indonesia", Al-Jami'ah, Vol.
+16.
+52, No. 2.
+Saefur Rochmat, 2016, "The Fiqh-plus Paradigm and the Moderate Theory of Secularization: Abdurrahman Wahid on Islam, Democracy, and the Republic
+17.
+of Indonesia", International Journal of Indonesian Studies, Vol. 3.
+Saefur Rochmat dkk., 2024, Literasi dan Pendidikan Karakter Berbasis Kerangka Teori, Yogyakarta: UNY Press.
+18.
+Tibi, Bassam, 2009, "Bridging the Heterogeneity of Civilizations: Reviving the Grammar of Islamic Humanism," Theoria: A Journal of Social & Political
+19.
+Theory.
+Abdurrahman Wahid, 1998, "Islam, Anti-kekerasan, dan Transformasi Nasional", dalam Glenn D. Paige, Chaiwat Satha Anand, dan Sarah Gilliatt, Islam
+20.
+tanpa Kekerasan, A.b. M. Taufik Rahman, Yogyakarta: LKIS.
+Magnis-Suseno, F. (2016). Pijar-pijar Filsafat: Dari Gatholoco ke Filsafat Pancasila. Jakarta: Kanisius.
+21.
+Rochmat, Saefur, 2006, "Korupsi dan Perlunya Teologi Sektor Publik", Millah: Journal of Religious Studies Vol. 5, No. 2, 261-272.
+22.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Prof. Saefur Rochmat S.Pd., M.IR., Ph.D.
+NIP: 196811221994031001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-MWK60208-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

@@ -1,0 +1,383 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Pemrograman 1/INF60203
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Nurkhamid S.Si., M.Kom., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membekali mahasiswa dengan fondasi pemrograman prosedural menggunakan bahasa Java. Mahasiswa akan mempelajari sintaks dasar, tipe
+data primitif, dan ekspresi aritmatika, serta menerapkan struktur kontrol logika (kondisional if/else) dan perulangan (for, while) untuk penyelesaian masalah
+terstruktur. Fokus pembahasan meliputi perancangan program modular menggunakan method statis, pemanfaatan pustaka standar (seperti Scanner dan String),
+serta teknik pemrosesan data sekuensial baik dari input pengguna maupun file teks, termasuk pengelolaan koleksi data menggunakan Array.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menerapkan konsep dasar pemrograman prosedural, meliputi sintaks dasar
+Java, tipe data primitif, variabel, dan ekspresi aritmatika untuk membuat program sederhana.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menganalisis dan mengimplementasikan struktur kontrol program, meliputi
+logika kondisional (if/else) dan perulangan pasti/tidak pasti (for, while) untuk menyelesaikan
+masalah terstruktur.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu merancang program modular dengan menciptakan method statis
+berparameter dan memanfaatkan objek dasar dari library Java (seperti Scanner dan String).
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+4
+Mahasiswa mampu mengimplementasikan pemrosesan data sekuensial, baik dari input
+pengguna maupun dari file teks, serta mengelola koleksi data homogen menggunakan struktur
+data Array.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Judul: Lab 1: Java Basics (1) Tautan: ch01-basics.html
+Lab Goals: Belajar menggunakan perangkat lunak
+editor kode Anda (learn how to use your code editor
+software). Menjadi terbiasa dengan kesalahan sintaks
+dan debugging (gain familiarity with syntax errors and
+debugging).
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+2 3
+Judul: Lab 1: Static Methods (3) Tautan: ch01-static-
+methods.html Lab Goals: Berlatih menggunakan
+metode statis untuk menangkap struktur dan
+menghindari redundansi (practice using static methods
+to capture structure and redundancy).
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+3 1
+Judul: Lab 2: Expressions and Variables (1) Tautan:
+ch02-expressions-variables.html Lab Goals: Menulis
+dan mengevaluasi ekspresi untuk menghitung nilai
+numerik (write and evaluate expressions to compute
+numeric values). Menggunakan variabel untuk
+menyimpan hasil perhitungan ke dalam memori (use
+variables to store results of a computation into memory).
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+4 2
+Judul: Lab 2: For Loops (2) Tautan: ch02-for-loops.html
+Lab Goals: Menelusuri dan menulis perulangan for
+untuk mengulang baris kode (trace and write for loops
+for repeating lines of code). Menggambar pola teks
+menggunakan perulangan (draw patterned figures of
+text using loops). Menggunakan konstanta kelas untuk
+merepresentasikan nilai umum yang tidak berubah (use
+class constants to represent common unchanging
+values).
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+5 3
+Judul: Lab 3: Parameters (3) Tautan: ch03-
+parameters.html Lab Goals: Berlatih mendeklarasikan
+dan mengirim parameter ke metode (practice declaring
+and passing parameters to methods).
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+6 3
+Judul: Lab 3: Return (3) Tautan: ch03-return.html Lab
+Goals: Menggunakan nilai kembalian (return values)
+untuk mengirim data antar metode (use return values to
+send data between methods).
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+7 3
+Judul: Lab 3: Strings (3) Tautan: ch03-strings.html Lab
+Goals: Menggunakan objek String untuk menyimpan
+dan memanipulasi data teks (use String objects to store
+and manipulate text data). Berlatih menggunakan
+metode-metode String (practice using String methods).
+1. Ceramah
+2. Demonstrasi
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+8 3
+Judul: Lab 3: Scanner (3) Tautan: ch03-scanner.html
+Lab Goals: Menggunakan Scanner untuk membuat
+program interaktif yang membaca input pengguna (use
+Scanner to create interactive programs that read user
+input).
+1. Ceramah
+2. Demonstrasi
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. UTS
+2 x 50
+menit
+1, 2
+9 3
+Judul: Lab 3G: Graphics (3) Tautan: ch03g-
+graphics.html Lab Goals: Berlatih mendeklarasikan dan
+mengirim parameter ke metode (practice declaring and
+passing parameters to methods). Menggunakan
+DrawingPanel yang disediakan instruktur serta kelas
+Graphics dan Color Java (use the instructor-provided
+DrawingPanel and Java's Graphics and Color classes).
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+10 2
+Judul: Lab 4: if/else (2) Tautan: ch04-ifelse.html Lab
+Goals: Menggunakan pernyataan if/else untuk memilih
+antara beberapa tindakan kode (use if/else statements
+to select between multiple code actions). Memfaktorkan
+kode redundan umum di antara pernyataan if/else
+(factor out common redundant code between if/else
+statements).
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+11 2
+Judul: Lab 4: Cumulative Algorithms (2) Tautan: ch04-
+cumulative-algorithms.html Lab Goals: Menulis
+algoritma kumulatif yang menghitung datanya seiring
+waktu (write cumulative algorithms that compute their
+data over time).
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+12 2
+Judul: Lab 5: While Loops (2) Tautan: ch05-while.html
+Lab Goals: Menggunakan perulangan while untuk
+pengulangan tak tentu (use while loops for indefinite
+repetition). Berlatih pola perulangan fencepost dan
+sentinel (practice the fencepost and sentinel loop
+patterns).
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+13 2
+Judul: Lab 5: Random Numbers (2) Tautan: ch05-
+random.html Lab Goals: Menggunakan kelas Random
+untuk menghasilkan angka acak (use the Random class
+to generate random numbers). Membuat program yang
+memiliki perilaku non-deterministik (create programs
+that exhibit non-deterministic behavior). (Catatan:
+Meskipun menggunakan objek Random, tujuan
+utamanya di bab ini biasanya untuk mendukung logika
+program/loop non-deterministik)
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+14 2
+Judul: Lab 5: Boolean Logic (2) Tautan: ch05-
+boolean.html Lab Goals: Menggunakan ekspresi dan
+variabel boolean untuk merepresentasikan logika
+benar/salah (use boolean expressions and variables to
+represent logical true/false expressions).
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+15 4
+Judul: Lab 6: File Processing (4) Tautan: ch06-files.html
+Lab Goals: Menggunakan objek Scanner dan File untuk
+membaca data input dari file (use Scanner and File
+objects to read input data from files). Memahami cara
+Scanner memecah input menjadi token (understand the
+way a Scanner breaks input into tokens).
+Mengeksplorasi input berbasis token dan berbasis baris
+(explore token-based and line-based input).
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2
+16 4
+Judul: Lab 7: Arrays (4) Tautan: ch07-arrays.html Lab
+Goals: Menggunakan array untuk menyimpan daftar
+data (use arrays for storing lists of data). Berlatih
+menggunakan perulangan for untuk menelusuri dan
+memproses data array (practice using for loops to
+traverse and process array data). Menggunakan array
+sebagai parameter input dan keluaran dari metode (use
+arrays as parameters into and returns from methods).
+Mengeksplorasi ide parameter referensi (explore the
+idea of reference parameters).
+1. Ceramah
+2.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. UAS
+2 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 10
+c. Tugas 10
+d. UTS 10
+e. UAS 10
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60203-Praktik Pemrograman 1 (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 14 3304
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 2 472
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 16 1600
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5376 menit
+Total dalam Jam 89.6 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Reges, S., & Stepp, M. (2019). Building Java programs: A back to basics approach (5th ed.). Pearson.
+1.
+Nakov, S., Dikova-Kirova, A., Tsvetkov, D., Dalev, D., Ivanov, I., Pamidov, K., Georgieva, M., Bankin, N., Ivanov, P., Nenova, R., Kurtev, T., Georgiev, T.,
+2.
+Kachanov, V., Petrov, V., & Atanasova, Z. (2021). Programming basics with Java. Faber Publishing.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Nurkhamid S.Si., M.Kom., Ph.D.
+NIP: 196807071997021001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum mengalami
+perubahan.
+Nomor Dokumen : RPS-53714-INF60203-2025-1-I.1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

@@ -1,0 +1,234 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Elektronika Digital/INF60205
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Dra. Umi Rochayati M.T.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini merupakan kelanjutan praktis dari Elektronika Digital yang dirancang untuk memperkuat pemahaman mahasiswa melalui eksperimen langsung di
+laboratorium. Mahasiswa akan melakukan perakitan dan pengujian rangkaian logika digital menggunakan breadboard maupun simulasi perangkat lunak. Kegiatan
+praktik mencakup implementasi gerbang logika, flip-flop, counter, dan penggunaan IC digital standar. Metode pembelajaran berbasis proyek dan pemecahan
+masalah, dengan penilaian melalui laporan eksperimen, observasi performa, dan presentasi hasil kerja. Mata kuliah ini menekankan pada penguasaan teknis dan
+presisi dalam rekayasa logika digital
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu mengoperasikan perangkat praktikum digital seperti breadboard,
+power supply, dan IC gerbang logika.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menguji rangkaian logika dasar (AND, OR, NOT, NAND, NOR,
+XOR) menggunakan IC digital.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu merancang rangkaian kombinasi (adder, decoder, multiplexer)
+menggunakan IC digital.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+4
+Mahasiswa mampu menggunakan metode penyederhanaan (seperti peta Karnaugh)
+untuk membangun rangkaian logika kombinasi dan sekuensial
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+5
+Mahasiswa menunjukkan sikap disiplin, teliti, bertanggung jawab, dan mampu
+bekerja sama secara efektif dalam tim selama kegiatan praktikum.
+Lulusan mampu menunjukkan kinerja yang independen, berkualitas,
+dan dapat terukur.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian Bentuk/ Metode Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Perangkat praktikum elektronika
+digital.
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4
+2 2 Rangkaian logika dasar
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+4. Resitasi
+5. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4
+3 3
+Universal NAND gate dan
+Aljabar boolean.
+1. Ceramah
+2. Eksperimen/Praktek
+3. Resitasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4
+4 3 Half adder dan full adder
+1. Ceramah
+2. Eksperimen/Praktek
+3. Resitasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4
+5 3
+Half subtractor dan full
+subtractor
+1. Ceramah
+2. Eksperimen/Praktek
+3. Resitasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4
+6 3 Decoder dan Encoder
+1. Ceramah
+2. Eksperimen/Praktek
+3. Resitasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4
+7 3 Multiplekser dan Demultiplexer
+1. Ceramah
+2. Eksperimen/Praktek
+3. Resitasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4
+8 2, 3 UTS
+1. Kuis/Evaluasi
+2. Term Paper
+1. Kehadiran/Keaktifan
+2. UTS
+2 x 50 menit 1, 2, 3, 4
+9 4 Flip-Flop
+1. Ceramah
+2. Eksperimen/Praktek
+3. Resitasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4
+10 4 Counter Asynchronous
+1. Ceramah
+2. Eksperimen/Praktek
+3. Resitasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4
+11 4 Counter Synchronous
+1. Ceramah
+2. Eksperimen/Praktek
+3. Resitasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4
+12 4 Shift Register
+1. Ceramah
+2. Eksperimen/Praktek
+3. Resitasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4
+13 5
+Proyek membuat rangkaian
+digital secara kelompok.
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50 menit 1, 2, 3, 4
+14 5
+Proyek membuat rangkaian
+digital secara kelompok.
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50 menit 1, 2, 3, 4
+15 5 Presentasi hasil proyek. Term Paper
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 2, 3, 4
+16 5 Presentasi hasil proyek. Term Paper
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 2, 3, 4
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 0
+c. Tugas 20
+d. UTS 20
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60205-Praktik Elektronika Digital (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 13 2130
+2 Tugas/Kerja Mandiri 2 400
+3 Demonstrasi 2 60
+4 Membaca Referensi 10 600
+5 Term Paper 3 450
+6 Ceramah 11 350
+7 Diskusi 0 0
+8 Resitasi 10 1200
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 150
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5340 menit
+Total dalam Jam 89 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Floyd, T. L. (2015). Experiments in Digital Fundamentals (11th ed.). Pearson.
+1.
+Brown, S., & Vranesic, Z. (2013). Fundamentals of Digital Logic with VHDL Design (3rd ed.). McGraw-Hill.
+2.
+Tocci, R. J., Widmer, N. S., & Moss, G. L. (2010). Digital Systems: Principles and Applications (11th ed.). Pearson.
+3.
+Kleitz, W. (2012). Digital Electronics: A Practical Approach with VHDL (9th ed.). Pearson.
+4.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Dra. Umi Rochayati M.T.
+NIP: 196305281987102001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60205-2025-1-I.1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

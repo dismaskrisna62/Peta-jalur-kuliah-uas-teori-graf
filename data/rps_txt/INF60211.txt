@@ -1,0 +1,238 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Kalkulus Integral/INF60211
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dzul Fadli Rahman S.Kom., M.Sc.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata Kuliah Kalkulus Integral mengkaji tentang dasar matematika melalui pemahaman konsep teorema beserta penerapan pada berbagai masalah meliputi
+integral tak tentu sebagai antiturunan, integral tentu melalui pendekatan Jumlah Riemann, serta teknik integrasi pada fungsi aljabar dan transenden. Pembahasan
+mencakup aplikasi integral dalam menghitung luas daerah, volume benda putar dalam koordinat kartesius dan kutub, serta deret tak hingga. Fokus utama mata
+kuliah ini adalah membekali mahasiswa dengan kemampuan analisis akumulasi data dan pemodelan matematis agar dapat mengaplikasikannya dalam
+penyelesaian algoritma serta optimasi di bidang teknologi informasi.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu memahami dan menjelaskan konsep integral tak tentu, integral
+tentu, dan teknik-teknik integrasi.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menyelesaikan permasalahan yang melibatkan aplikasi integral
+dalam konteks teknologi informasi.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu mengembangkan proyek sederhana yang menerapkan konsep
+integral menggunakan perangkat lunak bantu seperti GeoGebra atau Maple.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+4
+Mahasiswa mampu menyajikan dan mempertanggungjawabkan hasil proyek secara
+tertulis dan lisan secara tepat waktu.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pentingnya mempelajari integral, tokoh
+penting, dan penulisan integral.
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+2 1
+Definisi integral tak tentu dan aturan
+dasar integral tak tentu.
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+3 1, 3 Substitusi sederhana.
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+4 1
+Substitusi fungsi aljabar, bentuk kuadrat,
+pangkat pecahan dari bentuk a + bx, dan
+pangkat pecahan dari bentuk a + bx?.
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+5 1, 3 Integral parsial dengan rumus.
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+6 1 Integral parsial dengan metode tabulasi. Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+7 1, 2
+Fungsi rasional, pecahan parsial bentuk
+linier tak berulang dan linier berulang.
+1. Ceramah
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+8 1 Mid-term exam Kuis/Evaluasi UTS
+2 x 50
+menit
+1, 2
+9 1, 2
+Fungsi rasional, bentuk kuadrat tak
+berulang dan kuadrat berulang.
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+10 1, 3
+Fungsi trigonometri, sin?u du atau
+cos?u du, kasus n ganjil dan n genap.
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+11 1
+sin?u cos?u du, tan?u du, dan cot?u
+du.
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+12 1, 2
+Bentuk sin(mx)cos(nx), sin(mx)sin(nx),
+cos(mx)cos(nx), eksponensial, dan
+logaritma natural.
+1. Ceramah
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+13 1, 3
+Substitusi trigonometri bentuk (a² - u²),
+(a² + u²), dan (u² - a²).
+1. Ceramah
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+14 2, 3
+Penyelesaian persamaan diferensial,
+penentuan persamaan kurva, dan
+menentukan gerak suatu benda.
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 2
+15 1, 2, 3
+Notasi jumlah dan sigma, sifat notasi
+sigma, integral tentu, teorema dasar
+integral, sifat integral tentu, dan
+pengantar aplikasi integral tentu.
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+16
+1, 2, 3,
+4
+Final exams Demonstrasi
+1. Kehadiran/Keaktifan
+2. UAS
+2 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 1.0 1.0 1.0 2.0
+b. Kuis 0
+c. Tugas 10 5.0 5.0
+d. UTS 20 10.0 10.0
+e. UAS 15 3.0 4.0 4.0 4.0
+2. Partisipatif
+a. Studi Kasus 50 10.0 10.0 10.0 20.0
+b. Team Based Project 0
+TOTAL 100 29 30 15 26
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60211-Kalkulus Integral (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 7 1190
+2 Tugas/Kerja Mandiri 4 2400
+3 Demonstrasi 1 360
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 14 1400
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5530 menit
+Total dalam Jam 92.17 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Sudaryono. 2017. Kalkulus Diferensial dan Integral: Teori dan Aplikasi. Jakarta: Kencana.
+1.
+Varberg, Dale, Edwin J. Purcell, dan Steven E. Rigdon. 2008. Kalkulus Edisi Kesembilan Jilid 1. Jakarta: Erlangga
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dzul Fadli Rahman S.Kom., M.Sc.
+NIP: 199505112024061001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60211-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

@@ -1,0 +1,275 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Cloud Computing/INF60237
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Rizqi Aji Surya Putra M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+MK Praktik Pengembangan Aplikasi Mobile, memiliki bobot 2 sks, memberikan pemahaman dan penguasaan mengenai implementasi pembuatan aplikasi mobile
+khususnya berbasis android mulai dari instalasi perangkat untuk pembuatan aplikasi android, pemrograman android, membuat desain antarmuka, penerapan
+design pattern, mengintegrasikan dengan cloud service, hingga pada pembuatan file distribusi yang berekstensi *apk (Android Application Package) serta
+publikasi aplikasi android pada Google Play Mata kuliah ini diajarkan melalui metode pembelajaran ceramah, diskusi, demonstrasi, praktik, dan penugasan
+Tujuannya mahasiswa S1 Pendidikan Teknik Informatika dapat membuat aplikasi mobile android yang dipublikasikan di Google Play
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menginstansiasi virtual machine, mengonfigurasi
+penyimpanan objek (object storage), serta mengelola layanan komputasi dan
+storage cloud secara langsung pada platform cloud
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia, atau
+jaringan komputer.
+2
+Mahasiswa mampu mengidentifikasi antarmuka dan layanan dasar pada
+platform cloud (seperti AWS, Azure, atau GCP) dan mengakses layanan
+menggunakan konsol maupun CLI (Command Line Interface).
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia, atau
+jaringan komputer.
+3
+Mahasiswa mampu menggunakan teknologi virtualisasi (misalnya VirtualBox,
+VMware, atau KVM) dan mengimplementasikan kontainerisasi menggunakan
+Docker untuk menjalankan aplikasi di lingkungan terisolas
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia, atau
+jaringan komputer.
+4 Mahasiswa mampu menganalisis konfigurasi keamanan layanan cloud
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia, atau
+jaringan komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Pengenalan virtualisasi, linux Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1
+2 1, 3
+PendekatanPengenalan virtualisasi,
+virtual machine, Linux server, perintah
+dasar Linux. pengembangan seluler
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+3 3
+Teknologi container, perbedaan VM
+dan container, isolasi aplikasi,
+dependency packaging.
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+4 2, 4
+Web server, Apache/Nginx, document
+root, konfigurasi virtual host sederhana
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+5 2, 4
+Arsitektur monolith, karakteristik,
+kelebihan, kekurangan, deployment
+aplikasi monolith.
+1. Demonstrasi
+2. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+6 2, 4
+SSH, remote access, konfigurasi
+koneksi, keamanan dasar akses
+remote.
+Demonstrasi
+Mahasiswa dapat
+menggunakan
+bahasa
+pemrograman Java
+atau Kotlin untuk
+mengembangkan
+aplikasi Android
+Mahasiswa
+dapat
+menerapkan
+pola desain
+aplikasi
+seluler
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+7 2, 4
+Load balancing, reverse proxy,
+pembagian beban, high availability
+dasar.
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+8 3, 4
+Manajemen Docker, pull image, run
+container, stop, start, remove, logs,
+exec.
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+9 3, 4
+Instalasi Docker Desktop, Docker
+engine, image, container, registry.
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+10 3, 4
+Docker volume, bind mount, Docker
+network, komunikasi antar-container
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Proyek
+2 x 50
+menit
+2
+11 3, 4
+Manajemen Docker, pull image, run
+container, stop, start, remove, logs,
+exec.
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+12 3, 4
+Dockerfile, FROM, RUN, COPY,
+WORKDIR, CMD, EXPOSE, build
+image.
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 3
+13 3, 4
+Konsep CI/CD, version control, pipeline,
+build, test, deployment.
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Proyek
+2 x 50
+menit
+1, 3
+14 3, 4
+Kubernetes, pod, deployment, service,
+cluster, scaling, orkestrasi container.
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1, 3
+15
+1, 2, 3,
+4
+Projeck akhir Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+16 3, 4 Presentasi proyek akhir Diskusi
+1. Presentasi
+2. Proyek
+2 x 50
+menit
+1, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 0
+c. Tugas 0
+d. UTS 0
+e. UAS 50 13.0 12.0 13.0 12.0
+2. Partisipatif
+a. Studi Kasus 50 13.0 12.0 13.0 12.0
+b. Team Based Project 0
+TOTAL 100 26 24 26 24
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60237-Praktik Cloud Computing (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 1 370
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 14 4320
+4 Membaca Referensi 1 120
+5 Term Paper 0 0
+6 Ceramah 0 0
+7 Diskusi 1 300
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5110 menit
+Total dalam Jam 85.17 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Debashis De, Mobile Cloud Computing: Architectures, Algorithms and Applications (Chapman and Hall/CRC, 2015)
+1.
+Burd, B, & Mueller, J P (2020) Android application development all-in-one for dummies John Wiley & Sons
+2.
+Griffiths, D, & Griffiths, D (2017) Head first Android development: A brain-friendly guide " O'Reilly Media, Inc"
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Rizqi Aji Surya Putra M.Pd.
+NIP: 1199111302021071073
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60237-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

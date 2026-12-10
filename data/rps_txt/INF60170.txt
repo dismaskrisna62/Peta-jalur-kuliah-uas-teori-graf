@@ -1,0 +1,329 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Data Mining/INF60170
+Jumlah SKS : 1
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Handaru Jati ST., M.M., M.T., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Praktik Data Mining membahas penerapan konsep, prinsip, dan teknik data mining melalui kegiatan praktikum untuk menemukan pola, hubungan,
+serta pengetahuan tersembunyi dari data dalam jumlah besar. Materi mencakup praktik prapemrosesan data, eksplorasi data, penerapan algoritma klasifikasi,
+klasterisasi, dan asosiasi, evaluasi kinerja model, serta interpretasi dan visualisasi hasil analisis. Melalui mata kuliah ini, mahasiswa diharapkan mampu
+mengimplementasikan metode data mining menggunakan perangkat lunak dan bahasa pemrograman yang relevan untuk menyelesaikan permasalahan nyata di
+berbagai bidang, seperti bisnis, pendidikan, industri, kesehatan, dan teknologi informasi, serta mengomunikasikan hasil analisis secara efektif.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar data mining, proses
+ekstraksi pengetahuan, dan teknik-teknik utama dalam analisis data.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+2
+Mahasiswa mampu mengidentifikasi dan menerapkan algoritma data
+mining seperti klasifikasi, klastering, dan asosiasi sesuai dengan
+karakteristik data.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+3
+Mahasiswa mampu mengolah dan menganalisis data menggunakan
+perangkat lunak data mining untuk menghasilkan informasi yang
+bermakna.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+4
+Mahasiswa mampu mengevaluasi hasil data mining berdasarkan metrik
+performa dan menginterpretasikan hasilnya untuk pengambilan
+keputusan.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 ML Introduction Ceramah
+Mahasiswa mampu menjelaskan konsep
+dasar data mining, machine learning, proses
+ekstraksi pengetahuan, serta peran data
+mining dalam analisis data.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1, 2, 3
+2 3 Numpy & Pandas I Ceramah
+Mahasiswa mampu menggunakan perangkat
+lunak atau bahasa pemrograman dasar untuk
+mengolah data, membaca dataset, dan
+memahami struktur data tabular.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+2, 3
+3 3
+Numpy & Pandas
+II
+Eksperimen/Praktek
+Mahasiswa mampu melakukan manipulasi,
+seleksi, transformasi, dan eksplorasi data
+menggunakan library pendukung data mining.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+2, 3
+4 1, 3
+Preprocessing
+Data I
+Ceramah
+Mahasiswa mampu menjelaskan pentingnya
+prapemrosesan data serta menerapkan teknik
+pembersihan data, penanganan missing
+value, dan transformasi data.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+5 1, 3
+Preprocessing
+Data II
+Eksperimen/Praktek
+Mahasiswa mampu menyiapkan data yang
+layak digunakan dalam proses pemodelan
+data mining melalui normalisasi, encoding,
+dan pembagian data.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+6 2, 3, 4
+Simple and
+Multiple Linear
+Regression I
+Ceramah
+Mahasiswa mampu memahami konsep
+regresi linear sederhana dan berganda,
+menerapkan model regresi, serta membaca
+hasil prediksi awal.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2, 3
+7 2, 3, 4
+Simple and
+Multiple Linear
+Regression II
+Eksperimen/Praktek
+Mahasiswa mampu menganalisis hasil model
+regresi, mengevaluasi performa prediksi, dan
+menginterpretasikan model untuk kebutuhan
+pengambilan keputusan.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2, 3
+8 2, 3
+Logistic, KNN,
+Decision I
+Ceramah
+Mahasiswa mampu mengidentifikasi dan
+menerapkan algoritma klasifikasi, seperti
+logistic regression, KNN, dan decision tree,
+sesuai karakteristik data.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+9 2, 3, 4
+Logistic, KNN,
+Decision II
+Eksperimen/Praktek
+Mahasiswa mampu membandingkan hasil
+beberapa algoritma klasifikasi, mengevaluasi
+performa model, dan menginterpretasikan
+hasil klasifikasi.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2, 3
+10 1, 3
+Feature
+Engineering I
+Ceramah
+Mahasiswa mampu menjelaskan konsep
+feature engineering dan menerapkan teknik
+pembentukan fitur untuk meningkatkan
+kualitas data.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2, 3
+11 3, 4
+Feature
+Engineering II
+Eksperimen/Praktek
+Mahasiswa mampu memilih, mengubah, dan
+mengevaluasi fitur yang relevan untuk
+meningkatkan performa model data mining.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2, 3
+12 2, 3
+Unsupervised
+Learning I
+Ceramah
+Mahasiswa mampu memahami konsep
+unsupervised learning serta menerapkan
+teknik klasterisasi untuk menemukan pola
+tersembunyi dalam data.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+13 2, 3, 4
+Unsupervised
+Learning II
+Eksperimen/Praktek
+Mahasiswa mampu menganalisis hasil
+klasterisasi, mengevaluasi kualitas cluster,
+dan menginterpretasikan pola data yang
+dihasilkan.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2, 3
+14 4
+Evaluasi Model
+dan Improvement I
+Ceramah
+Mahasiswa mampu mengevaluasi hasil data
+mining menggunakan metrik performa yang
+sesuai, seperti accuracy, precision, recall, F1-
+score, error, atau metrik evaluasi lainnya.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2, 3
+15 4
+Evaluasi Model
+dan Improvement
+II
+Eksperimen/Praktek
+Mahasiswa mampu melakukan perbaikan
+model berdasarkan hasil evaluasi serta
+menginterpretasikan hasil analisis untuk
+mendukung pengambilan keputusan.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2, 3
+16
+1, 2, 3,
+4
+Final Project Test Tugas/Kerja Mandiri
+Mahasiswa mampu menerapkan konsep,
+algoritma, pengolahan data, evaluasi model,
+dan interpretasi hasil data mining dalam
+bentuk proyek akhir.
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+3. Proyek
+1 x 50
+menit
+1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 2.5 2.5
+b. Kuis 0
+c. Tugas 20 5.0 5.0 5.0 5.0
+d. UTS 0
+e. UAS 25 5.0 5.0 5.0 10.0
+2. Partisipatif
+a. Studi Kasus 50 12.0 12.0 12.0 14.0
+b. Team Based Project 0
+TOTAL 100 24.5 24.5 22 29
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60170-Praktik Data Mining (1 sks) = 44.8 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 7 1190
+2 Tugas/Kerja Mandiri 1 600
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 8 800
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 2590 menit
+Total dalam Jam 43.17 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Han, J., Kamber, M., & Pei, J. (2012). Data mining: Concepts and techniques (3rd ed.). Morgan Kaufmann.
+1.
+Tan, P.-N., Steinbach, M., & Kumar, V. (2006). Introduction to data mining. Pearson Addison-Wesley.
+2.
+Provost, F., & Fawcett, T. (2013). Data science for business: What you need to know about data mining and data-analytic thinking. O'Reilly Media.
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Handaru Jati ST., M.M., M.T., Ph.D.
+NIP: 197405111999031002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60170-2025-2-I.1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

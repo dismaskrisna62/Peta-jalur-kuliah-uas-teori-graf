@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peta Jalur Kuliah — Kurikulum TI FT UNY 2025</title>
+<link rel="stylesheet" href="style.css?v=zp2">
+</head>
+<body class="simple">
+<header class="top">
+  <div class="title">
+    <p class="eyebrow">UAS Teori Graf · Kurikulum 2025 S1 Teknologi Informasi FT UNY</p>
+    <h1>Peta Jalur Kuliah: kalau gagal satu mata kuliah, apakah lulusnya mundur?</h1>
+    <p class="lede simp">Lihat mata kuliah mana yang sebaiknya lulus lebih dulu, pilih konsentrasi, lalu coba "gagalkan" mata kuliah untuk melihat dampaknya pada waktu lulus.</p>
+    <p class="lede adv">Kurikulum dimodelkan sebagai <b>graf berarah, asiklik (DAG), dan berbobot</b>: simpul = mata kuliah (bobot SKS), sisi = prasyarat buatan yang diturunkan dari isi 94 RPS resmi (bobot kemiripan isi).</p>
+  </div>
+  <div class="top-right">
+    <div class="mode" role="group" aria-label="Mode tampilan">
+      <button data-mode="simple" aria-pressed="true">Sederhana</button>
+      <button data-mode="adv" aria-pressed="false">Lanjutan</button>
+    </div>
+    <dl class="stats adv" id="stats"></dl>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button role="tab" data-tab="home" aria-selected="true">Beranda</button>
+  <button role="tab" data-tab="graf">Peta mata kuliah</button>
+  <button role="tab" data-tab="cek">Cek mata kuliahku</button>
+  <button role="tab" data-tab="sim">Rencana &amp; simulasi</button>
+  <button role="tab" data-tab="metrik">Analisis lanjutan</button>
+  <button role="tab" data-tab="data">Sumber &amp; asumsi</button>
+</nav>
+
+<!-- BERANDA -->
+<section class="tab" id="tab-home">
+  <div class="wide home" id="home"></div>
+</section>
+
+<!-- PETA -->
+<section class="tab" id="tab-graf" hidden>
+  <aside class="controls">
+    <label>Mata kuliah yang ditampilkan
+      <select id="f-konsentrasi">
+        <option value="wajib">Hanya mata kuliah wajib</option>
+        <option value="software">Wajib + pilihan Software Development</option>
+        <option value="jaringan">Wajib + pilihan Jaringan</option>
+        <option value="multimedia">Wajib + pilihan Multimedia</option>
+        <option value="semua">Semua (103 mata kuliah)</option>
+      </select>
+    </label>
+    <label>Panah yang ditampilkan
+      <select id="f-keyakinan">
+        <option value="rendah">Semua perkiraan</option>
+        <option value="sedang">Hanya yang cukup yakin</option>
+        <option value="tinggi">Hanya yang sangat yakin</option>
+      </select>
+    </label>
+    <label>Sorot rantai
+      <select id="f-jalur">
+        <option value="">Tidak ada</option>
+        <option value="longest_path_sks">Rantai terberat (paling banyak SKS)</option>
+        <option value="longest_path">Rantai terpanjang (paling banyak MK)</option>
+        <option value="main_path">Rantai utama (main path, SPC)</option>
+      </select>
+    </label>
+    <label class="adv">Ukuran simpul
+      <select id="f-ukuran">
+        <option value="kompleksitas_sks">Kompleksitas (SKS)</option>
+        <option value="blocking_sks">SKS tertahan (blocking)</option>
+        <option value="pagerank_rev_w">PageRank terbalik (berbobot)</option>
+        <option value="sks">SKS mata kuliah</option>
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" id="f-isolasi" checked> Tampilkan MK yang tidak punya panah</label>
+    <div class="legend" id="legend"></div>
+  </aside>
+  <div class="canvas-wrap">
+    <div class="howto"><b>Cara membaca:</b> setiap simpul adalah mata kuliah, disusun per semester; bentuk dan warnanya menunjukkan tipe (lihat legenda di kiri). Panah <b>A → B</b> artinya A sebaiknya lulus sebelum B. Arahkan kursor ke satu mata kuliah: <span class="c-up">biru muda</span> = harus lulus dulu, <span class="c-down">oranye</span> = ikut tertunda kalau gagal. Klik untuk melihat penjelasannya.</div>
+    <svg id="graph" role="img" aria-label="Peta prasyarat mata kuliah"></svg>
+  </div>
+  <aside class="detail" id="detail" hidden></aside>
+</section>
+
+<!-- CEK MATA KULIAHKU (untuk mahasiswa awal) -->
+<section class="tab" id="tab-cek" hidden>
+  <div class="wide cek">
+    <p class="lede-cek">Untuk mahasiswa yang baru mulai: pilih semestermu, klik mata kuliah yang kamu khawatirkan, lalu lihat apakah kamu tetap bisa lulus tepat waktu.</p>
+    <div class="plan" id="start"></div>
+    <div class="verdict" id="verdict-c"></div>
+    <div class="story-box" id="story-c" hidden></div>
+    <div class="plan-step tl-head"><span class="step">3</span><h3>Jadwal kuliahmu dari semester 1 sampai lulus <small>tiap kolom = satu semester</small></h3></div>
+    <div class="timeline" id="timeline-c"></div>
+    <p class="hint">Warna kotak: <span class="chip-k pil">hijau muda</span> = mata kuliah pilihan · <span class="chip-k moved">kuning</span> = jadwalnya berubah · <span class="chip-k failed">merah</span> = tidak lulus, harus mengulang.
+      Mata kuliah pilihan semester 4–6 memakai rencana konsentrasi <b id="cek-kons"></b>; ubah di tab <a href="#" data-goto="sim">Rencana &amp; simulasi</a>.</p>
+  </div>
+</section>
+
+<!-- RENCANA & SIMULASI -->
+<section class="tab" id="tab-sim" hidden>
+  <aside class="controls">
+    <div class="plan-step"><span class="step">3</span><h3>Coba gagalkan mata kuliah</h3></div>
+    <p class="hint">Pilih contoh di bawah, atau centang sendiri mata kuliah yang "tidak lulus".</p>
+    <div class="presets" id="presets"></div>
+    <label>Maksimal SKS per semester: <b id="cap-val">24</b>
+      <input type="range" id="cap" min="18" max="24" step="1" value="24">
+    </label>
+    <h3>Mata kuliah yang gagal <button class="link" id="reset">hapus semua</button></h3>
+    <input type="search" id="cari" placeholder="Cari mata kuliah…">
+    <div class="picklist" id="picklist"></div>
+  </aside>
+  <div class="sim-main">
+    <div class="plan" id="plan"></div>
+    <div class="verdict" id="verdict"></div>
+    <div class="story-box" id="story" hidden></div>
+    <div class="timeline" id="timeline"></div>
+    <p class="hint">Warna kotak: <span class="chip-k pil">hijau muda</span> = mata kuliah pilihan · <span class="chip-k moved">kuning</span> = jadwalnya berubah · <span class="chip-k failed">merah</span> = tidak lulus, harus mengulang. Aturan lengkap ada di tab "Sumber &amp; asumsi".</p>
+  </div>
+</section>
+
+<!-- ANALISIS LANJUTAN -->
+<section class="tab" id="tab-metrik" hidden>
+  <div class="wide">
+    <p class="note simp">Bagian ini berisi angka-angka teknis teori graf untuk pembaca yang ingin mendalami. Ringkasannya dalam bahasa sehari-hari ada di <a href="#" data-goto="home">Beranda</a>.</p>
+    <div class="cards" id="cards"></div>
+    <h2 id="t-sim-title">Uji gagal tunggal</h2>
+    <div class="table-wrap"><table id="t-sim"></table></div>
+    <h2>Metrik graf per mata kuliah <small>(klik judul kolom untuk mengurutkan)</small></h2>
+    <div class="table-wrap"><table id="t-metrik"></table></div>
+  </div>
+</section>
+
+<!-- SUMBER -->
+<section class="tab" id="tab-data" hidden>
+  <div class="wide prose" id="about"></div>
+</section>
+
+<div class="tip" id="tip" hidden></div>
+<script src="data.js?v=link1"></script>
+<script src="app.js?v=zp2"></script>
+</body>
+</html>

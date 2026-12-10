@@ -1,0 +1,385 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Keamanan Siber/INF60238
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr.Phil Rahmatul Irfan S.T., M.T.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membahas konsep dasar keamanan informasi dan keamanan siber, meliputi ancaman dan kerentanan sistem, prinsip kerahasiaan, integritas, dan
+ketersediaan (CIA), pengenalan kriptografi, keamanan jaringan, keamanan aplikasi, manajemen insiden, serta aspek kebijakan dan regulasi. Mahasiswa
+diharapkan mampu menganalisis risiko keamanan, menerapkan kontrol teknis dasar, dan menyusun rekomendasi peningkatan keamanan pada konteks dunia
+nyata.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar, prinsip, model, dan
+kerangka kerja keamanan siber, termasuk kerahasiaan, integritas, dan
+ketersediaan informasi.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+2
+Mahasiswa mampu menganalisis ancaman, kerentanan, dan risiko
+keamanan pada sistem informasi dan jaringan komputer, serta
+menentukan langkah mitigasinya.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+3
+Mahasiswa mampu menerapkan teknologi, teknik, dan prosedur
+keamanan siber seperti enkripsi, firewall, IDS/IPS, VPN, serta autentikasi
+untuk melindungi aset digital.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+4
+Mahasiswa mampu menyusun dan mengevaluasi rencana keamanan
+siber, termasuk kebijakan, prosedur respons insiden, dan kepatuhan
+terhadap hukum serta etika profesional.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengantar
+Keamanan Siber dan
+Keamanan Informasi
+(CIA, aset, ancaman,
+kerentanan, risiko)
+1. Ceramah
+2. Membaca
+Referensi
+Mahasiswa memperoleh pengalaman belajar
+dalam memahami konsep dasar keamanan siber
+dan keamanan informasi sebagai fondasi
+perlindungan data dan sistem informasi di era
+digital. Pembelajaran dimulai dengan pengenalan
+prinsip utama keamanan informasi yaitu
+Confidentiality, Integrity, dan Availability (CIA
+Triad) sebagai dasar dalam menjaga kerahasiaan,
+keutuhan, dan ketersediaan informasi. Mahasiswa
+mempelajari identifikasi dan klasifikasi aset
+informasi, baik berupa perangkat keras, perangkat
+lunak, data, jaringan, maupun sumber daya
+manusia yang memiliki nilai penting dalam
+organisasi. Selain itu, mahasiswa menganalisis
+berbagai bentuk ancaman (threats) seperti
+malware, phishing, social engineering, pencurian
+data, dan serangan siber lainnya yang dapat
+mengganggu keamanan sistem. Dalam proses
+pembelajaran, mahasiswa juga mempelajari
+konsep kerentanan (vulnerability) pada sistem
+dan jaringan, termasuk kelemahan konfigurasi,
+kesalahan pengguna, serta celah keamanan
+perangkat lunak. Selanjutnya mahasiswa dilatih
+melakukan analisis risiko keamanan informasi
+dengan menghubungkan aset, ancaman, dan
+kerentanan untuk menentukan tingkat dampak
+dan kemungkinan terjadinya insiden keamanan.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2, 3
+2 1
+Jenis Serangan
+Siber (malware, DoS,
+phishing, social
+engineering, insider
+threat)
+Ceramah
+Mahasiswa memperoleh pengalaman belajar
+dalam memahami berbagai jenis serangan siber
+yang umum terjadi pada sistem informasi,
+jaringan komputer, dan lingkungan digital.
+Pembelajaran difokuskan pada pengenalan
+karakteristik, cara kerja, dampak, serta strategi
+mitigasi terhadap ancaman keamanan siber.
+Mahasiswa mempelajari berbagai jenis malware
+seperti virus, worm, trojan, ransomware, dan
+spyware yang dapat merusak sistem maupun
+mencuri informasi penting. Selain itu, mahasiswa
+memahami konsep dan mekanisme serangan
+Denial of Service (DoS/DDoS) yang bertujuan
+mengganggu ketersediaan layanan dengan
+membebani sistem atau jaringan secara
+berlebihan. Pada materi phishing, mahasiswa
+mempelajari teknik penipuan digital yang
+digunakan untuk memperoleh data sensitif seperti
+kata sandi, akun, atau informasi pribadi melalui
+email, website palsu, maupun media sosial.
+Pembelajaran juga mencakup social engineering,
+yaitu teknik manipulasi psikologis terhadap
+pengguna untuk mendapatkan akses atau
+informasi tertentu. Mahasiswa juga dikenalkan
+pada ancaman insider threat, yaitu risiko
+keamanan yang berasal dari individu di dalam
+organisasi, baik disengaja maupun tidak
+disengaja, yang dapat menyebabkan kebocoran
+data, penyalahgunaan akses, atau gangguan
+operasional.
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+3 2
+Konsep Kriptografi
+Dasar (cipher,
+hashing, enkripsi
+simetris & asimetris)
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Mahasiswa memperoleh pengalaman belajar
+dalam memahami konsep dasar kriptografi
+sebagai salah satu mekanisme utama dalam
+menjaga keamanan data dan komunikasi digital.
+Pembelajaran difokuskan pada prinsip
+perlindungan informasi melalui proses
+penyandian, autentikasi, dan integritas data.
+Mahasiswa mempelajari konsep cipher sebagai
+teknik dasar penyandian pesan untuk mengubah
+informasi asli (plaintext) menjadi bentuk tersandi
+(ciphertext) agar tidak dapat dibaca oleh pihak
+yang tidak berwenang. Selain itu, mahasiswa
+memahami berbagai metode kriptografi klasik
+maupun modern yang digunakan dalam sistem
+keamanan informasi. Pada materi hashing,
+mahasiswa mempelajari fungsi hash untuk
+menghasilkan representasi unik dari suatu data
+yang digunakan dalam verifikasi integritas data,
+autentikasi, dan penyimpanan kata sandi secara
+aman. Mahasiswa juga mempelajari karakteristik
+fungsi hash seperti one-way function dan collision
+resistance. Mahasiswa selanjutnya mempelajari
+konsep enkripsi simetris, yaitu metode enkripsi
+yang menggunakan satu kunci yang sama untuk
+proses enkripsi dan dekripsi, beserta kelebihan
+dan keterbatasannya dalam implementasi
+keamanan data. Selain itu, mahasiswa
+memahami enkripsi asimetris yang menggunakan
+pasangan kunci publik dan kunci privat dalam
+proses pengamanan komunikasi dan pertukaran
+data secara aman.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50
+menit
+1, 2
+4 2, 3
+Keamanan Jaringan
+(firewall, IDS/IPS,
+segmentasi jaringan)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca
+Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+5 2
+Keamanan Sistem
+Operasi (hardening,
+permission,
+patching)
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2, 3
+6 2, 3
+Keamanan Aplikasi
+Web (OWASP Top
+10 - pengantar XSS,
+SQLi, CSRF)
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2, 3
+7 2, 3
+Autentikasi,
+Otorisasi, dan
+Manajemen Identitas
+(IAM, password
+policy, MFA)
+1. Ceramah
+2. Membaca
+Referensi
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2, 3
+8 1, 2 UTS
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. UTS
+2 x 50
+menit
+1, 2, 3
+9 3
+Keamanan Cloud
+(shared responsibility
+model, risiko cloud,
+kontrol keamanan)
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca
+Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2, 3
+10 3, 4
+Keamanan Mobile &
+IoT (risiko, firmware,
+enkripsi, botnet)
+1. Ceramah
+2. Membaca
+Referensi
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2, 3
+11 3, 4
+Perlindungan Data &
+Regulasi (UU PDP,
+UU ITE, kebijakan
+keamanan
+organisasi)
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2, 3, 4, 5
+12 3, 4
+Manajemen Insiden
+& Forensik Digital
+Dasar
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2, 3, 4, 5
+13 3, 4
+Penyusunan
+Kebijakan
+Keamanan &
+Security Awareness
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4, 5
+14 3, 4
+Proyek Akhir:
+Penyusunan
+Laporan Mini
+Security Assessment
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2, 3, 4, 5
+15 3, 4
+Presentasi dan
+Evaluasi Proyek
+Akhir
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2, 3, 4, 5
+16 3, 4 UAS Ceramah
+1. Kehadiran/Keaktifan
+2. UAS
+2 x 50
+menit
+1, 2, 3, 4, 5
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 1.0 1.0 1.0 2.0
+b. Kuis 5 1.0 1.0 2.0 1.0
+c. Tugas 5 1.0 1.0 2.0 1.0
+d. UTS 15 5.0 10.0
+e. UAS 20 10.0 10.0
+2. Partisipatif
+a. Studi Kasus 50 10.0 10.0 10.0 20.0
+b. Team Based Project 0
+TOTAL 100 18 23 25 34
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60238-Keamanan Siber (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 2 1200
+3 Demonstrasi 1 360
+4 Membaca Referensi 7 840
+5 Term Paper 0 0
+6 Ceramah 16 1600
+7 Diskusi 2 1200
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5380 menit
+Total dalam Jam 89.67 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Pfleeger, C. P., Pfleeger, S. L., & Margulies, J. (2015). Security in Computing (5th ed.). Pearson.
+1.
+Stallings, W., & Brown, L. (2018). Computer Security: Principles and Practice (4th ed.). Pearson.
+2.
+Whitman, M. E., & Mattord, H. J. (2022). Principles of Information Security (7th ed.). Cengage Learning.
+3.
+Shinder, D. L., & Cross, M. (2018). Scene of the Cybercrime: Inside Cybercrime Investigations (2nd ed.). Syngress.
+4.
+Bishop, M. (2018). Computer Security: Art and Science (2nd ed.). Addison-Wesley.
+5.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr.Phil Rahmatul Irfan S.T., M.T.
+NIP: 197905172006041002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60238-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

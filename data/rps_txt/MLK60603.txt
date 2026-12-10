@@ -1,0 +1,484 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Industri/MLK60603
+Jumlah SKS : 6
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Ir. Bekti Wulandari S.Pd.T., M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Praktik Industri merupakan mata kuliah lapangan, memiliki bobot 6 sks. Mata kuliah ini bertujuan untuk memberikan bekal pengalaman bekerja di
+industri yang sesuai dan relevan dengan program studi yang ada selama 3 bulan. Ketentuan dan prosedur administrasinya diatur tersendiri pada buku Pedoman
+Praktik Industri.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu mengidentifikasi struktur organisasi, proses bisnis, dan sistem
+kerja di industri teknologi informasi.
+Lulusan mampu menunjukkan keterampilan komunikasi yang efektif
+dengan pemangku kepentingan.
+2
+Mahasiswa mampu menerapkan pengetahuan dan keterampilan teknologi informasi
+dalam menyelesaikan tugas atau proyek di lingkungan industri.
+Lulusan mampu menunjukkan keterampilan komunikasi yang efektif
+dengan pemangku kepentingan.
+3
+Mahasiswa mampu menganalisis permasalahan nyata di industri dan memberikan
+solusi berbasis teknologi informasi secara profesional.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+4
+Mahasiswa mampu menunjukkan sikap disiplin, etis, komunikatif, dan bertanggung
+jawab dalam bekerja secara individu maupun tim di lingkungan kerja industri.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1, 2
+(1) Ruang lingkup Praktik
+Industri, (2) Syarat-syarat
+akademik dan
+administratif Praktik
+Industri, (3) Pembuatan
+Draft proposal Praktik
+Industri
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Memahami tentang ruang
+lingkup Praktik Industri, (2)
+Syarat-syarat akademik dan
+administratif Praktik Industri
+Tingkat pemahaman tentang
+ruang lingkup Praktik Industri,
+(2) Syarat-syarat akademik
+dan administratif Praktik
+Industri
+1.
+Kehadiran/Keaktifan
+2. Tugas
+6 x 50
+menit
+1, 2
+2 1, 2
+(1) Melengkapi syarat
+syarat akademik dan
+administratif kegiatan
+Praktik Industri, (2)
+Menyusun Proposal
+kegiatan Praktik Industri,
+(3) Mengajukan proposal
+magang kepada
+lembaga/perusahaan
+tempat Praktik industri.
+1. Ceramah
+2. Diskusi
+3. Kerja
+Lapangan
+4. Membaca
+Referensi
+Memahami syarat-syarat
+akademik dan administratif
+kegiatan Praktik Industri dan
+metode penyusunan
+proposal kegiatan Praktik
+Industri.
+Tingkat pemahaman tentang
+syarat-syarat akademik dan
+administratif kegiatan Praktik
+Industri dan metode
+penyusunan proposal
+kegiatan Praktik Industri.
+Kehadiran/Keaktifan
+6 x 50
+menit
+1, 2
+3 1, 2
+Pelaksanaan kegiatan
+Praktik Industri
+1. Kerja
+Lapangan
+2. Membaca
+Referensi
+Memahami tugas-tugas dan
+kegiatan proses produksi di
+industri/perusahaan yang
+ditempati.
+Tingkat pemahaman tentang
+tugas-tugas dan kegiatan
+proses produksi di
+industri/perusahaan yang
+ditempati.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+6 x 50
+menit
+1, 2
+4 1, 2
+Pelaksanaan kegiatan
+Praktik Industri
+1. Diskusi
+2. Kerja
+Lapangan
+3. Membaca
+Referensi
+Memahami tugas-tugas dan
+kegiatan proses produksi di
+industri/perusahaan yang
+ditempati.
+Tingkat pemahaman tentang
+tugas-tugas dan kegiatan
+proses produksi di
+industri/perusahaan yang
+ditempati.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+6 x 50
+menit
+1, 2
+5 1, 2
+Pelaksanaan kegiatan
+Praktik Industri
+1. Kerja
+Lapangan
+2. Membaca
+Referensi
+Memahami tugas-tugas dan
+kegiatan proses produksi di
+industri/perusahaan yang
+ditempati.
+Tingkat pemahaman tentang
+tugas-tugas dan kegiatan
+proses produksi di
+industri/perusahaan yang
+ditempati.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+6 x 50
+menit
+1, 2
+6 2, 3
+Pelaksanaan kegiatan
+Praktik Industri
+1. Diskusi
+2. Kerja
+Lapangan
+3. Membaca
+Referensi
+Memahami tugas-tugas dan
+kegiatan proses produksi di
+industri/perusahaan yang
+ditempati.
+Tingkat pemahaman tentang
+tugas-tugas dan kegiatan
+proses produksi di
+industri/perusahaan yang
+ditempati.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+6 x 50
+menit
+1, 2
+7 2, 3
+Pelaksanaan kegiatan
+Praktik Industri
+1. Kerja
+Lapangan
+2. Membaca
+Referensi
+Memahami tugas-tugas dan
+kegiatan proses produksi di
+industri/perusahaan yang
+ditempati.
+Tingkat pemahaman tentang
+tugas-tugas dan kegiatan
+proses produksi di
+industri/perusahaan yang
+ditempati.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+6 x 50
+menit
+1, 2
+8 2, 3
+Pelaksanaan kegiatan
+Praktik Industri
+1. Kerja
+Lapangan
+2. Membaca
+Referensi
+Memahami tugas-tugas dan
+kegiatan proses produksi di
+industri/perusahaan yang
+ditempati.
+Tingkat pemahaman tentang
+tugas-tugas dan kegiatan
+proses produksi di
+industri/perusahaan yang
+ditempati.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+6 x 50
+menit
+1, 2
+9 2, 3
+Pelaksanaan kegiatan
+Praktik Industri
+1. Kerja
+Lapangan
+2. Membaca
+Referensi
+Memahami tugas-tugas dan
+kegiatan proses produksi di
+industri/perusahaan yang
+ditempati.
+Tingkat pemahaman tentang
+tugas-tugas dan kegiatan
+proses produksi di
+industri/perusahaan yang
+ditempati.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+6 x 50
+menit
+1, 2
+10 2, 3
+Pelaksanaan kegiatan
+Praktik Industri
+1. Diskusi
+2. Kerja
+Lapangan
+3. Membaca
+Referensi
+Memahami tugas-tugas dan
+kegiatan proses produksi di
+industri/perusahaan yang
+ditempati.
+Tingkat pemahaman tentang
+tugas-tugas dan kegiatan
+proses produksi di
+industri/perusahaan yang
+ditempati.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+6 x 50
+menit
+1, 2
+11 3, 4
+Pelaksanaan kegiatan
+Praktik Industri
+1. Kerja
+Lapangan
+2. Membaca
+Referensi
+Memahami tugas-tugas dan
+kegiatan proses produksi di
+industri/perusahaan yang
+ditempati.
+Tingkat pemahaman tentang
+tugas-tugas dan kegiatan
+proses produksi di
+industri/perusahaan yang
+ditempati.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+6 x 50
+menit
+1, 2
+12 3, 4
+Pelaksanaan kegiatan
+Praktik Industri
+1. Diskusi
+2. Kerja
+Lapangan
+3. Membaca
+Referensi
+Memahami tugas-tugas dan
+kegiatan proses produksi di
+industri/perusahaan yang
+ditempati.
+Tingkat pemahaman tentang
+tugas-tugas dan kegiatan
+proses produksi di
+industri/perusahaan yang
+ditempati.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+6 x 50
+menit
+1, 2
+13 3, 4
+Pelaksanaan kegiatan
+Praktik Industri
+1. Diskusi
+2. Kerja
+Lapangan
+3. Membaca
+Referensi
+Memahami tugas-tugas dan
+kegiatan proses produksi di
+industri/perusahaan yang
+ditempati.
+Tingkat pemahaman tentang
+tugas-tugas dan kegiatan
+proses produksi di
+industri/perusahaan yang
+ditempati.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+6 x 50
+menit
+1, 2
+14 3, 4
+Pelaksanaan kegiatan
+Praktik Industri
+1. Kerja
+Lapangan
+2. Membaca
+Referensi
+Memahami tugas-tugas dan
+kegiatan proses produksi di
+industri/perusahaan yang
+ditempati.
+Tingkat pemahaman tentang
+tugas-tugas dan kegiatan
+proses produksi di
+industri/perusahaan yang
+ditempati.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+6 x 50
+menit
+1, 2
+15 3, 4
+Penyusunan laporan
+Praktik Industri
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+Memahami kondisi
+industri/perusahaan yang
+menjadi latar belakang
+munculnya berbagai
+masalah di perusahaan
+Tingkat pemahaman tentang
+kondisi industri/perusahaan
+yang menjadi latar belakang
+munculnya berbagai masalah
+di perusahaan
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+6 x 50
+menit
+1, 2
+16 3, 4
+Ujian/evaluasi
+pelaksanaan Praktik
+Industri
+1. Diskusi
+2. Kuis/Evaluasi
+3. Membaca
+Referensi
+Memahami tentang kondisi
+industri/perusahaan yang
+menjadi latar belakang
+munculnya berbagai
+masalah di perusahaan.
+Tingkat pemahaman tentang
+kondisi industri/perusahaan
+yang menjadi latar belakang
+munculnya berbagai masalah
+di perusahaan.
+1.
+Kehadiran/Keaktifan
+2. UAS
+6 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 0
+c. Tugas 20
+d. UTS 0
+e. UAS 20
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK MLK60603-Praktik Industri (6 sks) = 268.8 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 2 1200
+3 Demonstrasi 0 0
+4 Membaca Referensi 16 1920
+5 Term Paper 0 0
+6 Ceramah 3 300
+7 Diskusi 8 4300
+8 Resitasi 0 0
+9 Kerja Lapangan 13 7800
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 15700 menit
+Total dalam Jam 261.67 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Tim Praktik Industri. (2021). Pedoman Praktik Industri Merdeka Belajar - Kampus Merdeka FT UNY 2021. Yogyakarta: Fakultas Teknik UNY.
+1.
+Rektor UNY. 2020. Peraturan Rektor UNY No. 5 tahun 2020 tentang Kurikulum Merdeka Belajar-Kampus Merdeka Program Sarjana dan Sarjana Terapan
+2.
+Universitas Negeri Yogyakarta. Yogyakarta: UNY.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Ir. Bekti Wulandari S.Pd.T., M.Pd.
+NIP: 198812242014042002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen :
+RPS-53714-MLK60603-2025-1-
+MGNG
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

@@ -1,0 +1,339 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Sistem Pendukung Keputusan/INF60231
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Tika Novita Sari S.Pd., M.Cs.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membekali mahasiswa dengan keterampilan praktis dalam merancang, mengimplementasikan, dan mengevaluasi Sistem Pendukung Keputusan
+(SPK) untuk membantu proses pengambilan keputusan di berbagai bidang. Melalui pendekatan berbasis proyek, mahasiswa akan mempelajari konsep dasar
+SPK, pengolahan data, penerapan metode pengambilan keputusan multikriteria, integrasi dengan teknologi informasi, serta penggunaan perangkat lunak
+pendukung. Pembelajaran difokuskan pada praktik langsung mulai dari identifikasi permasalahan, pemodelan data, pemilihan metode yang tepat, hingga
+pengujian dan presentasi solusi.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menerapkan teknologi sistem informasi
+dan konsep pengambilan keputusan
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+2
+Mahasiswa menerapkan tipe sistem pendukung keputusan
+yang digunakan di tempat kerja
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+3
+Mahasiswa mampu menganalisis kebutuhan penggunaan
+beberapa teknologi pengambilan keputusan sesuai kasus
+yang dihadapi
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+4
+Mahasiswa mampu membuat suatu desain sistem
+pengambilan keputusan
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengantar SPK,
+kontrak kuliah,
+pembagian
+kelompok
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+Memahami ruang lingkup,
+aturan perkuliahan, dan
+terbentuk kelompok kerja
+proyek
+Ketepatan menjelaskan
+konsep dasar SPK; keaktifan
+dalam pembentukan
+kelompok
+Kehadiran/Keaktifan
+2 x 50
+menit
+1
+2 1, 2
+Review paper
+SPK untuk
+memunculkan ide
+1. Diskusi
+2. Membaca Referensi
+Membaca dan menelaah
+paper SPK untuk menggali
+ide dan tren metode
+Kemampuan merangkum dan
+mengidentifikasi gap/ide dari
+minimal 3 paper
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+3 2, 3
+Analisis beberapa
+ide & penetapan 1
+ide
+1. Diskusi
+2. Demonstrasi
+3. Membaca Referensi
+Membandingkan beberapa
+alternatif ide dan memilih
+satu ide proyek
+Ketepatan analisis kelayakan
+ide; justifikasi pemilihan ide
+final
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1
+4 3
+Penentuan
+kriteria,
+subkriteria,
+alternatif
+1. Ceramah
+2. Diskusi
+Merumuskan kriteria,
+subkriteria, dan alternatif
+untuk kasus terpilih
+Kelengkapan dan relevansi
+kriteria/ subkriteria/ alternatif
+terhadap kasus
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1
+5 3 Metode SAW
+1. Demonstrasi
+2. Eksperimen/Praktek
+Menghitung normalisasi &
+skor akhir SAW
+Menerapkan SAW dengan
+hasil yang benar
+Studi Kasus
+2 x 50
+menit
+1
+6 3 Metode TOPSIS
+1. Demonstrasi
+2. Eksperimen/Praktek
+Normalisasi vektor & jarak
+solusi ideal
+Menerapkan TOPSIS secara
+lengkap
+Studi Kasus
+2 x 50
+menit
+1
+7 3
+Metode Profile
+Matching
+1. Demonstrasi
+2. Eksperimen/Praktek
+Menentukan gap, nilai CF &
+SF
+Menghasilkan ranking PM
+dengan benar
+1. Tugas
+2. Studi Kasus
+2 x 50
+menit
+1
+8 3 Metode AHP
+1. Demonstrasi
+2. Eksperimen/Praktek
+Menyusun pairwise,
+menghitung bobot & CR
+Menghasilkan bobot dengan
+CR < 0.1
+1. Tugas
+2. Studi Kasus
+2 x 50
+menit
+1
+9 3, 4
+Pemodelan SPK
+(integrasi metode)
+1. Diskusi
+2. Eksperimen/Praktek
+Menggabungkan metode &
+memvalidasi hasil
+Menentukan model SPK
+terbaik berdasarkan analisis
+1. Tugas
+2. Presentasi
+2 x 50
+menit
+1
+10 4
+Desain Database
+(ERD, relasi,
+tabel)
+1. Demonstrasi
+2. Eksperimen/Praktek
+Menyusun ERD & struktur
+tabel aplikasi
+Membuat desain database
+sesuai model SPK
+1. Tugas
+2. Presentasi
+2 x 50
+menit
+1
+11 4
+Implementasi
+Database
+Eksperimen/Praktek
+Membuat database di
+MySQL/PostgreSQL
+Mengimplementasikan
+database dengan benar
+Proyek
+2 x 50
+menit
+1
+12 4
+Implementasi
+Pemrograman
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+Membangun prototype
+aplikasi SPK
+Membuat aplikasi sesuai
+model & database
+Proyek
+2 x 50
+menit
+1
+13 4 Pengujian Sistem
+1. Diskusi
+2. Eksperimen/Praktek
+Melakukan blackbox
+testing, debugging, dan
+evaluasi model dengan
+nDCG
+Melakukan pengujian sistem
+dan model
+1. Tugas
+2. Proyek
+2 x 50
+menit
+1
+14 4
+Dokumentasi
+Paper Jurnal
+1. Ceramah
+2. Eksperimen/Praktek
+3. Resitasi
+Menulis artikel ilmiah
+(abstrak, pendahuluan,
+metode, hasil, dan
+pembahasan)
+Menyusun draft paper sesuai
+format SINTA
+1. Tugas
+2. Proyek
+2 x 50
+menit
+1
+15 4 Dokumentasi HKI
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+Menyusun manual user,
+alur sistem, screenshot
+Menyusun dokumen HKI
+lengkap & terstruktur
+1. Tugas
+2. Proyek
+2 x 50
+menit
+1
+16
+1, 2, 3,
+4
+Presentasi Final &
+Submission
+1. Diskusi
+2. Demonstrasi
+Presentasi aplikasi, model
+SPK, paper, dokumentasi
+Menjelaskan hasil proyek dan
+melakukan submission
+1. Presentasi
+2. Proyek
+3. UAS
+2 x 50
+menit
+1
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 10 2.5 2.5 2.5 2.5
+b. Kuis 0
+c. Tugas 20 10.0 10.0
+d. UTS 10 10.0
+e. UAS 10 10.0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50 12.5 12.5 12.5 12.5
+TOTAL 100 25 25 25 25
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60231-Praktik Sistem Pendukung Keputusan (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 11 1870
+2 Tugas/Kerja Mandiri 3 1260
+3 Demonstrasi 7 500
+4 Membaca Referensi 3 220
+5 Term Paper 0 0
+6 Ceramah 3 220
+7 Diskusi 7 1240
+8 Resitasi 1 360
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5670 menit
+Total dalam Jam 94.5 jam
+Keterangan: Beban kerja mahasiswa berlebih.
+F. REFERENSI
+Turban, Aronson, and Liang. (2005). Decision Support Systems and Intelligent Systems, Seventh Edition © . Prentice Hall.
+1.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Tika Novita Sari S.Pd., M.Cs.
+NIP: 199211072024062001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60231-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

@@ -1,0 +1,344 @@
+/* Deck web: tampilan sama dengan PPT Kelompok 7 (template Blue & Green Networking) */
+@font-face { font-family: "Agrandir"; src: url("assets/fonts/Agrandir-Bold.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-Bold.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-Italic.ttf") format("truetype"); font-style: italic; }
+
+:root {
+  --navy: #033C73; --navy2: #0B4C8A; --cyan: #09D1D7; --blue: #02A2D7; --dark: #231F20;
+  --ice: #EAF7FB; --pale: #E3F4F8; --sky: #B5E2F1; --grey: #8FA9C4; --lav: #B794F6;
+  --red: #E85D5D; --amber: #F5B942; --orange: #F5A04A; --green: #2ECC9A; --pink: #F27BA5; --muted: #5B6B7C;
+  --in: 96px; /* 1 inci PPT = 96 px kanvas */
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #021F3D; overflow: hidden; }
+body { font-family: Poppins, "Segoe UI", sans-serif; color: var(--dark); }
+
+/* ---------- kanvas 1920 x 1080, diskalakan agar pas layar ---------- */
+#stage { position: fixed; inset: 0; overflow: hidden; }
+#deck { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center; }
+.slide { position: absolute; inset: 0; overflow: hidden; visibility: hidden; z-index: 0; }
+.slide.active { visibility: visible; z-index: 2; }
+.slide.leaving { visibility: visible; z-index: 1; }
+.slide.dark { background: var(--navy); color: #fff; }
+.slide.light { background: #fff; }
+
+/* posisi absolut dalam inci (diisi deck.js dari data-box="x y w h") */
+[data-box] { position: absolute; }
+
+/* ---------- tipografi ---------- */
+.eyebrow { font: 700 20px/1.2 Poppins; letter-spacing: .02em; text-transform: uppercase; }
+.dark .eyebrow { color: #fff; } .light .eyebrow { color: var(--dark); }
+.h { font-family: Agrandir, Poppins; font-weight: 700; line-height: .95; margin: 0; letter-spacing: -.005em; }
+.dark .h { color: var(--cyan); } .light .h { color: var(--navy); }
+.t-sky { color: var(--sky) !important; } .t-cyan { color: var(--cyan) !important; } .t-blue { color: var(--blue) !important; }
+.t-muted { color: var(--muted) !important; } .t-navy { color: var(--navy) !important; } .t-white { color: #fff !important; }
+b, .b { font-weight: 700; }
+p { margin: 0; }
+
+/* ---------- komponen ---------- */
+.card { border-radius: 14px; padding: 24px 30px; }
+.card.navy { background: var(--navy); color: #fff; } .card.navy2 { background: var(--navy2); color: #fff; }
+.card.pale { background: var(--pale); color: var(--dark); } .card.white { background: #fff; color: var(--dark); }
+.badge { display: inline-grid; place-items: center; border-radius: 50%; background: var(--cyan); color: var(--navy);
+  font: 700 18px Agrandir, Poppins; flex: none; }
+.pill { display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; font: 700 16px Poppins; padding: 0 18px; }
+.row { display: flex; gap: 18px; align-items: flex-start; }
+.stack > * + * { margin-top: 14px; }
+.big { font: 700 54px/1 Agrandir, Poppins; }
+
+/* ---------- ornamen template ---------- */
+.deco { position: absolute; pointer-events: none; }
+.light .deco.molc { opacity: .3; }
+
+/* ---------- langkah (pengganti animasi klik PPT) ---------- */
+.step { opacity: 0; transition: opacity .45s ease; }
+.step.on { opacity: 1; }
+.hint { font: italic 15px Poppins; color: var(--sky); }
+.light .hint { color: var(--muted); }
+
+/* ---------- tombol "coba di simulasi" ---------- */
+.try { position: absolute; z-index: 5; display: inline-flex; gap: 10px; align-items: center; border: 0; cursor: pointer;
+  border-radius: 999px; padding: 12px 22px; font: 700 17px Poppins; background: var(--cyan); color: var(--navy);
+  box-shadow: 0 6px 20px rgba(2, 30, 60, .35); }
+.try svg { width: 18px; height: 18px; }
+
+/* ---------- simulasi langsung di slide ---------- */
+.live { position: absolute; border-radius: 16px; overflow: hidden; background: #053B70; box-shadow: 0 18px 50px rgba(0, 0, 0, .35); }
+.live .bar { height: 46px; display: flex; align-items: center; gap: 10px; padding: 0 16px; background: #072748; }
+.live .bar i { width: 13px; height: 13px; border-radius: 50%; display: inline-block; }
+.live .bar .tabs { display: flex; gap: 8px; margin-left: 18px; }
+.live .bar button { border: 0; cursor: pointer; border-radius: 999px; padding: 6px 16px; font: 700 14px Poppins;
+  background: #123F70; color: var(--sky); }
+.live .bar button[aria-pressed="true"] { background: var(--cyan); color: var(--navy); }
+.live .bar .url { margin-left: auto; font: 13px Poppins; color: var(--sky); opacity: .8; }
+.live iframe { width: 100%; height: calc(100% - 46px); border: 0; display: block; background: #053B70; }
+.live .bar #live-max { margin-left: 14px; background: rgba(255,255,255,.12); color: #fff; }
+.live .bar #live-max:hover { background: var(--cyan); color: var(--navy); }
+
+/* ---------- overlay simulasi ---------- */
+#overlay { position: fixed; inset: 0; z-index: 50; background: rgba(1, 18, 36, .72); display: none; place-items: center; }
+#overlay.open { display: grid; }
+#overlay .win { width: 98vw; height: 96vh; border-radius: 16px; overflow: hidden; background: #053B70;
+  display: flex; flex-direction: column; box-shadow: 0 30px 80px rgba(0, 0, 0, .5); }
+#overlay .head { display: flex; align-items: center; gap: 14px; padding: 12px 18px; background: #072748; color: #fff; font: 700 16px Poppins; }
+#overlay .head small { font-weight: 400; color: var(--sky); }
+#overlay .head button { margin-left: auto; border: 0; border-radius: 999px; padding: 8px 18px; cursor: pointer; font: 700 14px Poppins;
+  background: var(--cyan); color: var(--navy); }
+#overlay iframe { flex: 1; border: 0; width: 100%; }
+
+/* ---------- navigasi ---------- */
+#hud { position: fixed; left: 0; right: 0; bottom: 0; height: 44px; display: flex; align-items: center; gap: 14px; padding: 0 18px;
+  color: #CFE6F2; font: 13px Poppins; z-index: 20; background: linear-gradient(transparent, rgba(1, 18, 36, .75));
+  opacity: 0; transition: opacity .25s; }
+body:hover #hud, #hud:focus-within { opacity: 1; }
+#hud button { border: 0; background: rgba(255, 255, 255, .12); color: #fff; border-radius: 8px; padding: 6px 12px; cursor: pointer; font: 700 13px Poppins; }
+#hud button:hover { background: rgba(255, 255, 255, .22); }
+#hud .sp { flex: 1; }
+#progress { position: fixed; left: 0; top: 0; height: 4px; background: var(--cyan); z-index: 21; }
+
+/* ---------- ringkasan slide (tombol O) ---------- */
+#grid { position: fixed; inset: 0; z-index: 40; background: #021F3D; overflow: auto; padding: 40px; display: none; }
+#grid.open { display: block; }
+#grid h2 { color: #fff; font: 700 22px Poppins; margin: 0 0 20px; }
+#grid .thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+#grid .thumb { cursor: pointer; border-radius: 10px; overflow: hidden; background: #0B4C8A; border: 3px solid transparent; color: #fff; }
+#grid .thumb.cur { border-color: var(--cyan); }
+#grid .thumb .pv { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; }
+#grid .thumb .pv > .slide { transform-origin: 0 0; opacity: 1; visibility: visible; width: 1920px; height: 1080px; inset: auto; }
+#grid .slide, #grid .slide * { animation: none !important; }
+#grid .thumb p { padding: 8px 12px; font: 13px Poppins; }
+
+/* ---------- diagram SVG ---------- */
+svg.dg text { font-family: Poppins; }
+svg.dg .lbl { font-weight: 700; }
+.node-hover { cursor: pointer; }
+
+/* ---------- tabel perbedaan ---------- */
+.cmp { display: grid; grid-template-columns: 220px repeat(5, 154px); align-items: center; row-gap: 12px; }
+.cmp .q { font: 700 15px/1.15 Poppins; color: var(--navy); padding-left: 24px; }
+.cmp .v { justify-self: center; height: 68px; width: 124px; border-radius: 34px; display: grid; place-items: center; font: 700 14px Poppins; }
+.cmp .bg { grid-column: 1 / -1; height: 0; }
+
+/* ================================================================
+   SISTEM GERAK — token waktu & easing dipakai di semua animasi
+   ================================================================ */
+:root {
+  --ease-out: cubic-bezier(.22, .8, .2, 1);      /* masuk: cepat lalu melambat halus */
+  --ease-io: cubic-bezier(.65, 0, .35, 1);       /* perpindahan: lembut di awal & akhir */
+  --t-in: .7s;
+}
+/* tanpa perspective/backface permanen: slide diam dirender tajam (tidak jadi layer yang diperkecil);
+   perspektif hanya ada di dalam keyframe 3D, will-change hanya selama transisi */
+.slide.anim { will-change: transform, opacity; }
+
+/* ---------- transisi masuk (slide aktif) ---------- */
+.slide.active[data-enter="cine"]  { animation: in-cine .85s var(--ease-out) backwards; }
+.slide.active[data-enter="slide"] { animation: in-slide .65s var(--ease-io) backwards; }
+.slide.active[data-enter="d3"]    { animation: in-d3 .85s var(--ease-out) backwards; transform-origin: 50% 50%; }
+.slide.active[data-enter="rise"]  { animation: in-rise .72s var(--ease-io) backwards; }
+.slide.active[data-enter="morph"] { animation: in-fade .55s ease .12s backwards; }
+.slide.active[data-enter="fade"]  { animation: in-fade .48s ease backwards; }
+@keyframes in-cine  { from { opacity: 0; transform: scale(.96); } }
+@keyframes in-slide { from { transform: translateX(calc(var(--dir, 1) * 100%)); } }
+@keyframes in-d3    { from { opacity: 0; transform: perspective(2400px) translateX(calc(var(--dir, 1) * 16%)) rotateY(calc(var(--dir, 1) * -20deg)) scale(.94); } }
+@keyframes in-rise  { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes in-fade  { from { opacity: 0; } }
+
+/* ---------- transisi keluar (slide sebelumnya) ---------- */
+.slide.leaving[data-leave="cine"]  { animation: out-cine .6s ease forwards; }
+.slide.leaving[data-leave="slide"] { animation: out-slide .65s var(--ease-io) forwards; }
+.slide.leaving[data-leave="d3"]    { animation: out-d3 .7s var(--ease-io) forwards; }
+.slide.leaving[data-leave="rise"]  { animation: out-rise .72s var(--ease-io) forwards; }
+.slide.leaving[data-leave="morph"] { animation: out-fade .45s ease forwards; }
+.slide.leaving[data-leave="fade"]  { animation: out-fade .45s ease forwards; }
+@keyframes out-cine  { to { opacity: 0; transform: scale(1.02); } }
+@keyframes out-slide { to { transform: translateX(calc(var(--dir, 1) * -100%)); filter: brightness(.75); } }
+@keyframes out-d3    { from { transform: perspective(2400px); } to { opacity: 0; transform: perspective(2400px) translateX(calc(var(--dir, 1) * -16%)) rotateY(calc(var(--dir, 1) * 20deg)) scale(.94); } }
+@keyframes out-rise  { to { transform: translateY(-6%); opacity: .2; } }
+@keyframes out-fade  { to { opacity: 0; } }
+
+/* panel navy yang "berpindah bentuk" antar slide */
+.morph { position: absolute; z-index: 3; background: var(--navy); pointer-events: none; opacity: 0; transform-origin: 0 0; }
+
+/* ---------- isi slide: muncul bertahap ---------- */
+[data-from="left"]  { --fx: -56px; --fy: 0px; }
+[data-from="right"] { --fx: 56px; --fy: 0px; }
+.slide.active[data-enter] .rv { animation: var(--rvk, rv-in) var(--t-in) var(--ease-out) var(--d, 0ms) backwards; }
+@keyframes rv-in    { from { opacity: 0; transform: translate(var(--fx, 0px), var(--fy, 26px)); } }
+@keyframes rv-scale { from { opacity: 0; transform: translateY(16px) scale(.92); } }
+.slide.active[data-enter] .deco { animation: deco-in 1.5s var(--ease-out) .05s backwards; }
+@keyframes deco-in { from { opacity: 0; transform: translate(34px, -22px) scale(.9) rotate(-6deg); } }
+.slide.active[data-enter] .bleed { animation: in-fade .6s ease backwards; }
+.slide.active[data-enter="morph"] .bleed { animation: none; }
+
+/* judul: kata demi kata */
+.words .w { display: inline-block; overflow: hidden; vertical-align: top; padding: 0 .02em .16em; margin: 0 -.02em -.16em; }
+.words .w > * { display: inline-block; }
+.slide.active[data-enter] .words .w > * { animation: word-in .8s var(--ease-out) var(--d, 0ms) backwards; }
+@keyframes word-in { from { transform: translateY(112%); } }
+
+/* angka counter tidak bergoyang lebarnya */
+.big, .cnt { font-variant-numeric: tabular-nums; }
+
+/* ---------- grafik SVG ---------- */
+.edge-l { stroke-dasharray: 1 1; stroke-dashoffset: 1; }
+.edge-l.drawn { stroke-dashoffset: 0; transition: stroke-dashoffset .7s var(--ease-io) var(--ld, 0s); }
+.dg .nd { transform-box: fill-box; transform-origin: center; transition: transform .25s var(--ease-out); }
+.slide.active[data-enter] .dg .pop { animation: nd-pop .55s var(--ease-out) var(--pd, 0ms) backwards; }
+@keyframes nd-pop { from { opacity: 0; transform: scale(.82); } }
+.step.on .seq { animation: nd-pop .5s var(--ease-out) calc(var(--o) * 420ms + 60ms) backwards; transform-box: fill-box; transform-origin: center; }
+.dg .pulse { opacity: 0; transform-box: fill-box; transform-origin: center; }
+.slide.active .step.on .pulse { animation: pulse 2.4s ease-out 1.7s infinite; }
+@keyframes pulse { 0% { opacity: .9; transform: scale(1); } 100% { opacity: 0; transform: scale(1.28, 1.6); } }
+.step .grow { transform: scaleX(0); transform-box: fill-box; transform-origin: 0 50%; transition: transform .8s var(--ease-out) calc(var(--o, 0) * 70ms); }
+.step.on .grow { transform: none; }
+
+/* slide 7: tiga tahap pembentukan sisi */
+.mini { width: 124px; height: 74px; flex: none; overflow: visible; }
+.mini text { font: 700 11px Poppins; fill: #fff; text-anchor: middle; dominant-baseline: central; }
+.mini-a .ln { stroke: var(--navy); stroke-width: 3; stroke-dasharray: 1 1; }
+.mini-a .hd { fill: var(--navy); }
+.slide.active[data-enter] .mini-a .ln { animation: dash .7s var(--ease-io) .95s backwards; }
+.slide.active[data-enter] .mini-a .hd { animation: in-fade .25s ease 1.6s backwards; }
+.slide.active[data-enter] .mini-a .n2 { animation: in-fade .3s ease .8s backwards; }
+@keyframes dash { from { stroke-dashoffset: 1; } }
+.mini-b .tx rect { fill: #9FB7CC; }
+.mini-b .vb { transform-box: fill-box; transform-origin: 50% 100%; }
+.mini-b .cos { fill: var(--navy); font-size: 12px; }
+.slide.active[data-enter] .mini-b .tx { animation: tx-out 1.6s ease 1s backwards; }
+@keyframes tx-out { 0%, 35% { opacity: 1; } 100% { opacity: .12; } }
+.mini-b .tx { opacity: .12; }
+.slide.active[data-enter] .mini-b .vb { animation: vb-up .5s var(--ease-out) calc(1.5s + var(--i) * 60ms) backwards; }
+@keyframes vb-up { from { transform: scaleY(0); } }
+.slide.active[data-enter] .mini-b .cos { animation: in-fade .4s ease 2s backwards; }
+.mini-c line { stroke-width: 2.4; }
+.mini-c .cand { stroke: #9FB7CC; stroke-dasharray: 4 3; }
+.mini-c .bad { stroke: var(--red); }
+.mini-c .ok { stroke: var(--cyan); stroke-width: 3; stroke-dasharray: 1 1; }
+.mini-c .x { fill: var(--red); font-size: 20px; }
+.slide.active[data-enter] .mini-c .cand { animation: in-fade .4s ease 1.3s backwards; }
+.slide.active[data-enter] .mini-c .bad { animation: bad 1.6s ease 1.3s backwards; }
+@keyframes bad { 0% { opacity: 0; stroke: #9FB7CC; } 25% { opacity: 1; stroke: #9FB7CC; } 55% { opacity: 1; stroke: #E85D5D; } 100% { opacity: .25; stroke: #E85D5D; } }
+.mini-c .bad { opacity: .25; }
+.slide.active[data-enter] .mini-c .x { animation: x-in .5s var(--ease-out) 2s backwards; }
+@keyframes x-in { from { opacity: 0; transform: scale(.4); } }
+.mini-c .x { transform-box: fill-box; transform-origin: center; }
+.slide.active[data-enter] .mini-c .ok { animation: dash .6s var(--ease-io) 2.4s backwards; }
+.slide.active[data-enter] .mini-c .ok.o2 { animation-delay: 2.6s; }
+.slide.active[data-enter] .mini-c .bn { animation: bn 1.6s ease 1.3s backwards; }
+@keyframes bn { 0%, 55% { opacity: 1; } 100% { opacity: .35; } }
+.mini-c .bn { opacity: .35; }
+#conf .seg { transform-origin: 0 50%; }
+.slide.active[data-enter] #conf .seg { animation: seg-grow .9s var(--ease-out) calc(1150ms + var(--o) * 200ms) backwards; }
+@keyframes seg-grow { from { transform: scaleX(0); } }
+
+/* slide 3: sorotan temuan & dokumen melayang */
+.emph { position: absolute; overflow: hidden; }
+.emph::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 7px; background: var(--cyan); transform-origin: 50% 100%; }
+.emph::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(9, 209, 215, .28) 50%, transparent 70%); transform: translateX(120%); pointer-events: none; }
+.slide.active[data-enter] .emph::before { animation: bar-up .6s var(--ease-out) 1.3s backwards; }
+.slide.active[data-enter] .emph::after { animation: sweep 1.3s var(--ease-io) 1.6s backwards; }
+@keyframes bar-up { from { transform: scaleY(0); } }
+@keyframes sweep { from { transform: translateX(-120%); } }
+.slide.active[data-enter] .rv.float { animation: var(--rvk, rv-in) var(--t-in) var(--ease-out) var(--d, 0ms) backwards, float 7s ease-in-out 1.4s infinite; }
+@keyframes float { 50% { translate: 0 -7px; } }
+
+/* sorotan halus (Selalu / Di ujung, MK pasti telat) */
+.slide.active[data-enter] .hl { animation: hl 1.5s ease-out 1.9s 2 backwards; }
+.slide.active[data-enter] .rv.hl { animation: var(--rvk, rv-in) var(--t-in) var(--ease-out) var(--d, 0ms) backwards, hl 1.5s ease-out calc(var(--d, 0ms) + 900ms) 2; }
+@keyframes hl { 0% { box-shadow: 0 0 0 0 rgba(232, 93, 93, .55); } 100% { box-shadow: 0 0 0 16px rgba(232, 93, 93, 0); } }
+.kbar.first { box-shadow: 0 0 0 0 rgba(9, 209, 215, .5); }
+.slide.active .kbar.first { animation: hl-c 1.6s ease-out 1.6s 2; }
+@keyframes hl-c { 0% { box-shadow: 0 0 0 0 rgba(9, 209, 215, .6); } 100% { box-shadow: 0 0 0 14px rgba(9, 209, 215, 0); } }
+
+/* slide 13: rantai tersusun simpul demi simpul */
+.ch-c { transform-origin: 0 50%; }
+.slide.active[data-enter] .ch-n { --fx: -22px; --fy: 0px; animation: rv-in .55s var(--ease-out) calc(var(--row) * 520ms + var(--o) * 230ms + 520ms) backwards; }
+.slide.active[data-enter] .ch-c { animation: seg-grow .3s var(--ease-out) calc(var(--row) * 520ms + var(--o) * 230ms + 400ms) backwards; }
+
+/* slide 14: progres 197/209 */
+.prog { border-radius: 99px; background: rgba(255, 255, 255, .12); overflow: hidden; }
+.prog i { display: block; height: 100%; width: var(--p); background: linear-gradient(90deg, var(--blue), var(--cyan)); border-radius: 99px; transform-origin: 0 50%; }
+.slide.active[data-enter] .prog i { animation: seg-grow 1.3s var(--ease-out) calc(var(--d, 0ms) + 200ms) backwards; }
+
+/* slide 9: alur kerja menyala tahap demi tahap */
+.wf { transition: transform .35s var(--ease-out), box-shadow .35s, background-color .35s; }
+.wf .badge { transition: background-color .3s, color .3s, transform .3s var(--ease-out); }
+.wf:not(.done):not(.act) .badge { background: rgba(9, 209, 215, .22); color: #fff; }
+.wf.act, .wf:hover { background: #0E5AA0; box-shadow: 0 0 0 3px var(--cyan), 0 18px 40px rgba(9, 209, 215, .22); transform: translateY(-8px); }
+.wf.act .badge { transform: scale(1.08); }
+.wf-arrow { position: absolute; right: -25px; top: 170px; width: 21px; height: 3px; background: var(--cyan); transform: scaleX(0); transform-origin: 0 50%; transition: transform .35s var(--ease-out) .05s; }
+.wf-arrow::after { content: ""; position: absolute; right: -6px; top: -5.5px; border: 7px solid transparent; border-left: 9px solid var(--cyan); border-right: 0; }
+.wf.done .wf-arrow { transform: none; }
+
+/* slide 18: garis bawah menuju tanya jawab */
+.qa { display: inline-block; }
+.qa::after { content: ""; display: block; width: 210px; height: 4px; margin-top: 12px; border-radius: 4px; background: linear-gradient(90deg, var(--cyan), transparent); transform-origin: 0 50%; }
+.slide.active[data-enter] .qa::after { animation: seg-grow .9s var(--ease-out) 1.3s backwards; }
+
+/* ---------- latar jaringan ambient ---------- */
+.amb { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.amb .glow { position: absolute; width: 1150px; height: 1150px; border-radius: 50%; background: radial-gradient(closest-side, rgba(9, 209, 215, .2), rgba(9, 209, 215, 0)); }
+.amb .g1 { left: -12%; top: -30%; animation: glow-a 16s ease-in-out infinite alternate; }
+.amb .g2 { right: -14%; bottom: -40%; background: radial-gradient(closest-side, rgba(2, 162, 215, .22), rgba(2, 162, 215, 0)); animation: glow-b 20s ease-in-out infinite alternate; }
+@keyframes glow-a { to { transform: translate(140px, 90px) scale(1.12); } }
+@keyframes glow-b { to { transform: translate(-120px, -70px) scale(1.08); } }
+.amb svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.amb .net { animation: net-drift 28s ease-in-out infinite alternate; }
+@keyframes net-drift { to { transform: translate(-36px, 22px); } }
+.amb line { stroke: rgba(181, 226, 241, .16); stroke-width: 1.2; }
+.amb circle { fill: rgba(9, 209, 215, .55); animation: twinkle 4.5s ease-in-out var(--tw, 0s) infinite; }
+.amb .flow { stroke: rgba(9, 209, 215, .7); stroke-width: 2; stroke-dasharray: .08 .92; animation: flow 4s linear infinite; }
+@keyframes twinkle { 50% { opacity: .25; } }
+@keyframes flow { to { stroke-dashoffset: -1; } }
+.amb.light .glow { opacity: .55; }
+.amb.light line { stroke: rgba(3, 60, 115, .1); }
+.amb.light circle { fill: rgba(2, 162, 215, .35); }
+.slide:not(.active):not(.leaving) .amb, .slide:not(.active):not(.leaving) .amb * { animation-play-state: paused; }
+
+/* ---------- micro-interactions ---------- */
+.try { transition: transform .22s var(--ease-out), filter .22s, box-shadow .22s; }
+.try:hover { transform: translateY(-2px) scale(1.03); filter: brightness(1.06); box-shadow: 0 12px 28px rgba(2, 30, 60, .38); }
+.try:active { transform: scale(.98); }
+.try svg { transition: transform .22s var(--ease-out); }
+.try:hover svg { transform: translate(2px, -2px); }
+.card:not([data-box]):not(.wf) { transition: transform .3s var(--ease-out), box-shadow .3s; }
+.card:not([data-box]):not(.wf):hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(2, 30, 60, .16); }
+.dark .card:not([data-box]):not(.wf):hover { box-shadow: 0 14px 32px rgba(0, 0, 0, .32); }
+.dg .nd:hover { transform: scale(1.04); }
+.dg .nd:hover rect { stroke: var(--cyan); stroke-width: .035; }
+#hud button { transition: transform .2s var(--ease-out), background-color .2s; }
+#b-next:hover { transform: translateX(2px); }
+#b-prev:hover { transform: translateX(-2px); }
+#progress { transition: width .6s var(--ease-io); box-shadow: 0 0 12px rgba(9, 209, 215, .6); }
+
+/* ---------- ringkasan & cetak: tampilkan keadaan akhir ---------- */
+#grid .edge-l { stroke-dashoffset: 0; }
+#grid .mini-b .tx, #grid .mini-c .bad, #grid .mini-c .bn { opacity: .25; }
+
+/* ---------- hormati preferensi kurangi gerak ----------
+   Semua animasi isi dimatikan (keadaan akhir langsung tampil); antar slide hanya fade singkat. */
+@media (prefers-reduced-motion: reduce) {
+  .slide *, .slide *::before, .slide *::after { animation: none !important; transition: none !important; }
+  .slide.leaving { animation: out-fade .2s linear forwards !important; }
+  .slide.active[data-enter] { animation: in-fade .2s linear backwards !important; }
+  .morph, .amb { display: none !important; }
+}
+.reduce .slide *, .reduce .slide *::before, .reduce .slide *::after { animation: none !important; transition: none !important; }
+.reduce .slide.leaving { animation: out-fade .2s linear forwards !important; }
+.reduce .slide.active[data-enter] { animation: in-fade .2s linear backwards !important; }
+.reduce .morph, .reduce .amb { display: none !important; }
+
+@media print {
+  html, body { overflow: visible; background: #fff; }
+  #hud, #progress, .try, #overlay, #grid { display: none !important; }
+  #stage { position: static; display: block; }
+  #deck { transform: none !important; width: auto !important; height: auto !important; position: static; }
+  .slide { position: relative; opacity: 1; visibility: visible; width: 1920px; height: 1080px; page-break-after: always; }
+  .step { opacity: 1; }
+  .slide *, .slide { animation: none !important; }
+  .edge-l { stroke-dashoffset: 0 !important; }
+  .amb { display: none; }
+  .live iframe { display: none; }
+}

@@ -1,0 +1,216 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Aljabar Linear dan Persamaan Diferensial/INF60307
+Jumlah SKS : 3
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Akhsin Nurlayli S.Pd., M.Eng.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Matakuliah ini membahas dasar-dasar Aljabar Linier yang berkaitan dan dapat diterapkan pada bidang informatika. Materi mata kuliah ini memberikan konsep
+dasar matriks dan ruang vektor serta operasi-operasi yang terkait dengannya. Materi kuliah dalam satu semester mencakup: matriks dan operasinya, invers dan
+determinan matriks persegi, sistem persamaan linier dan solusinya, vektor pada bidang dan ruang, basis ruang vektor, ruang hasil kali dalam, transformasi linier,
+Regresi linear serta Aljabar linear dengan Numpy Python.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar aljabar linear dan persamaan
+diferensial serta keterkaitannya dalam pemodelan sistem teknologi informasi.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menyelesaikan masalah matematika yang melibatkan vektor,
+matriks, dan sistem persamaan linear secara analitis dan numerik.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu menerapkan metode penyelesaian persamaan diferensial dalam
+analisis dan simulasi fenomena dinamis di bidang teknologi informasi.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang
+dimiliki untuk mengambil keputusan yang tepat dalam
+menyelesaikan suatu permasalahan pekerjaan.
+4
+Mahasiswa mampu menggunakan perangkat lunak matematika untuk
+memvisualisasikan dan menginterpretasikan solusi dari aljabar linear dan
+persamaan diferensial dalam konteks aplikasi teknologi.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang
+dimiliki untuk mengambil keputusan yang tepat dalam
+menyelesaikan suatu permasalahan pekerjaan.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian Bentuk/ Metode Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Konsep matriks dan operasinya Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1, 2, 3
+2 1
+Operasi Perkalian Matrik dan
+Konsep Determinan, Invers
+Matrik
+1. Ceramah
+2. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1, 2, 3
+3 2 Terapan invers Matrik pada SPL
+1. Ceramah
+2. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1, 2, 3
+4 2 Eigenvalues & Eigenvector
+1. Ceramah
+2. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1, 2, 3
+5 2 PCA
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50 menit 1, 2, 3
+6 3 PCA dengan Python
+1. Demonstrasi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50 menit 1, 2, 3
+7 3 Gradient Descent
+1. Ceramah
+2. Tugas/Kerja Mandiri
+3. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3 x 50 menit 1, 2, 3
+8 3, 4 Linear Regression
+1. Demonstrasi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50 menit 1, 2, 3
+9 3
+Diferensial pada Gradient
+Descent dalam Python
+1. Eksperimen/Praktek
+2. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Proyek
+3 x 50 menit 1, 2, 3
+10 3, 4
+Implementasi probabilitas pada
+klasifikasi
+1. Demonstrasi
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50 menit 1, 2, 3
+11 3, 4
+Single perceptron dan
+evaluasinya
+1. Diskusi
+2. Kuis/Evaluasi
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50 menit 1, 2, 3
+12 3, 4
+Penyelesaian studi kasus
+menerapkan metode dalam
+aljabar linier dan diferensial
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50 menit 1, 2, 3
+13 4
+Diferensial pada multi layer
+perceptron
+1. Demonstrasi
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50 menit 1, 2, 3
+14 3, 4
+Diferensial untuk menurunkan
+eror pada training
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50 menit 1, 2, 3
+15 3, 4
+Diferensial untuk menurunkan
+eror pada training
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50 menit 1, 2, 3
+16 1, 2, 3, 4 UAS Kuis/Evaluasi UAS 3 x 50 menit 1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 10 2.5 2.5 2.5 2.5
+b. Kuis 5 5.0
+c. Tugas 10 2.5 2.5 2.5 2.5
+d. UTS 10 5.0 5.0
+e. UAS 15 15.0
+2. Partisipatif
+a. Studi Kasus 50 12.5 12.5 12.5 12.5
+b. Team Based Project 0
+TOTAL 100 27.5 22.5 17.5 32.5
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60307-Aljabar Linear dan Persamaan Diferensial (3 sks) = 134.4 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 6 1020
+2 Tugas/Kerja Mandiri 5 3000
+3 Demonstrasi 4 1440
+4 Membaca Referensi 6 720
+5 Term Paper 0 0
+6 Ceramah 6 600
+7 Diskusi 1 600
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 5 900
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 8280 menit
+Total dalam Jam 138 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+G. Strang. Linear Algebra and Its Application - 3rd Edition, Cengage Learning, 2005.
+1.
+E. Kreyszig. Advanced Engineering Mathematics - 10th Edition, John Wiley, 2011.
+2.
+H. Anton, C. Rorres. Elementary Linear Algebra - Application Version - 10th Edition, John Wiley, 2010.
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Akhsin Nurlayli S.Pd., M.Eng.
+NIP: 199302222019032019
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60307-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

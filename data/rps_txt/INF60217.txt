@@ -1,0 +1,238 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Teori Graf dan Aplikasinya/INF60217
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Yuniar Indrihapsari S.T., M.Eng.
+Bahasa Pengantar :
+1. Bahasa Indonesia
+2. Bahasa Inggris
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membahas konsep dasar, algoritma, dan penerapan teori graf dalam bidang teknologi informasi dan penelitian ilmiah. Materi meliputi jenis-jenis
+graf, graf pohon, graf Euler dan Hamilton, algoritma lintasan terpendek, TSP, MST, planaritas, pewarnaan graf, analisis jejaring sosial, serta penggunaan
+perangkat lunak VOSviewer dengan data Scopus dan Web of Science. Pembelajaran dilaksanakan secara daring melalui ceramah, telaah artikel ilmiah, dan
+pembelajaran berbasis proyek.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar teori graf dan jenis-jenis graf yang
+digunakan dalam pemodelan masalah teknologi informasi.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menerapkan algoritma graf (seperti DFS, BFS, Dijkstra, Kruskal)
+untuk menyelesaikan masalah pemrograman yang berkaitan dengan jaringan atau
+struktur data.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang
+dimiliki untuk mengambil keputusan yang tepat dalam
+menyelesaikan suatu permasalahan pekerjaan.
+3
+Mahasiswa mampu mengimplementasikan struktur dan algoritma graf menggunakan
+bahasa pemrograman (Python, C++, atau Java) dalam bentuk proyek sederhana.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang
+dimiliki untuk mengambil keputusan yang tepat dalam
+menyelesaikan suatu permasalahan pekerjaan.
+4
+Mahasiswa mampu menganalisis efisiensi dan kompleksitas algoritma graf serta
+merancang solusi berbasis teori graf untuk permasalahan nyata di bidang teknologi
+informasi.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Sejarah Teori Graf
+1. Ceramah
+2. Diskusi
+Kehadiran/Keaktifan 2 x 50 menit 2, 3, 4
+2 1 Terminologi dalam Teori Graf
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 2, 3, 4
+3 1 Jenis-jenis Graf
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 2, 3
+4 1 Graf Pohon dan sifat-sifatnya
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 2, 3, 4
+5 1 Graf Pohon dan sifat-sifatnya
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 2, 3, 4
+6 2 Graf dan Digraf Hamilton
+1. Ceramah
+2. Diskusi
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1, 2, 4
+7 2 Algoritma Lintasan Terpendek
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1, 2
+8 2
+Algoritma TSP (Traveling Salesman
+Problem)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1, 4
+9 2
+Algoritma MST (Minimum Spanning
+Tree)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1
+10 2 Planaritas dan Pewarnaan Graf
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1
+11 3 Social Network Analysis
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+4. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1
+12 3
+Search Path Count, Search Path Link
+Count, Main Path Analysis, Edge-
+Betweenness Clustering
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1
+13 3
+Bibliography Riset (Demo VOSviewer
+dengan data dari Scopus dan WOS)
+1. Demonstrasi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1
+14 3 Study Kasus dari Artikel Ilmiah
+1. Tugas/Kerja Mandiri
+2. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50 menit 1
+15 4 Persiapan Final Project
+1. Ceramah
+2. Tugas/Kerja Mandiri
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50 menit 1
+16 4 Final Project Presentation
+1. Tugas/Kerja Mandiri
+2. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Proyek
+2 x 50 menit 1
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 0
+c. Tugas 10
+d. UTS 30
+e. UAS 0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60217-Teori Graf dan Aplikasinya (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 3 300
+2 Tugas/Kerja Mandiri 6 1400
+3 Demonstrasi 6 800
+4 Membaca Referensi 6 470
+5 Term Paper 0 0
+6 Ceramah 13 1050
+7 Diskusi 10 1600
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5620 menit
+Total dalam Jam 93.67 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Bondy, J, A. & Murty, U. S.R . (1977). Grafh Theory with Apllications. London. The Macmillan Press LTD.
+1.
+Buckley , F & Lewinter. M. (2003). A Friendly Introduction to Graph Theory. New Jersey, carson Education, Inc
+2.
+Munir, R. (2005). Matematika Diskrit. Bandung, Informatika Bandung.
+3.
+Rosen, Kenneth H. (2003). Discrete Mathematics and its Aplication. New York. The Mc graw-Hill.
+4.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Yuniar Indrihapsari S.T., M.Eng.
+NIP: 198206212010122002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60217-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

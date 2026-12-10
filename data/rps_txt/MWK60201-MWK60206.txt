@@ -1,0 +1,475 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Pendidikan Agama Islam/MWK60201
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Hamdhan Djainudin M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah PAI bertujuan untuk memperkuat iman mahasiswa dan bertakwa kepada Allah Swt. serta memiliki akhlak (karakter) mulia serta memperluas wawasan
+keilmuan dan hidup beragamanya, sehingga terbentuk mahasiswa Muslim yang berbudi pekerti luhur, berpikir filosofis, bersikap rasional dan dinamis, serta
+berpandangan luas, dengan memperhatikan tuntutan untuk menjalin harmoni antarsesama manusia baik dalam satu umat beragama maupun dengan umat
+beragama lain.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar ajaran Islam dan
+relevansinya dengan pengembangan ilmu pengetahuan dan
+teknologi.
+Lulusan mampu menunjukkan ketaatannya kepada Tuhan Yang Maha Esa dalam
+melaksanakan tanggung jawabnya, berperan sebagai warga negara yang bangga
+dan cinta tanah air, sehat jasmani dan rohani.
+2
+Mahasiswa mampu mengidentifikasi nilai-nilai etika dan moral Islam
+sebagai landasan dalam pengambilan keputusan di bidang teknologi
+informasi.
+Lulusan mampu menunjukkan ketaatannya kepada Tuhan Yang Maha Esa dalam
+melaksanakan tanggung jawabnya, berperan sebagai warga negara yang bangga
+dan cinta tanah air, sehat jasmani dan rohani.
+3
+Mahasiswa mampu menerapkan prinsip-prinsip keadilan, kejujuran,
+dan tanggung jawab sosial dalam praktik profesional sebagai insan
+teknologi yang beriman dan bertakwa.
+Lulusan mampu menunjukkan ketaatannya kepada Tuhan Yang Maha Esa dalam
+melaksanakan tanggung jawabnya, berperan sebagai warga negara yang bangga
+dan cinta tanah air, sehat jasmani dan rohani.
+4
+Mahasiswa mampu menganalisis isu-isu kontemporer dalam
+teknologi informasi dari perspektif Islam dan memberikan solusi yang
+sesuai dengan nilai-nilai keislaman.
+Lulusan mampu menunjukkan ketaatannya kepada Tuhan Yang Maha Esa dalam
+melaksanakan tanggung jawabnya, berperan sebagai warga negara yang bangga
+dan cinta tanah air, sehat jasmani dan rohani.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Melakukan orientasi dan kontrak kuliah
+PAI
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Kerja Lapangan
+5. Tugas/Kerja Mandiri
+6. Kuis/Evaluasi
+7. Membaca Referensi
+8. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+2 x 50
+menit
+1, 2, 3
+2 1
+Menganalisis hubungan manusia dan
+agama serta mengintegrasikan nilai-nilai
+pluralitas, keragaman, dan kesatuan.
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Kerja Lapangan
+5. Tugas/Kerja Mandiri
+6. Kuis/Evaluasi
+7. Membaca Referensi
+8. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+3, 4, 5
+3 1
+Menganalisis agama Islam sebagai
+agama ???????? ????
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Kuis/Evaluasi
+7. Membaca Referensi
+8. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+5, 7, 8
+4 2
+Menganalisis agama Islam sebagai
+agama ???????? ???? Menjadikan
+sumber-sumber ajaran Islam sebagai
+acuan dalam memahami dan
+mengamalkan ajaran Islam
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Kerja Lapangan
+6. Tugas/Kerja Mandiri
+7. Kuis/Evaluasi
+8. Membaca Referensi
+9. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+7, 8, 9, 10
+5 3 Konsep keimanan dan pembinaannya
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Kerja Lapangan
+6. Tugas/Kerja Mandiri
+7. Kuis/Evaluasi
+8. Membaca Referensi
+9. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+13, 18, 21
+6 3
+Menganalisis konsep ibadah dalam
+islam.
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja Mandiri
+5. Kuis/Evaluasi
+6. Membaca Referensi
+7. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+7, 9, 18, 19
+7 2, 3
+Menganalisis konsep akhlak dan
+pendidikan karakter dalam islam
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Kerja Lapangan
+6. Tugas/Kerja Mandiri
+7. Kuis/Evaluasi
+8. Membaca Referensi
+9. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+1, 2, 3, 15,
+18, 19, 21
+8 1, 3
+Menganalisis konsep Pendidikan Islam
+dan Menerapkan nilai-nilai pendidikan
+Islam dalam kehidupan sehari-hari di
+Indonesia
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja Mandiri
+5. Kuis/Evaluasi
+6. Membaca Referensi
+7. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+4, 5, 6, 8
+9 4
+Menganalisis konsep IPTEKS,
+Kebudayaan Islam, dan menerapkan
+nilai- nilai kebudayaan Islam dalam
+kehidupan sehari- hari di Indonesia.
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Kuis/Evaluasi
+7. Membaca Referensi
+8. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+8, 16, 18, 20
+10 4
+Menganalisis konsep Gender dalam
+Islam dan menerapkan nilai- nilai
+kesetaraan gender yang Islami.
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Kuis/Evaluasi
+7. Membaca Referensi
+8. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+8, 10, 11, 17,
+20
+11 4
+Menganalisis konsep pernikahan dalam
+Iislam
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Kuis/Evaluasi
+7. Membaca Referensi
+8. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+4, 5, 8, 10,
+18, 19
+12 4
+Menganalisis konsep Politik Islam dan
+Menerapkan nilai- nilai politik Islam di
+Indonesia
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Kuis/Evaluasi
+7. Membaca Referensi
+8. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+4, 8, 9, 13
+13 4 Menganalisis sistem ekonomi islam
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Kuis/Evaluasi
+7. Membaca Referensi
+8. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+2 x 50
+menit
+4, 8, 12, 18
+14 4
+Menganalisis islam dan hak asasi
+manusia
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Kerja Lapangan
+5. Tugas/Kerja Mandiri
+6. Kuis/Evaluasi
+7. Membaca Referensi
+8. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+9, 10, 19
+15 4 Menganalisis Islam dan globalisasi
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja Mandiri
+5. Kuis/Evaluasi
+6. Membaca Referensi
+7. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+15, 16, 18, 20
+16 4
+Menganalisis hubungan dinamis antara
+juru dakwah agama Islam dan
+masyarakat Nusantara
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Tugas/Kerja Mandiri
+6. Kuis/Evaluasi
+7. Membaca Referensi
+8. Term Paper
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+6. UAS
+2 x 50
+menit
+4, 6, 8, 9, 10,
+19, 21
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 10
+c. Tugas 15
+d. UTS 0
+e. UAS 15
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK MWK60201-Pendidikan Agama Islam (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 10 1700
+2 Tugas/Kerja Mandiri 16 9600
+3 Demonstrasi 16 5760
+4 Membaca Referensi 16 1920
+5 Term Paper 16 9600
+6 Ceramah 16 1600
+7 Diskusi 16 9600
+8 Resitasi 0 0
+9 Kerja Lapangan 6 3600
+10 Kuis/Evaluasi 16 2880
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 46260 menit
+Total dalam Jam 771 jam
+Keterangan: Beban kerja mahasiswa berlebih.
+F. REFERENSI
+Marzuki. (2012). Pembinaan Karakter Mahasiswa melalui Pendidikan Agama Islam di Perguruan Tinggi Umum. Yogyakarta: Penerbit Ombak
+1.
+Marzuki. (2009). Prinsip Dasar Akhlak Mulia: Pengantar Studi Konsep-konsep Dasar Etika dalam Islam. Yogyakarta: Debut Wahana Press-FISE UNY
+2.
+Marzuki. (2015). Pendidikan Karakter Islam. Jakarta: Amzah.
+3.
+Ajat Sudrajat dkk. (2008). Din Al-Islam: Pendidikan Agama Islam di Perguruan Tinggi Umum. Yogyakarta: UNY Press.
+4.
+Mohammad Daud Ali. (2000). Pendidikan Agama Islam. Jakarta: Rajawali Press.
+5.
+Azyumardi Azra. (1999). Pendidikan Islam: Tradisi dan Modernisasi Menuju Milenium Baru. Jakarta: Logos.
+6.
+Fazlur Rahman (1984). Islam. Bandung: Pustaka.
+7.
+Harun Nasution (1979). Islam Ditinjau Dari Berbagai Aspeknya. Jilid I & II. Jakarta: UI Press.
+8.
+Sulaiman Rasjid (1976). Fiqh Islam. Jakarta: Penerbit Attahiriyah
+9.
+Muhammad Yusuf Musa. (1988). Islam Suatu Kajian Komprehensif. Terj. A. Malik Madany dan Hamim Ilyas. Jakarta: Rajawali Press.
+10.
+Nasaruddin Umar. (1999). Argumen Kesetaraan Jender. Jakarta: Paramadina.
+11.
+Abbas, anwar. (2008). Bung hatta dan ekonomi Islam. Jakarta: LP3M STIE ahmad dahlan.
+12.
+Mahmasani, subhi. (1981). Filsafat hukum dalam islam. Terj: ahmad sudjono. Bandung: PT ma,arif.
+13.
+Mas'udi, masdar. (1993). Agama keadilan. Jakarta: pstaka firdaus.
+14.
+Koesoema, doni. (2007). Pendidikan karakter: strategi Mendidik anak di zaman globalisasi. Jakarta: grasindo
+15.
+Lubis, M Solly. (1997). Umat islam dalam globalisasi. Jakarta: gema insani.
+16.
+Lopa, baharudin. (1990). Al qur'an dan hak asasi manusia. Yogyakarta: PT bhakti dharma prisma
+17.
+Fungki Febiantoni. (2025). Paradigma Pendidikan Agama Islam di Era Transformasi Digital Masyarakat 5.0. Sijunjung: Penerbit Insan Cendekia Mandiri
+18.
+Ahmad Muzakkil Anam, dkk. (2024). Konsep Moral dan Agama Sijunjung: Penerbit Insan Cendekia Mandiri
+19.
+Marzuki. (2018). Analisis Gender dalam Kajian-kajian Keislaman. Yogyakarta: UNY Press
+20.
+Mukhamad Murdiono, dkk. (2023) Kemitraan Holistik dalam Pendidikan Karakter. Yogyakarta: UNY Press.
+21.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Hamdhan Djainudin M.Pd.
+NIP: 199502062023211010
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-MWK60201-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

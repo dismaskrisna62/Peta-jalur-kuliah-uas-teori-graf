@@ -1,0 +1,341 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Broadcasting/INF60274
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Ponco Walipranoto S.Pd.T., M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membahas tentang teknologi dalam penyiaran baik di radio maupun televisi. Kursus dasar dalam penyiaran tunduk pada persyaratan beberapa
+kursus lanjutan seperti Jurnalisme Media dan Sinematografi. Dalam beberapa kursus persyaratan ini, pemahaman dasar tentang penyiaran diperlukan. Sehingga
+mahasiswa dapat lebih mudah memahami materi yang disajikan pada mata kuliah lanjutan tersebut. Selain itu, basis penyiaran juga akan membahas berbagai
+materi terkait penyiaran. Diantaranya adalah sistem telekomunikasi (frekuensi, sistem satelit), teknik audio dan video, keahlian tradisi lisan / lisan di bidang
+penyiaran (olah raga senam dan vokal), manajemen radio dan televisi, dasar-dasar pemrograman, karakteristik radio siaran, karakteristik televisi, teknik
+penyuntingan, penyutradaraan, periklanan, kebijakan penyiaran, dan sebagainya
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu mengoperasikan perangkat audio-video seperti kamera
+ENG, mixer audio/video, dan lighting dalam produksi siaran digital secara
+tepat.
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+2
+Mahasiswa mampu melakukan troubleshooting dan pemeliharaan dasar
+terhadap sistem mini studio siaran.
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+3
+Mahasiswa mampu menggunakan aplikasi broadcasting digital untuk
+mengelola dan menayangkan konten siaran secara efisien
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+4
+Mahasiswa mampu merancang dan mengeksekusi produksi siaran streaming
+dengan memperhatikan aspek teknis seperti pencahayaan, tata ruang, dan
+kualitas audio-video.
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Memahami sejarah
+broadcasting dan sistem
+broadcasting di
+Indonesia
+1. Ceramah
+2. Diskusi
+Mampu memahami prinsip
+penyiaran di Indonesia, mampu
+menjelaskan arti penting
+penyiaran dan proses
+perkembangannya
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2
+2 1
+manajemen penyiaran
+radio dan televisi
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+mampu menjelaskan penyiaran
+dari sudut pandang manajemen,
+visi dan misi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+3 1
+Mampu memahami
+sejarah perkembangan
+broadcasting di
+Indonesia
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Tugas/Kerja Mandiri
+5. Kuis/Evaluasi
+Mahasiswa
+mampu
+memahami
+prinsip
+pemanfaatan
+kamera video
+dan fungsi
+setting kamera
+secara detail
+mampu menjelaskan sejarah
+penyiaran di Indonesia
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Proyek
+2 x 50
+menit
+1, 2
+4 1, 2
+Memahami sistem
+penyiaran di Indonesia
+1. Ceramah
+2. Diskusi
+3. Kerja Lapangan
+4. Tugas/Kerja Mandiri
+mampu memahami system
+broadcasting
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+5 3
+Prinsip camera dan
+recording dalam
+penyiaran
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+mampu memahami pemanfaatan
+camera studio
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50
+menit
+3
+6 3
+prinsip dasar: audio
+mixer, video mixer
+1. Demonstrasi
+2. Eksperimen/Praktek
+mampu memahami penggunaan
+peralatan recording
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Proyek
+2 x 50
+menit
+3, 4
+7 3
+prinsip produksi dalam
+studio
+Eksperimen/Praktek
+mampu memahami prinsip
+produksi dalam studio
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3, 4
+8 3
+penerapan lighting
+dalam studio
+Eksperimen/Praktek
+mampu memahami penerapan
+lighting dalam produksi di studio
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+3, 4
+9 4
+ujicoba recording tahap
+1 (offline)
+1. Demonstrasi
+2. Eksperimen/Praktek
+mampu memahami proses
+recording di studio
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+4, 5
+10 4
+Prinsip penyiaran audio
+visual digital di
+Indonesia
+1. Diskusi
+2. Eksperimen/Praktek
+mampu memahami dasar
+penyiaran radio
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+4, 5
+11 4
+Penerapan pembuatan
+script penyiaran radio
+1. Diskusi
+2. Eksperimen/Praktek
+mampu membuat naskah
+penyiaran radio untuk berita
+pendek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2, 5
+12 4
+Karakteristik penyiaran
+digital dan event hybrid
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+mampu menguasai teknik
+penyiaran radio
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+4, 5
+13 4
+Menguasai software
+pengolah penyiaran
+televisi
+1. Demonstrasi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+Mampu menguasai software
+broadcasting
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Proyek
+2 x 50
+menit
+3, 4, 5
+14 4
+Impelementasi produksi
+single kamera
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+mampu mengimplementasikan
+produksi di studio dengan single
+camera
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3, 4, 5
+15 4
+Impelemtasi produksi
+multicamera (alfabet)
+dan uji coba streaming
+1. Demonstrasi
+2. Eksperimen/Praktek
+mampu mengoperasikan produksi
+multicamera
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+4, 5
+16 4
+Live streaming talk show
+(audio visual) dan atau
+event hybrid via
+streaming youtube
+1. Diskusi
+2. Eksperimen/Praktek
+mampu memproduksi talk show
+berbasis live streaming dan
+televisi analog
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Proyek
+2 x 50
+menit
+4, 5
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 1.0 1.0 1.0 2.0
+b. Kuis 10 2.0 2.0 3.0 3.0
+c. Tugas 10 2.0 2.0 3.0 3.0
+d. UTS 0
+e. UAS 25 5.0 5.0 5.0 10.0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50 10.0 10.0 10.0 20.0
+TOTAL 100 20 20 22 38
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60274-Praktik Broadcasting (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 14 2380
+2 Tugas/Kerja Mandiri 4 1900
+3 Demonstrasi 6 2160
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 6 600
+7 Diskusi 7 3900
+8 Resitasi 0 0
+9 Kerja Lapangan 1 600
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 11720 menit
+Total dalam Jam 195.33 jam
+Keterangan: Beban kerja mahasiswa berlebih.
+F. REFERENSI
+Hoeg, Wolfgang & Lauterbach, Thomas (Eds). 2001. Digital audio broadcasting: principles and applications. John Wiley & Sons: England
+1.
+Boyd, Andrew. 2001. Broadcast Journalism: techniques of radio and television news (5 th ed). Focal Press: Oxford.
+2.
+Keith, Michael, C. . The radio station: Broadcast, satellite and internet (8 th ed). Focal Press: Amsterdam.
+3.
+Ribber, Fossard. 2005. Writing and producing for television and film. New Delhi: Sage Publication
+4.
+Astuti, Santi Indra. 2005. Jurnalisme Radio, Teori dan Praktik. Bandung. Sembiosa Rekatama Media
+5.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Ponco Walipranoto S.Pd.T., M.Pd.
+NIP: 198311282024211001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60274-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

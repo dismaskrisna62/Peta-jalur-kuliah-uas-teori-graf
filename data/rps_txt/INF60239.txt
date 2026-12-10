@@ -1,0 +1,315 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Teknologi Multimedia/INF60239
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Ponco Walipranoto S.Pd.T., M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini bertujuan membekali mahasiswa dengan pemahaman dasar mengenai media digital dan teknologi multimedia, termasuk teks, gambar, audio,
+video, dan animasi. Mahasiswa akan belajar prinsip konversi data analog ke digital, pengkodean, kompresi, serta distribusi dan pemrosesan media dalam sistem
+komputer. Sifat mata kuliah ini konseptual-aplikatif, dengan pendekatan studi kasus dan praktik penggunaan alat bantu seperti perangkat lunak pengolah media.
+Bahan diskusi kuliah ini meliputi komuniaksi efektif, multimedia design (visual communication, multimedia page design, interface design and usability); static media
+(text, graphics, photography); time-based media (sound and video recording, time-based editing); cognitive theory of multimedia learning; model untuk desain dan
+pengembangan proyek multimedia; dan mengukur kualitas dan kelayakan produk multimedia.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Menjelaskan konsep dasar multimedia serta peranannya dalam
+komunikasi digital dan industri kreatif
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+2
+Menerapkan prinsip desain multimedia yang efektif berdasarkan
+teori kognitif multimedia learning
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+3
+Mampu mendesain dan mengembangkan antarmuka pengguna
+serta halaman multimedia yang interaktif dan usable
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+4
+Mampu menghasilkan proyek multimedia digital dengan
+mempertimbangkan aspek teknis (grafik, audio, video) dan tahapan
+produksi (preproduksi, produksi, dan pascaproduksi)
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Mahasiswa mampu memahami dasar-
+dasar multimedia dalam ranah
+teknologi informasi dan komunikasi
+digital
+1. Ceramah
+2. Diskusi
+Memahami
+teori tentang
+dasar
+multimedia
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+2 2
+Komunikasi efektif, media dan
+multimedia
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+Mampu
+menerapkan
+project
+sederhana
+dalam
+multimedia
+berbasis web
+Mahasiswa
+dapat
+memahami
+prinsip dasar
+multimedia
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+3 1 Prinsip perancangan visual
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Proyek
+2 x 50
+menit
+1, 2
+4 2
+Mengimplementasikan Time based
+media
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50
+menit
+2, 3
+5 2
+Memahami ruang Virtual Learning
+Environment
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+6 3
+Pengembangan multimedia interaktif
+AR/VR berbasis Unity
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+7 3
+Mengembangkan Interaktif quiz
+multimedia / statis media
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3, 4
+8 3 Interaktif multimedia dengan VR HMD
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+3, 4
+9 3
+Project multimedia berbasis VR
+dengan unity tools
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+3, 4
+10 3
+Aktualisasi pengembangan VR
+berbasis unity
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+4
+11 3
+Mengembangkan evaluasi produk
+mutlimedia
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+4, 5
+12 3 Pengembangan UI/UX
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+4, 5
+13 3
+Mengembangkan produk UI/UX
+berbasis tools web based
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+3, 4, 5
+14 4
+Mengembangkan produk UI/UX dalam
+multimedia berbasis web
+1. Diskusi
+2. Demonstrasi
+3. Eksperimen/Praktek
+4. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 4, 5
+15 4
+Pengembangan ujicoba hasil project
+multimedia dalam web based dan time
+based
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+3, 4, 5
+16 4
+Project akhir multimedia web dan time
+based
+1. Diskusi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Proyek
+2 x 50
+menit
+1, 2, 3, 4, 5
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 5
+c. Tugas 20
+d. UTS 0
+e. UAS 20
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60239-Teknologi Multimedia (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 15 2550
+2 Tugas/Kerja Mandiri 15 9000
+3 Demonstrasi 1 360
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 1 100
+7 Diskusi 16 9600
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 21610 menit
+Total dalam Jam 360.17 jam
+Keterangan: Beban kerja mahasiswa berlebih.
+F. REFERENSI
+Costello, V., Youngblood, S.A, and Youngblood, N.E. (2024). Multimedia Foundations. 3rd Edition. Oxford: Taylor & Francis
+1.
+Ivers, K.S. and Barrob, A.E. (2002). Multimedia projects in education: designing, producing, and assessing. Westport: Libraries Unlimited
+2.
+Lee, W.W. and Owens, D.L. (2004). Multimedia-Based Instructional Design. San Francisco: Pfeiffer
+3.
+Mayer, R.E. (2009). Multimedia Learning. Second Edition. Cambridge: Cambridge University Press
+4.
+Smaldino, S.E., Lowther, D.L. & Russell, J.D. (2019). Instructional technology and media for learning. New Jersey: Pearson Prentice Hall
+5.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Ponco Walipranoto S.Pd.T., M.Pd.
+NIP: 198311282024211001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60239-2025-1-I.1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

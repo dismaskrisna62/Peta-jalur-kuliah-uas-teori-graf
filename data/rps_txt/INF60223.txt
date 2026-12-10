@@ -1,0 +1,183 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Basis Data/INF60223
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu :
+1. Zaenal Mustofa M.Kom.
+2. Dr. Ir. Priyanto M.Kom.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membahas konsep dasar basis data, model data, bahasa basis data, normalisasi, dan manajemen basis data. Mahasiswa akan mempelajari teori
+dan prinsip-prinsip pengelolaan data secara terstruktur menggunakan sistem manajemen basis data relasional. Pembelajaran difokuskan pada pemahaman
+struktur data, perancangan skema basis data, dan penerapan prinsip normalisasi serta pengenalan terhadap sistem basis data modern.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar basis data dan manfaatnya
+dalam pengelolaan informasi.
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang
+konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menjelaskan dan membedakan berbagai model data dan
+arsitektur sistem basis data.
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang
+konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu merancang skema basis data relasional menggunakan
+diagram ER dan menerapkannya ke model relasional.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+4
+Mahasiswa mampu menjelaskan konsep normalisasi dan menerapkannya
+untuk mengoptimalkan struktur basis data.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Konsep Basis Data
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1
+2 1, 2 Model Data
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1
+3 1, 2, 3
+Model Data Relasional dan
+Notasinya
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1
+4 1, 2, 3
+Model data relasional dan chen
+notasi
+1. Diskusi
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50 menit 1
+5 1, 2, 3, 4 Normalisasi dan Denormalisasi
+1. Diskusi
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1
+6 1, 2, 3, 4 Implementasi ERD ke DBMS
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1
+7 1, 2, 3, 4 Desain Basis Data
+1. Ceramah
+2. Diskusi
+Kehadiran/Keaktifan 2 x 50 menit 1
+8 1, 2, 3, 4 UTS Kuis/Evaluasi UTS 2 x 50 menit 1
+9 1, 2, 3, 4 Project Kelompok
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50 menit 1
+10 1, 2, 3, 4 Observasi Lapangan untuk Project
+1. Diskusi
+2. Tugas/Kerja Mandiri
+Proyek 2 x 50 menit 1
+11 1, 2, 3, 4
+Pengembangan ERD berdasarkan
+Analisis Kebutuhan
+1. Diskusi
+2. Tugas/Kerja Mandiri
+Proyek 2 x 50 menit 1
+12 1, 2, 3, 4 Desain Project ERD
+1. Diskusi
+2. Tugas/Kerja Mandiri
+1. Presentasi
+2. Studi Kasus
+2 x 50 menit 1
+13 1, 2, 3, 4 Normalisasi Database (Project)
+1. Diskusi
+2. Tugas/Kerja Mandiri
+1. Presentasi
+2. Proyek
+2 x 50 menit 1
+14 1, 2, 3, 4 Finalisasi Project
+1. Diskusi
+2. Tugas/Kerja Mandiri
+Proyek 2 x 50 menit 1
+15 1, 2, 3, 4 Pemaparan Project 1 Diskusi Presentasi 2 x 50 menit 1
+16 1, 2, 3, 4 Pemaparan Project 2 Diskusi Presentasi 2 x 50 menit 1
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 0
+c. Tugas 10
+d. UTS 15
+e. UAS 20
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60223-Basis Data (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 12 3640
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 6 600
+7 Diskusi 11 1100
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 100
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5440 menit
+Total dalam Jam 90.67 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Carlos Coronel, Steven Morris, 2023, Database Systems: Design, Implementation, and Management, 14th Edition, Cengage
+1.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Zaenal Mustofa M.Kom.
+NIP: 199101232023211010
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60223-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

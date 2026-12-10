@@ -1,0 +1,90 @@
+dari,nama_dari,ke,nama_ke,sumber,bobot,smt_dari,smt_ke,keyakinan
+INF60202,Pemrograman 1,INF60209,Pemrograman 2,A_nama,1.0,1,2,tinggi
+INF60203,Praktik Pemrograman 1,INF60210,Praktik Pemrograman 2,A_nama,1.0,1,2,tinggi
+INF60222,Kalkulus Diferensial,INF60211,Kalkulus Integral,A_nama,1.0,1,2,tinggi
+INF60216,Pemrograman Web,INF60285,Aplikasi Web,A_nama,1.0,4,5,tinggi
+INF60206,Logika,INF60275,Struktur Diskret,B_rps_tfidf,0.251,1,2,sedang
+INF60204,Elektronika Digital,INF60275,Struktur Diskret,B_rps_tfidf,0.1682,1,2,rendah
+INF60222,Kalkulus Diferensial,INF60307,Aljabar Linear dan Persamaan Diferensial,B_rps_tfidf,0.1865,1,2,rendah
+INF60275,Struktur Diskret,INF60217,Teori Graf dan Aplikasinya,B_rps_tfidf,0.2769,2,3,sedang
+INF60225,Media Digital,INF60239,Teknologi Multimedia,B_rps_tfidf,0.5007,2,3,sedang
+INF60202,Pemrograman 1,INF60213,Algoritma Pemrograman,B_rps_tfidf,0.1993,1,3,rendah
+INF60212,Struktur Data,INF60213,Algoritma Pemrograman,B_rps_tfidf,0.1213,2,3,rendah
+INF60209,Pemrograman 2,INF60220,Pemrograman Visual,B_rps_tfidf,0.1499,2,3,rendah
+INF60209,Pemrograman 2,INF60234,Arsitektur Perangkat Lunak,B_rps_tfidf,0.1258,2,4,rendah
+INF60275,Struktur Diskret,INF60201,Teori Peluang dan Statistika,B_rps_tfidf,0.1605,2,4,rendah
+INF60307,Aljabar Linear dan Persamaan Diferensial,INF60201,Teori Peluang dan Statistika,B_rps_tfidf,0.147,2,4,rendah
+INF60226,Rekayasa Perangkat Lunak,INF60228,Manajemen Proyek,B_rps_tfidf,0.1352,3,4,rendah
+INF60217,Teori Graf dan Aplikasinya,INF60263,Analisis Algoritma,B_rps_tfidf,0.3401,3,4,sedang
+INF60275,Struktur Diskret,INF60263,Analisis Algoritma,B_rps_tfidf,0.1758,2,4,rendah
+INF60226,Rekayasa Perangkat Lunak,INF60242,Interaksi Manusia Komputer,B_rps_tfidf,0.1552,3,5,rendah
+INF60238,Keamanan Siber,INF60256,Perancangan dan Pengembangan Service API,B_rps_tfidf,0.1574,4,6,rendah
+MKK60301,Metodologi Penelitian,MKK60801,Tugas Akhir Sarjana,B_rps_tfidf,0.3761,4,8,sedang
+INF60371,Capstone Project,MKK60801,Tugas Akhir Sarjana,B_rps_tfidf,0.1869,6,8,rendah
+INF60226,Rekayasa Perangkat Lunak,INF60130,Sistem Pendukung Keputusan,B_rps_tfidf,0.1969,3,4,rendah
+INF60225,Media Digital,INF60143,Desain Komunikasi Visual,B_rps_tfidf,0.1567,2,4,rendah
+INF60211,Kalkulus Integral,INF60289,Metode Numerik,B_rps_tfidf,0.2284,2,4,sedang
+INF60307,Aljabar Linear dan Persamaan Diferensial,INF60289,Metode Numerik,B_rps_tfidf,0.2099,2,4,sedang
+INF60220,Pemrograman Visual,INF60145,Pengembangan Aplikasi Mobile,B_rps_tfidf,0.1297,3,5,rendah
+INF60218,Komunikasi Data,INF60147,Komunikasi Nirkabel,B_rps_tfidf,0.181,3,5,rendah
+INF60214,Fisika,INF60147,Komunikasi Nirkabel,B_rps_tfidf,0.1388,1,5,rendah
+INF60226,Rekayasa Perangkat Lunak,INF60249,Manajemen Sistem Informasi,B_rps_tfidf,0.1528,3,5,rendah
+INF60221,Jaringan Komputer,INF60251,Administrasi Jaringan,B_rps_tfidf,0.1482,3,5,rendah
+INF60296,Sistem Operasi,INF60251,Administrasi Jaringan,B_rps_tfidf,0.1375,2,5,rendah
+INF60221,Jaringan Komputer,INF60265,Voice dan Video Network,B_rps_tfidf,0.1218,3,5,rendah
+INF60218,Komunikasi Data,INF60265,Voice dan Video Network,B_rps_tfidf,0.1205,3,5,rendah
+INF60216,Pemrograman Web,INF60267,Disain Web,B_rps_tfidf,0.1611,4,5,rendah
+INF60202,Pemrograman 1,INF60273,Scripting Languages,B_rps_tfidf,0.1245,1,5,rendah
+INF60226,Rekayasa Perangkat Lunak,INF60257,Pengembangan Sistem Berorientasi Objek,B_rps_tfidf,0.2264,3,6,sedang
+INF60234,Arsitektur Perangkat Lunak,INF60257,Pengembangan Sistem Berorientasi Objek,B_rps_tfidf,0.1262,4,6,rendah
+INF60296,Sistem Operasi,INF60259,Jaringan Terdistribusi,B_rps_tfidf,0.1515,2,6,rendah
+INF60238,Keamanan Siber,INF60259,Jaringan Terdistribusi,B_rps_tfidf,0.1479,4,6,rendah
+INF60275,Struktur Diskret,INF60269,Artificial Inteligence,B_rps_tfidf,0.1644,2,6,rendah
+INF60130,Sistem Pendukung Keputusan,INF60269,Artificial Inteligence,B_rps_tfidf,0.1304,4,6,rendah
+INF60147,Komunikasi Nirkabel,INF60271,Internet of Things,B_rps_tfidf,0.1398,5,6,rendah
+INF60239,Teknologi Multimedia,INF60281,Broadcasting,B_rps_tfidf,0.1468,3,6,rendah
+INF60225,Media Digital,INF60281,Broadcasting,B_rps_tfidf,0.1253,2,6,rendah
+INF60130,Sistem Pendukung Keputusan,INF60278,Sistem Pakar,B_rps_tfidf,0.1717,4,6,rendah
+INF60275,Struktur Diskret,INF60278,Sistem Pakar,B_rps_tfidf,0.1587,2,6,rendah
+INF60214,Fisika,INF60286,Sistem Komunikasi Optik,B_rps_tfidf,0.2232,1,6,sedang
+INF60218,Komunikasi Data,INF60286,Sistem Komunikasi Optik,B_rps_tfidf,0.1534,3,6,rendah
+INF60307,Aljabar Linear dan Persamaan Diferensial,INF60290,Machine Learning,B_rps_tfidf,0.1442,2,6,rendah
+INF60221,Jaringan Komputer,INF60238,Keamanan Siber,C_kurasi_rps,0.1025,3,4,sedang
+INF60221,Jaringan Komputer,INF60259,Jaringan Terdistribusi,C_kurasi_rps,0.1404,3,6,sedang
+INF60221,Jaringan Komputer,INF60271,Internet of Things,C_kurasi_rps,0.0609,3,6,sedang
+INF60223,Basis Data,INF60216,Pemrograman Web,C_kurasi_rps,0.0926,3,4,sedang
+INF60285,Aplikasi Web,INF60256,Perancangan dan Pengembangan Service API,C_kurasi_rps,0.0576,5,6,sedang
+INF60201,Teori Peluang dan Statistika,INF60290,Machine Learning,C_kurasi_rps,0.0676,4,6,sedang
+INF60204,Elektronika Digital,INF60208,Organisasi dan Arsitektur Komputer,C_kurasi_rps,0.061,1,2,sedang
+INF60226,Rekayasa Perangkat Lunak,INF60234,Arsitektur Perangkat Lunak,C_kurasi_rps,0.0864,3,4,sedang
+INF60202,Pemrograman 1,INF60210,Praktik Pemrograman 2,A_nama+warisan_praktik,1.0,1,2,tinggi
+INF60202,Pemrograman 1,INF60113,Praktik Algoritma Pemrograman,B_rps_tfidf+warisan_praktik,0.1993,1,3,rendah
+INF60212,Struktur Data,INF60113,Praktik Algoritma Pemrograman,B_rps_tfidf+warisan_praktik,0.1213,2,3,rendah
+INF60216,Pemrograman Web,INF60295,Praktik Aplikasi Web,A_nama+warisan_praktik,1.0,4,5,tinggi
+INF60238,Keamanan Siber,INF60156,Praktik Pengembangan Service API,B_rps_tfidf+warisan_praktik,0.1574,4,6,rendah
+INF60285,Aplikasi Web,INF60156,Praktik Pengembangan Service API,C_kurasi_rps+warisan_praktik,0.0576,5,6,sedang
+INF60226,Rekayasa Perangkat Lunak,INF60231,Praktik Sistem Pendukung Keputusan,B_rps_tfidf+warisan_praktik,0.1969,3,4,rendah
+INF60225,Media Digital,INF60244,Praktik Desain Komunikasi Visual,B_rps_tfidf+warisan_praktik,0.1567,2,4,rendah
+INF60220,Pemrograman Visual,INF60246,Praktik Pengembangan Aplikasi Mobile,B_rps_tfidf+warisan_praktik,0.1297,3,5,rendah
+INF60218,Komunikasi Data,INF60248,Praktik Komunikasi Nirkabel,B_rps_tfidf+warisan_praktik,0.181,3,5,rendah
+INF60214,Fisika,INF60248,Praktik Komunikasi Nirkabel,B_rps_tfidf+warisan_praktik,0.1388,1,5,rendah
+INF60226,Rekayasa Perangkat Lunak,INF60250,Praktik Manajemen Sistem Informasi,B_rps_tfidf+warisan_praktik,0.1528,3,5,rendah
+INF60221,Jaringan Komputer,INF60252,Praktik Administrasi Jaringan,B_rps_tfidf+warisan_praktik,0.1482,3,5,rendah
+INF60296,Sistem Operasi,INF60252,Praktik Administrasi Jaringan,B_rps_tfidf+warisan_praktik,0.1375,2,5,rendah
+INF60202,Pemrograman 1,INF60264,Praktik Scripting Languages,B_rps_tfidf+warisan_praktik,0.1245,1,5,rendah
+INF60221,Jaringan Komputer,INF60266,Praktik Voice dan Video Network,B_rps_tfidf+warisan_praktik,0.1218,3,5,rendah
+INF60218,Komunikasi Data,INF60266,Praktik Voice dan Video Network,B_rps_tfidf+warisan_praktik,0.1205,3,5,rendah
+INF60216,Pemrograman Web,INF60268,Praktik Disain Web,B_rps_tfidf+warisan_praktik,0.1611,4,5,rendah
+INF60226,Rekayasa Perangkat Lunak,INF60258,Praktik Pengembangan Sistem Berorientasi Objek,B_rps_tfidf+warisan_praktik,0.2264,3,6,sedang
+INF60234,Arsitektur Perangkat Lunak,INF60258,Praktik Pengembangan Sistem Berorientasi Objek,B_rps_tfidf+warisan_praktik,0.1262,4,6,rendah
+INF60296,Sistem Operasi,INF60260,Praktik Jaringan Terdistribusi,B_rps_tfidf+warisan_praktik,0.1515,2,6,rendah
+INF60238,Keamanan Siber,INF60260,Praktik Jaringan Terdistribusi,B_rps_tfidf+warisan_praktik,0.1479,4,6,rendah
+INF60221,Jaringan Komputer,INF60260,Praktik Jaringan Terdistribusi,C_kurasi_rps+warisan_praktik,0.1404,3,6,sedang
+INF60275,Struktur Diskret,INF60282,Praktik Artificial Inteligence,B_rps_tfidf+warisan_praktik,0.1644,2,6,rendah
+INF60130,Sistem Pendukung Keputusan,INF60282,Praktik Artificial Inteligence,B_rps_tfidf+warisan_praktik,0.1304,4,6,rendah
+INF60147,Komunikasi Nirkabel,INF60272,Praktik Internet of Things,B_rps_tfidf+warisan_praktik,0.1398,5,6,rendah
+INF60221,Jaringan Komputer,INF60272,Praktik Internet of Things,C_kurasi_rps+warisan_praktik,0.0609,3,6,sedang
+INF60239,Teknologi Multimedia,INF60274,Praktik Broadcasting,B_rps_tfidf+warisan_praktik,0.1468,3,6,rendah
+INF60225,Media Digital,INF60274,Praktik Broadcasting,B_rps_tfidf+warisan_praktik,0.1253,2,6,rendah
+INF60214,Fisika,INF60187,Praktik Sistem Komunikasi Optik,B_rps_tfidf+warisan_praktik,0.2232,1,6,sedang
+INF60218,Komunikasi Data,INF60187,Praktik Sistem Komunikasi Optik,B_rps_tfidf+warisan_praktik,0.1534,3,6,rendah

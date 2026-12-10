@@ -1,0 +1,399 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Elektronika Digital/INF60204
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu :
+1. Pipit Utami S.Pd.T., M.Pd.
+2. Dr. Ir. Drs. Masduki Zakarijah M.T.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membahas konsep dan prinsip dasar sistem elektronika digital yang menjadi fondasi berbagai perangkat teknologi informasi. Materi mencakup
+sistem bilangan dan kode digital, aljabar Boolean, gerbang logika, analisis dan perancangan rangkaian kombinasi, rangkaian sekuensial, flip-flop, counter, register,
+serta pengantar memori dan antarmuka digital. Pendekatan pembelajaran menitikberatkan pada pemahaman teori, analisis matematis, dan perancangan
+konseptual, dengan dukungan simulasi perangkat lunak untuk memvisualisasikan perilaku rangkaian. Mata kuliah ini bertujuan membekali mahasiswa dengan
+kemampuan mengidentifikasi kebutuhan, memodelkan solusi, dan merancang sistem digital yang efisien sebelum tahap implementasi fisik.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep bilangan biner, sistem bilangan lainnya (oktal,
+desimal, heksadesimal), dan operasi logika dasar yang menjadi fondasi sistem digital.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menganalisis rangkaian logika kombinasi menggunakan gerbang
+logika dasar.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu menyederhanakan rangkaian logika kombinasi menggunakan peta
+Karnaugh (K-Map) untuk diimplementasikan dalam bentuk rangkaian nyata.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+4
+Mahasiswa mampu mendesain rangkaian sekuensial seperti flip-flop, counter, dan shift
+register.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+5
+Mahasiswa mampu bekerja secara kolaboratif dalam tim untuk menyelesaikan proyek
+desain rangkaian digital dan mampu menyampaikan ide serta hasil kerja secara lisan
+dan tertulis.
+Lulusan mampu menunjukkan kinerja yang independen,
+berkualitas, dan dapat terukur.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1, 5
+Pengantar sistem
+digital, perbedaan
+analog-digital, aplikasi
+di TI, penjelasan
+proyek
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+4. Membaca Referensi
+Mahasiswa mengikuti
+penjelasan MK, mengerjakan
+tes pemahaman awal, dan
+berpartisipasi dalam diskusi
+pembagian kelompok
+Mahasiswa mengikuti
+penjelasan MK,
+mengerjakan tes
+pemahaman awal, dan
+berpartisipasi dalam
+diskusi pembagian
+kelompok
+Kehadiran/Keaktifan
+2 x 50
+menit
+1
+2 1
+Sistem bilangan &
+konversi
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+Mahasiswa mengerjakan
+latihan konversi antar basis
+Mahasiswa
+menunjukkan ketepatan
+dalam konversi sistem
+bilangan
+Tugas
+2 x 50
+menit
+1
+3 1
+Operasi biner & kode
+digital
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+Mahasiswa mengerjakan
+operasi biner & kode digital
+Mahasiswa
+menunjukkan ketepatan
+perhitungan dan
+representasi kode
+Tugas
+2 x 50
+menit
+1
+4 2
+Gerbang dasar &
+hukum Boolean
+1. Ceramah
+2. Resitasi
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+Mahasiswa menyusun tabel
+kebenaran & persamaan
+logika
+Mahasiswa
+menunjukkan ketepatan
+analisis logika
+Tugas
+2 x 50
+menit
+1
+5 3
+Penyederhanaan logika
+& K-map
+1. Ceramah
+2. Resitasi
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+Mahasiswa
+menyederhanakan fungsi
+logika menggunakan K-map
+Mahasiswa
+menunjukkan efisiensi
+hasil penyederhanaan
+Tugas
+2 x 50
+menit
+1
+6 2 Rangkaian Kombinasi
+1. Ceramah
+2. Demonstrasi
+3. Membaca Referensi
+4. Term Paper
+Mahasiswa merancang
+rangkaian kombinasi sesuai
+spesifikasi
+Mahasiswa
+menunjukkan ketepatan
+desain rangkaian
+Tugas
+2 x 50
+menit
+1
+7 4
+Flip-Flop & counter
+sederhana
+1. Ceramah
+2. Demonstrasi
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+Mahasiswa merancang
+rangkaian sekuensial
+sederhana
+Mahasiswa
+menunjukkan ketepatan
+diagram & tabel eksitasi
+Tugas
+2 x 50
+menit
+1
+8
+1, 2, 3,
+4
+Sistem bilangan &
+konversi, Operasi biner
+& kode digital, Gerbang
+dasar & hukum
+Boolean,
+Penyederhanaan logika
+& K-map, Rangkaian
+kombinasi, Flip-Flop &
+counter sederhana
+1. Resitasi
+2. Kuis/Evaluasi
+Mahasiswa mengerjakan soal
+analisis & desain logika
+Mahasiswa
+menunjukkan
+kemampuan analisis
+dan desain logika
+1. Tugas
+2. UTS
+2 x 50
+menit
+1
+9 4
+Counter lanjutan &
+register
+1. Ceramah
+2. Demonstrasi
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+Mahasiswa merancang &
+menganalisis counter/register
+Mahasiswa
+menunjukkan ketepatan
+rancangan
+Tugas
+2 x 50
+menit
+1
+10 4
+Memori digital &
+antarmuka
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+Mahasiswa menganalisis
+peran memori & antarmuka
+Mahasiswa
+menunjukkan relevansi
+analisis
+Tugas
+2 x 50
+menit
+1
+11 5
+Spesifikasi & diagram
+blok proyek Elektronika
+Digital
+1. Diskusi
+2. Demonstrasi
+3. Membaca Referensi
+4. Term Paper
+Mahasiswa menyusun
+spesifikasi proyek secara
+kolaboratif
+Mahasiswa
+menunjukkan kelayakan
+rancangan awal
+Proyek
+2 x 50
+menit
+1
+12 5
+Penyederhanaan &
+desain skema proyek
+Elektronika Digital
+1. Diskusi
+2. Membaca Referensi
+3. Term Paper
+Mahasiswa membuat skema
+rangkaian proyek
+Mahasiswa
+menunjukkan
+kesesuaian skema
+Proyek
+2 x 50
+menit
+1
+13 5
+Implementasi simulasi
+awal proyek
+Elektronika Digital
+1. Diskusi
+2. Demonstrasi
+3. Eksperimen/Praktek
+4. Membaca Referensi
+5. Term Paper
+Mahasiswa
+mengimplementasikan desain
+di software simulasi
+Mahasiswa
+menunjukkan kebenaran
+hasil simulasi
+Proyek
+2 x 50
+menit
+1
+14 5
+Pengujian & finalisasi
+proyek Elektronika
+Digital
+1. Diskusi
+2. Eksperimen/Praktek
+3. Membaca Referensi
+4. Term Paper
+Mahasiswa menguji desain
+akhir proyek
+Mahasiswa
+menunjukkan hasil akhir
+sesuai spesifikasi
+Proyek
+2 x 50
+menit
+1
+15 5
+Presentasi & demo
+proyek Elektronika
+Digital (Sesi 1)
+1. Diskusi
+2. Demonstrasi
+3. Membaca Referensi
+Mahasiswa
+mempresentasikan dan
+mendemonstrasikan proyek
+Mahasiswa
+menunjukkan kualitas
+presentasi & isi teknis
+1. Presentasi
+2. Proyek
+2 x 50
+menit
+1
+16
+1, 2, 3,
+4, 5
+Presentasi & demo
+proyek Elektronika
+Digital (Sesi 2) dan
+UAS
+1. Demonstrasi
+2. Kuis/Evaluasi
+Mahasiswa
+mempresentasikan proyek &
+mengerjakan UAS
+Mahasiswa
+menunjukkan kualitas
+presentasi &
+penguasaan materi
+1. Presentasi
+2. Proyek
+3. UAS
+2 x 50
+menit
+1
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 0
+c. Tugas 20
+d. UTS 15
+e. UAS 15
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60204-Elektronika Digital (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 2 120
+2 Tugas/Kerja Mandiri 7 420
+3 Demonstrasi 7 345
+4 Membaca Referensi 14 1650
+5 Term Paper 5 300
+6 Ceramah 9 900
+7 Diskusi 9 1280
+8 Resitasi 3 135
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 3 160
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5310 menit
+Total dalam Jam 88.5 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Maini, Anil Kumar. 2007. Digital Electronics: Principles, Devices and Applications. John Wiley & Sons Ltd
+1.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Ir. Drs. Masduki Zakarijah M.T.
+NIP: 196409171989011001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60204-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

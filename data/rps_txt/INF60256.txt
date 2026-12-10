@@ -1,0 +1,456 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Perancangan dan Pengembangan Service API/INF60256
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Muhammad Resa Arif Yudianto M.Kom.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Perancangan dan Pengembangan API dirancang untuk membekali mahasiswa dengan pemahaman teoretis mendalam serta keterampilan praktis
+terapan dalam merancang, membangun, dan mengelola Antarmuka Pemrograman Aplikasi (API) modern. Seiring dengan pergeseran industri menuju arsitektur
+perangkat lunak yang terdistribusi, kajian difokuskan pada eksplorasi komprehensif mengenai Service-Oriented Architecture (SOA) dan prinsip-prinsip arsitektur
+RESTful. Mahasiswa akan dilatih untuk menerapkan pendekatan design-first menggunakan standar industri OpenAPI/Swagger guna menghasilkan dokumentasi
+spesifikasi API yang interaktif dan presisi. Selain itu, pembelajaran mencakup analisis komparatif berbagai protokol komunikasi web dan mekanisme autentikasi,
+serta praktik langsung dalam menstrukturkan sistem backend modular yang efisien untuk layanan berbasis web. Mata kuliah ini juga sangat menekankan pada
+aspek keamanan, di mana mahasiswa diajak untuk mengidentifikasi potensi kerentanan pada rancangan API dan menerapkan prinsip best practice dalam mitigasi
+risiko kerentanan tersebut. Melalui pendekatan Pembelajaran Berbasis Proyek (Project-Based Learning), mahasiswa dituntut untuk mengembangkan layanan API
+mandiri secara utuh dari tahap perancangan hingga pengujian, sehingga pada akhir perkuliahan mereka mampu menghasilkan backend yang aman, memenuhi
+standar industri, dan siap diintegrasikan dengan berbagai platform aplikasi klien.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar dan arsitektur Service-
+Oriented Architecture (SOA) serta RESTful API secara sistematis dan
+terstruktur.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+2
+Mahasiswa mampu merancang spesifikasi API dengan pendekatan
+dokumentasi berbasis OpenAPI/Swagger yang sesuai standar industri.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+3
+Mahasiswa mampu membandingkan protokol komunikasi dan
+mekanisme autentikasi yang digunakan dalam pengembangan API
+modern.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+4
+Mahasiswa mampu merancang sistem backend modular yang
+menyediakan API untuk layanan berbasis teknologi web secara efisien
+dan aman.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+5
+Mahasiswa mampu mengidentifikasi potensi risiko keamanan dalam
+rancangan API dan menerapkan prinsip best practice dalam desain
+sistem.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/
+Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Menjelaskan ruang lingkup
+layanan dan
+mengidentifikasi
+kebutuhan sistem untuk
+pengembangan API
+1. Ceramah
+2. Diskusi
+Mahasiswa mendiskusikan studi
+kasus industri untuk
+mengidentifikasi kebutuhan
+bisnis dan memetakannya
+menjadi kebutuhan layanan API
+sebelum masuk ke tahap
+perancangan teknis.
+Mampu menjelaskan
+batasan ruang lingkup
+layanan dan merinci
+spesifikasi kebutuhan
+bisnis dengan tepat.
+1.
+Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1
+2 1, 2
+Merancang peta sumber
+daya (resource) dan
+menyusun struktur
+URL/URI endpoint API
+secara sistematis
+1. Ceramah
+2. Diskusi
+Mahasiswa mempraktikkan cara
+mengidentifikasi resource dari
+kebutuhan layanan dan
+mendesain struktur endpoint
+yang berorientasi pada RESTful
+best practice.
+Mampu merancang
+pemetaan resource yang
+logis dan menyusun
+struktur endpoint yang
+konsisten
+Tugas
+2 x 50
+menit
+1
+3 2, 4
+Menyusun draf kontrak
+request dan response
+menggunakan format
+pertukaran data JSON.
+1. Ceramah
+2. Diskusi
+Mahasiswa merancang struktur
+data JSON untuk memodelkan
+payload request yang masuk
+dan struktur balasan (response)
+yang dikembalikan oleh API.
+Mampu menyusun format
+JSON yang tervalidasi
+dan efisien untuk
+skenario request maupun
+response
+1.
+Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1
+4 2, 4
+Menentukan kebutuhan
+data minimal dan
+menerapkan parameter
+untuk penyaringan
+(filtering) serta paginasi
+1. Ceramah
+2. Diskusi
+Mahasiswa mengoptimalkan
+desain API dengan prinsip
+minimalis (hanya mengirim data
+yang dibutuhkan klien) untuk
+menghemat bandwidth.
+Mampu menerapkan
+teknik filtering dan
+paginasi pada rancangan
+balasan data endpoint
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+5 2, 5
+Mengkategorikan kode
+status HTTP dan
+menyusun kontrak pesan
+error sesuai best practice
+keamanan
+1. Ceramah
+2. Diskusi
+Mahasiswa memodelkan
+standar kode status HTTP untuk
+berbagai skenario serta
+menyusun format baku pesan
+error JSON yang informatif
+namun tetap aman dari
+kebocoran informasi sistem
+Mampu mengkategorikan
+penggunaan HTTP
+Status Code dan
+menyusun struktur pesan
+error secara aman
+1.
+Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2
+6 2
+Membangun spesifikasi
+API interaktif
+menggunakan standar
+OpenAPI dan tools
+Swagger
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+Praktikum intensif
+menggunakan antarmuka
+Swagger Editor untuk
+menerjemahkan peta endpoint,
+kontrak data, dan error handling
+ke dalam format spesifikasi
+OpenAPI/YAML yang valid
+Mampu membangun
+dokumen YAML/JSON
+OpenAPI tanpa pesan
+syntax error
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+7 4, 5
+Menyusun skenario uji
+(positive dan negative test)
+dan mengumpulkan ke
+dalam matriks pengujian
+API
+1. Ceramah
+2. Diskusi
+Mahasiswa berlatih menyusun
+skenario pengujian positif dan
+pengujian negatif berbasis
+manipulasi input berdasarkan
+spesifikasi API
+Mampu menyusun
+minimal 5 skenario uji
+tervalidasi pada setiap
+endpoint spesifik
+Kehadiran/Keaktifan
+2 x 50
+menit
+1
+8 1, 2, 3 Ujian Tengah Semester Kuis/Evaluasi UTS
+2 x 50
+menit
+1
+9 3, 4, 5
+Membandingkan berbagai
+protokol autentikasi dan
+merancang alur
+autentikasi stateless pada
+sistem modern
+1. Ceramah
+2. Diskusi
+Mahasiswa menganalisis flow
+autentikasi berbasis sesi
+(Session) versus berbasis token
+(JWT dan OAuth 2.0)
+Mampu membandingkan
+kelebihan token JWT dan
+merancang flowchart alur
+autentikasinya
+Kehadiran/Keaktifan
+2 x 50
+menit
+3
+10 3, 4, 5
+Merancang kebijakan
+otorisasi kontrol akses
+berbasis peran (RBAC)
+untuk melindungi sumber
+daya API
+1. Ceramah
+2. Diskusi
+Simulasi merancang Role
+Based Access Control (RBAC)
+untuk mengamankan endpoint
+agar data hanya bisa diakses
+oleh user dengan privilege yang
+sesuai
+Mampu merancang
+matriks akses otorisasi
+untuk memitigasi
+kerentanan Broken
+Object Level
+Authorization (BOLA)
+Kehadiran/Keaktifan
+2 x 50
+menit
+3
+11 4, 5
+Menganalisis potensi
+beban sistem dan
+menerapkan standar
+keandalan minimum untuk
+mitigasi beban
+1. Ceramah
+2. Diskusi
+Mengeksplorasi strategi
+perlindungan beban server
+seperti Rate Limiting dan
+Caching respon
+Mampu menerapkan
+logika dasar Rate Limiting
+pada rancangan
+spesifikasi backend
+Kehadiran/Keaktifan
+2 x 50
+menit
+2, 3
+12 4, 5
+Mengatur variabel
+lingkungan (environment
+variables) dan mengatur
+kesiapan deployment
+basis produksi
+1. Ceramah
+2. Diskusi
+Mahasiswa mempelajari
+konfigurasi environment
+variables, CORS, database
+migration, dan persiapan
+integrasi HTTPS/TLS
+Mampu mengatur berkas
+konfigurasi environment
+variables terpisah untuk
+fase development dan
+produksi.
+Kehadiran/Keaktifan
+2 x 50
+menit
+2, 3
+13
+1, 2, 3,
+4, 5
+Membangun struktur
+routing dasar dan
+mengembangkan
+kerangka awal proyek
+backend secara
+kolaboratif.
+Tugas/Kerja
+Mandiri
+Studi Kasus
+2 x 50
+menit
+1, 2, 3
+14
+1, 2, 3,
+4, 5
+Menghubungkan backend
+ke sistem basis data dan
+mengembangkan
+operasional CRUD penuh
+pada endpoint.
+Tugas/Kerja
+Mandiri
+Melanjutkan sprint proyek tahap
+2 dengan fokus pada
+pengkabelan logika bisnis,
+integrasi basis data, dan
+pengembalian response aktual.
+Mampu menghubungkan
+layanan ke database dan
+mengembangkan fungsi
+CRUD yang berjalan
+sesuai rancangan
+kontrak.
+Studi Kasus
+2 x 50
+menit
+1, 2, 3
+15
+1, 2, 3,
+4, 5
+Mengkombinasikan
+seluruh modul fungsional
+API, mengevaluasi celah
+keamanan, dan
+mempresentasikan hasil
+kerja akhir.
+Tugas/Kerja
+Mandiri
+Penyelesaian tahap akhir
+(Sprint 3). Mahasiswa
+mengevaluasi endpoint melalui
+Postman,
+mengimplementasikan fitur
+autentikasi, dan
+mempresentasikan solusi
+aplikasi.
+Mampu
+mengkombinasikan
+modul fungsional 100%
+dan mempresentasikan
+integrasinya di hadapan
+kelas.
+Studi Kasus
+2 x 50
+menit
+1, 2, 3
+16
+1, 2, 3,
+4, 5
+Ujian Akhir Semester Kuis/Evaluasi UAS
+2 x 50
+menit
+1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4 CPMK 5
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 5 2.5 2.5
+c. Tugas 10 2.0 2.0 3.0 3.0
+d. UTS 15 5.0 5.0 5.0
+e. UAS 20 4.0 4.0 4.0 4.0 4.0
+2. Partisipatif
+a. Studi Kasus 50 5.0 10.0 15.0 10.0 10.0
+b. Team Based Project 0
+TOTAL 100 18.5 23.5 27 17 14
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60256-Perancangan dan Pengembangan Service API (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 4 2400
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 11 1050
+7 Diskusi 10 1765
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 2 360
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5575 menit
+Total dalam Jam 92.92 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Lauret, A. (2019). The Design of Web APIs. Manning Publications.
+1.
+Newman, S. (2021). Building Microservices: Designing Fine-Grained Systems (2nd ed.). O'Reilly Media.
+2.
+Madden, N. (2020). API Security in Action. Manning Publications.
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Muhammad Resa Arif Yudianto M.Kom.
+NIP: 199603022024061001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60256-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

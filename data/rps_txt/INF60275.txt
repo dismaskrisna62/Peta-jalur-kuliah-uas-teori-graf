@@ -1,0 +1,289 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Struktur Diskret/INF60275
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Ir. Susilo Romadhon S.Kom., M.Cs.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Struktur Diskret mempelajari konsep-konsep matematika diskret yang menjadi dasar dalam bidang informatika dan ilmu komputer. Materi yang
+dibahas meliputi logika proposisional, ekuivalensi logika, logika predikat, teknik pembuktian, himpunan, relasi dan fungsi, kombinatorika, prinsip inklusi-eksklusi,
+prinsip pigeonhole, relasi rekurens, teori graf dasar dan lanjutan, pohon (tree) dan traversal, serta aljabar Boolean. Melalui mata kuliah ini mahasiswa diharapkan
+mampu memahami konsep-konsep struktur diskret, melakukan penalaran dan pembuktian matematis, memodelkan permasalahan komputasi secara formal, serta
+menerapkan berbagai metode dan teknik struktur diskret dalam penyelesaian masalah pada bidang algoritma, pemrograman, jaringan komputer, kecerdasan
+buatan, sistem informasi, dan pengembangan perangkat lunak.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mampu menjelaskan penerapan Matematika Diskrit dalam menyelesaikan
+masalah dalam kehidupan sehari-hari
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang
+konsep dasar sains dan rekayasa.
+2
+Mampu menjelaskan penerapan Himpunan, Relasi, Fungsi, Matriks, dan Induksi
+Matematika dalam bidang Teknologi Informasi
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang
+konsep dasar sains dan rekayasa.
+3
+Mampu menjelaskan konsep dasar Analisis Algoritma dan Teori Bahasa dan
+Automata dalam bidang Teknologi Informasi
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang
+konsep dasar sains dan rekayasa.
+4
+Mampu menerapkan Kombinatorial dan Peluang Diskrit dalam menyelesaikan
+permasalahan sehari-hari
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang
+konsep dasar sains dan rekayasa.
+5
+Mampu menjelaskan penerapan Rekursi dan Relasi Rekurens serta Aljabar
+Boolean dalam bidang Teknologi Informasi
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang
+konsep dasar sains dan rekayasa.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengantar Struktur Diskret, ruang lingkup,
+peran Struktur Diskret dalam Informatika dan
+Teknologi Informasi
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+2 1
+Logika Proposisional: proposisi, operator
+logika, tabel kebenaran, bentuk logika
+1. Ceramah
+2. Diskusi
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+3 1
+Ekuivalensi Logika, hukum-hukum logika,
+tautologi, kontradiksi, kontingensi
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2
+4 1
+Logika Predikat: predikat, kuantor universal
+dan eksistensial, negasi predikat
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2
+5 1
+Teknik Pembuktian: pembuktian langsung,
+kontraposisi, kontradiksi, induksi sederhana
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+4. Kuis/Evaluasi
+5. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2
+6 2
+Himpunan: operasi himpunan, diagram Venn,
+prinsip dasar himpunan
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2
+7 2
+Relasi dan Fungsi: representasi relasi, sifat
+relasi, jenis fungsi dan penerapannya
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Kuis/Evaluasi
+5. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2
+8 1, 2 Ujian Tengah Semester (UTS) Tugas/Kerja Mandiri UTS
+2 x 50
+menit
+1, 2
+9 4
+Kombinatorika Dasar: aturan pencacahan,
+permutasi, kombinasi
+1. Membaca Referensi
+2. Term Paper
+Studi Kasus
+2 x 50
+menit
+1
+10 4
+Prinsip Inklusi-Eksklusi dan Pigeonhole
+Principle
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1
+11 5
+Relasi Rekurens: konsep rekursi, relasi
+rekurens linear, penyelesaian relasi rekurens
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1
+12 3
+Teori Graf Dasar: graf, simpul, sisi, derajat,
+lintasan, sirkuit
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja Mandiri
+5. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 3
+13 3
+Pohon (Tree) dan Traversal: struktur pohon,
+binary tree, preorder, inorder, postorder
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 3
+14 3
+Teori Graf Lanjutan: graf berbobot, lintasan
+terpendek, spanning tree, aplikasi graf
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 3
+15 1
+Aljabar Boolean dan Logika Digital: operasi
+Boolean, penyederhanaan fungsi Boolean,
+peta Karnaugh sederhana
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1
+16 3, 4, 5
+Integrasi Materi Struktur Diskret melalui Studi
+Kasus Komprehensif Bidang Informatika
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4 CPMK 5
+1. Kognitif
+a. Kehadiran 5 1.0 1.0 1.0 1.0 1.0
+b. Kuis 5 2.0 1.0 1.0 1.0
+c. Tugas 10 2.0 3.0 2.0 3.0
+d. UTS 15 7.0 6.0 2.0
+e. UAS 15 2.0 6.0 7.0
+2. Partisipatif
+a. Studi Kasus 50 10.0 10.0 5.0 10.0 15.0
+b. Team Based Project 0
+TOTAL 100 22 21 10 20 27
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60275-Struktur Diskret (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 3 1440
+3 Demonstrasi 2 720
+4 Membaca Referensi 9 1080
+5 Term Paper 1 600
+6 Ceramah 14 1010
+7 Diskusi 13 270
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 12 130
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5250 menit
+Total dalam Jam 87.5 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Kenneth H. Rosen. Discrete Mathematics and Its Applications, 9th Edition, McGraw-Hill, 2023.
+1.
+Susanna S. Epp. Discrete Mathematics with Applications, 5th Edition, Cengage Learning, 2019
+2.
+Oscar Levin. Discrete Mathematics: An Open Introduction, 4th Edition, 2024.
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Ir. Susilo Romadhon S.Kom., M.Cs.
+NIP: 1199004032023091092
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60275-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

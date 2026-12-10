@@ -1,0 +1,446 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Struktur Data/INF60212
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Zaenal Mustofa M.Kom.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Struktur Data ini memberikan pemahaman dan penguasaan kepada mahasiswa mengenai penyusunan data pada memori komputer atau pada media
+penyimpan seperti Hard Disk. Dengan penyusunan data baik, maka problem yang kompleks, yang mempunyai operasi-operasi penting untuk memanipulasi data
+(pemasukan, pencarian, pengurutan, dan penghapusan data) dapat dieksekusi dengan sumber daya yang lebih kecil, memori lebih kecil, dan waktu eksekusi yang
+lebih cepat. Mata kuliah ini meliputi metode-metode dalam searching dan sorting serta berbagai macam Struktur Data seperti arrays, queue, stacks, linked lists,
+binary trees, dan graph, ataupun kombinasi diantaranya.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Menjelaskan konsep dasar dan peran struktur data dalam
+pengembangan aplikasi dan efisiensi algoritma.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+2
+Menganalisis kelebihan dan kekurangan berbagai jenis struktur data
+berdasarkan kompleksitas waktu dan ruang.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+3
+Mengimplementasikan berbagai struktur data dan operasinya dalam
+bahasa pemrograman.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+4
+Memilih dan menerapkan struktur data yang sesuai dalam
+menyelesaikan permasalahan nyata di bidang teknologi informasi.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/
+Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1, 2
+Tipe data,
+Struktur Data,
+dan Array
+Ceramah
+Memahami perbedaan tipe
+data, struktur data, dan tipe
+data bentukan. Memahami
+berbagai macam struktur data,
+kelemahan dan kelebihan dari
+setiap struktur data.
+Memahami konsep dasar dan
+manipulasi pada Array, baik
+Unordered maupun Ordered
+Array.
+Mahasiswa mampu menjelaskan
+perbedaan antara tipe data,
+struktur data, dan data bentukan.
+Mahasiswa dapat memilih struktur
+data yang sesuai dengan program
+atau aplikasi yang
+dikembangkannya. Mahasiswa
+mampu menjelaskan bagaimana
+mengakses data dalam Array,
+perbedaan antara Unordered Array
+dengan Ordered Array, kelemahan
+dan kelebihan dari kedua jenis
+Array tersebut.
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2, 3, 4
+2 1, 2
+Sorting dan
+Searching
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+Memahami berbagai jenis
+Sorting, fungsi dan
+kegunaannya. Memahami
+berbagai jenis Searching,
+fungsi dan kegunaannya.
+Mahasiswa dapat menjelaskan
+fungsi dan kegunaan dari Sorting,
+berbagai jenis Sorting, kelemaham
+dan kelebihan dari masing-masing
+jenis Sorting. Mahasiswa dapat
+menjelaskan fungsi dan kegunaan
+dari Searching, berbagai jenis
+Searching, kelemaham dan
+kelebihan dari masing-masing jenis
+Searching.
+1.
+Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2, 3, 4
+3 1, 2
+Stack dan
+Queue dengan
+Array
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+Memahami konsep dasar dari
+Stack dan Queue yang
+diaplikasikan ke dalam Array.
+Mahasiswa mampu menjelaskan
+konsep dasar dari Stack dan
+Queue.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4
+4 1, 2 Linked List
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Kuis/Evaluasi
+Memahami konsep dasar dari
+Linked List dan apa
+perbedaannya dengan Array,
+kelebihan dan kelemahannya.
+Memahami konsep Simple
+Linked List.
+Mahasiswa dapat menjelaskan
+konsep dari Linked List dan
+membandingkannya dengan Array.
+Mahasiswa dapat menjelaskan
+konsep dasar dari Simple Linked
+List.
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2, 3, 4
+5 1, 2
+Stack dan
+Queue dengan
+Linked List
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+Memahami bagaimana
+mengimplementasikan Linked
+List ke dalam Stack dan
+Queue.
+Mahasiswa dapat
+mengimplementasikan konsep
+Linked List ke dalam Stack dan
+Queue.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4
+6 1, 2
+Variasi Linked
+List
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+Memahami konsep dari Doubly
+Linked List dan Circular Linked
+List.
+Mahasiswa dapat menjelaskan
+konsep dasar dari Doubly Linked
+List dan Circular Linked List.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4
+7 1, 2
+Tree
+Fundamentals
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Kuis/Evaluasi
+Memahami konsep dasar Tree.
+Memahami konsep dari Binary
+Tree dan Binary Search Tree
+(BST).
+Mahasiswa dapat menjelaskan
+konsep dasar dari Tree.
+Mahasiswa dapat
+mengimplementasikan konsep dari
+Binary Tree dan Binary Search
+Tree (BST).
+1.
+Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1, 2, 3, 4
+8 1, 2, 4
+Ujian Tengah
+Semester
+Kuis/Evaluasi
+Menyelesaikan kasus-kasus
+yang diberikan terkait dengan
+materi yang telah diberikan.
+Mahasiswa dapat menyelesaikan
+kasus-kasus manipulasi data yang
+ada dalam sebuah struktur data
+yang diberikan.
+1.
+Kehadiran/Keaktifan
+2. UTS
+2 x 50
+menit
+3
+9 1, 2, 4 AVL Tree
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+Memahami konsep dasar dari
+Height Balancing dan rotasi
+pada AVL Tree.
+Mahasiswa dapat menjelaskan
+konsep dasar dari Height
+Balancing dan bagaimana
+melakukan rotasi pada AVL Tree.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4
+10 1, 2, 4 Advanced Trees
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+Memahami konsep dasar dari
+Red Black Tree dan 2-3 Tree.
+Mahasiswa dapat memahami dan
+menjelaskan aturan warna pada
+RBT dan splitting pada 2-3 Tree.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4
+11 1, 2, 4 Graph
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+Memahami konsep dasar dari
+Directed dan Undirected
+Graph. memahami konsep
+dasar dari Graph
+Representation (Adjacency
+Matrix/List).
+Mahasiswa memiliki kemampuan
+untuk merepresentasikan graph ke
+dalam struktur data.
+1.
+Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2, 3, 4
+12
+1, 2, 3,
+4
+Hash Table dan
+Project Brief
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+Memahami konsep dasar dari
+Fungsi Hash dan Collision
+Handling.
+Mahasiswa dapat menjelaskan
+konsep dasar dari konsep Hashing.
+Mahasiswa memiliki pemahaman
+yang sama terkait dengan
+spesifikasi Project.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4
+13 2, 3, 4
+Project
+Kelompok:
+Perancangan
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+Melakukan Analisis Masalah
+dan pemilihan Struktur Data.
+Mahasiswa mampu melakukan
+Analisis Masalah dan mendesain
+Struktur Data yang digunakan.
+1.
+Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 2, 3, 4
+14 2, 3, 4
+Project
+Kelompok:
+Implementasi
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+Melakukan pendalaman materi,
+coding, dan menerapkan
+algoritma.
+Mahasiswa mampu melakukan
+implementasi desain dan
+menerapkan algoritma.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2, 3, 4
+15
+1, 2, 3,
+4
+Project
+Kelompok:
+Testing dan
+Finalisasi
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+Melakukan testing dan
+finalisasi program.
+Mahasiswa dapat melakukan uji
+coba aplikasi dan melakukan
+finalisasi.
+1.
+Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 2, 3, 4
+16
+1, 2, 3,
+4
+Presentasi dan
+Demo Project
+Diskusi
+Presentasi dan penguasaan
+materi.
+Mahasiswa dapat menjelaskan
+aplikasi yang dibuatnya dan
+menguasai materi Struktur Data.
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+3. Proyek
+4. UAS
+2 x 50
+menit
+1, 2, 3, 4
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 1.0 1.0 1.0 2.0
+b. Kuis 5 2.5 2.5
+c. Tugas 10 3.0 3.0 4.0
+d. UTS 15 7.0 8.0
+e. UAS 15 3.0 3.0 3.0 6.0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50 25.0 25.0
+TOTAL 100 7 41.5 4 47.5
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60212-Struktur Data (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 11 3100
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 11 1100
+7 Diskusi 14 700
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 5 220
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5120 menit
+Total dalam Jam 85.33 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Clifford A. Shaffer, 1996, "Data Structures and File Processing", Department of Computer Science Virginia Tech, Virginia, USA.
+1.
+Adi Nugroho, 2008, "Algoritma dan Struktur Data dalam Bahasa Java", Penerbit Andi, Yogyakarta.
+2.
+JOHN R. HUBBARD, Ph.D., 2007, "Data Structure with Java, Second Edition", McGraw Hill, USA.
+3.
+Robert Lafore, 2003, "Data Structures and Algorithms in Java, Second Edition", Sams Publishing, Indiana, USA.
+4.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Zaenal Mustofa M.Kom.
+NIP: 199101232023211010
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60212-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

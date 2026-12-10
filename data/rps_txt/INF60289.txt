@@ -1,0 +1,384 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Metode Numerik/INF60289
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Tika Novita Sari S.Pd., M.Cs.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Metode Numerik membekali mahasiswa dengan kemampuan menyelesaikan persoalan matematika yang sulit atau tidak mungkin diselesaikan secara
+analitik, melalui pendekatan komputasional. Pembahasan dimulai dari konsep dasar metode numerik, deret Taylor, serta analisis kesalahan (error) dan
+keterbatasan representasi bilangan pada komputer. Mahasiswa kemudian mempelajari berbagai metode untuk pencarian akar persamaan, penyelesaian sistem
+persamaan linier, interpolasi dan regresi, diferensiasi, serta integrasi numerik. Setiap metode tidak hanya dipelajari secara teori, tetapi juga diimplementasikan
+menggunakan bahasa pemrograman untuk menyelesaikan permasalahan teknis di bidang teknologi informasi. Penekanan diberikan pada analisis kesalahan,
+kestabilan, dan konvergensi algoritma agar mahasiswa mampu memilih metode yang tepat serta mengevaluasi akurasi dan efisiensi solusinya. Perkuliahan
+memadukan teori, praktik pemrograman, tugas, dan studi kasus.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan prinsip dasar metode numerik dan peranannya dalam
+pemecahan masalah komputasi di bidang teknologi informasi.
+Lulusan mampu menunjukkan kinerja yang independen,
+berkualitas, dan dapat terukur.
+2
+Mahasiswa mampu menerapkan metode numerik untuk menyelesaikan persoalan
+matematika seperti pencarian akar, sistem persamaan linier, interpolasi, dan integrasi
+numerik secara tepat.
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu mengimplementasikan algoritma numerik menggunakan bahasa
+pemrograman untuk menyelesaikan permasalahan teknis di bidang TI.
+Lulusan mampu menerapkan pengetahuan dan keterampilan
+yang dimiliki untuk mengambil keputusan yang tepat dalam
+menyelesaikan suatu permasalahan pekerjaan.
+4
+Mahasiswa mampu mengevaluasi hasil perhitungan numerik melalui analisis
+kesalahan, kestabilan, dan konvergensi algoritma untuk memastikan akurasi dan
+efisiensi solusi.
+Lulusan mampu menerapkan pengetahuan dan keterampilan
+yang dimiliki untuk mengambil keputusan yang tepat dalam
+menyelesaikan suatu permasalahan pekerjaan.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/
+Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Konsep dasar metode
+numerik & deret Taylor
+1. Ceramah
+2. Diskusi
+Memahami peran metode
+numerik dalam komputasi
+dan dasar aproksimasi (deret
+Taylor).
+Ketepatan menjelaskan
+konsep dasar dan
+penurunan deret Taylor.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+2 1, 4
+Analisis kesalahan
+(galat): mutlak, relatif,
+pembulatan &
+pemotongan
+1. Ceramah
+2. Diskusi
+Memahami jenis galat dan
+keterbatasan representasi
+bilangan pada komputer.
+Ketepatan menghitung
+galat mutlak/relatif dan
+mengidentifikasi sumber
+galat.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+3 2, 3
+Pencarian akar: metode
+tertutup (Bisection &
+Regula Falsi)
+1. Ceramah
+2. Diskusi
+Menerapkan metode
+bracketing untuk mencari
+akar persamaan non-linier.
+Ketepatan penerapan
+bisection/regula falsi dan
+kriteria henti.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+4 2, 3, 4
+Pencarian akar: metode
+terbuka (Newton-
+Raphson & Secant)
+1. Ceramah
+2. Diskusi
+Menerapkan metode terbuka
+dan menganalisis
+konvergensinya.
+Ketepatan implementasi
+dan analisis laju
+konvergensi metode.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+5 2, 3
+Sistem persamaan linier:
+eliminasi Gauss &
+pivoting
+1. Ceramah
+2. Diskusi
+Menyelesaikan SPL dengan
+eliminasi Gauss dan teknik
+pivoting.
+Ketepatan eliminasi maju,
+substitusi mundur, dan
+penerapan pivoting.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+6 2, 3
+SPL: Gauss-Jordan &
+dekomposisi LU
+1. Ceramah
+2. Diskusi
+Menyelesaikan SPL dengan
+Gauss-Jordan dan faktorisasi
+LU.
+Ketepatan penerapan
+Gauss-Jordan dan
+dekomposisi LU.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+7 2, 3, 4
+SPL: metode iteratif
+(Jacobi & Gauss-Seidel)
+1. Ceramah
+2. Diskusi
+Menyelesaikan SPL secara
+iteratif dan menganalisis
+konvergensinya.
+Ketepatan implementasi
+dan pemahaman syarat
+konvergensi (dominan
+diagonal).
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+8 1, 2
+Evaluasi Tengah
+Semester (UTS)
+1. Tugas/Kerja
+Mandiri
+2. Kuis/Evaluasi
+Mengukur penguasaan
+konsep galat, pencarian
+akar, dan SPL.
+Ketepatan dan
+kelengkapan jawaban
+sesuai materi pertemuan
+1-7.
+UTS
+2 x 50
+menit
+1, 2
+9 2, 3
+Interpolasi: Newton
+(selisih terbagi) &
+Lagrange
+1. Ceramah
+2. Diskusi
+Membentuk polinom
+interpolasi dari sekumpulan
+titik data.
+Ketepatan penyusunan
+polinom Newton/Lagrange
+dan estimasi nilai.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+10 2, 3, 4
+Regresi & pencocokan
+kurva (least squares)
+1. Ceramah
+2. Diskusi
+Mencocokkan model
+linier/polinomial pada data
+dengan kuadrat terkecil.
+Ketepatan perhitungan
+koefisien regresi dan
+interpretasi galat
+pencocokan.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+11 2, 3
+Diferensiasi numerik
+(beda maju, mundur,
+tengah)
+1. Ceramah
+2. Diskusi
+Mengaproksimasi turunan
+fungsi secara numerik dan
+menganalisis galatnya.
+Ketepatan penerapan
+rumus beda hingga dan
+analisis orde galat.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+12 2, 3
+Integrasi numerik: aturan
+Trapesium & Simpson
+1. Ceramah
+2. Diskusi
+Mengaproksimasi integral
+tentu dengan aturan
+trapesium dan Simpson.
+Ketepatan penerapan
+aturan integrasi dan
+estimasi galatnya.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+13 2, 3, 4
+Integrasi numerik
+lanjutan (komposit &
+kuadratur Gauss)
+1. Ceramah
+2. Diskusi
+Menerapkan integrasi
+komposit dan kuadratur
+Gauss untuk akurasi lebih
+tinggi.
+Ketepatan penerapan
+metode lanjutan dan
+analisis efisiensi-akurasi.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+14 2, 3, 4
+Persamaan diferensial
+biasa (Euler & Runge-
+Kutta)
+1. Ceramah
+2. Diskusi
+Menyelesaikan PDB nilai
+awal secara numerik dan
+menganalisis
+galat/kestabilan.
+Ketepatan implementasi
+Euler & Runge-Kutta dan
+analisis galat langkah.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+15 3, 4
+Pengembangan &
+pengujian aplikasi
+numerik (integrasi
+metode)
+1. Ceramah
+2. Diskusi
+Mengintegrasikan beberapa
+metode numerik ke dalam
+program dan mengujinya.
+Fungsionalitas program,
+ketepatan hasil, dan
+kelengkapan analisis galat.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+16
+1, 2, 3,
+4
+Presentasi Final &
+Evaluasi Akhir (UAS)
+Demonstrasi
+Mempresentasikan program
+dan menganalisis akurasi,
+kestabilan, serta efisiensi
+solusi.
+Kualitas program,
+ketepatan metode, analisis
+galat, dan penguasaan
+materi.
+1. Presentasi
+2. UAS
+2 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 10 2.5 2.5 2.5 2.5
+b. Kuis 0
+c. Tugas 20 10.0 10.0
+d. UTS 10 10.0
+e. UAS 10 10.0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50 12.5 12.5 12.5 12.5
+TOTAL 100 25 25 25 25
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60289-Metode Numerik (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 1 600
+3 Demonstrasi 1 360
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 14 1400
+7 Diskusi 14 7858
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 10398 menit
+Total dalam Jam 173.3 jam
+Keterangan: Beban kerja mahasiswa berlebih.
+F. REFERENSI
+Chapra, S. C., & Canale, R. P. (2010). Numerical methods for engineers (6th ed.). McGraw-Hill.
+1.
+Mathews, J. H., & Fink, K. D. (1999). Numerical methods using MATLAB (3rd ed.). Prentice Hall.
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Tika Novita Sari S.Pd., M.Cs.
+NIP: 199211072024062001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60289-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

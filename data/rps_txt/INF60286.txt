@@ -1,0 +1,154 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Sistem Komunikasi Optik/INF60286
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Rizqi Aji Surya Putra M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Sistem Komunikasi Optik memberikan pengetahuan tentang teori dan dasar Sistem Komunikasi Optik. Mata kuliah ini juga memberikan mahasiswa
+kemampuan dalam menganalisis sistem jaringan komunikasi optik dan keterampilan dalam menggunakan perangkat optik yang terintegrasi dalam satu jaringan.
+Mata kuliah ini mengajarkan konsep praktis sistem komunikasi optik yang terdiri dari konsep dasar sistem komunikasi optik, sifat dan propagasi cahaya, konsep
+dan karakteristik kabel serat optik, degradasi sinyal dan dispersi, sumber cahaya optik sebagai transmitters, detektor optik sebagai penerima, penguat optikal,
+kopling sinyal optik, splicing dan terminasi, sistem transmisi pada serat optik, alat ukur serat optik, link budget jaringan serat optik, konsep teknologi WDM,
+teknologi PON dan FTTH, serta link budget FTTH berbasis GPON.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan prosedur kesehatan, keselamatan, dan, keamanan kerja
+(K3); menjelaskan alat ukur dan alat bantu, menjelaskan istilah-istilah fiber optik,
+menjelaskan konsep teknologi WDM, PON, dan FTTx, menjelaskan jenis-jenis kabel fiber
+optik, menjelaskan jenis-jenis konektor fiber optik, serta menjelaskan komponen-
+komponen aktif dan pasif pada sistem komunikasi fiber optik.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik
+yang diperlukan untuk mengimplementasikan sistem
+informasi, multimedia, atau jaringan komputer.
+2
+Mahasiswa mampu merencanakan instalasi fiber optik berdasarkan peta as planned
+drawing.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+3
+Mahasiswa mampu menjelaskan konsep pemasangan kabel fiber optik, konsep terminasi
+kabel fiber optik, konsep penyambungan fiber optik dengan fusion splicer, konsep instalasi
+dan konfigurasi perangkat jaringan FTTx.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik
+yang diperlukan untuk mengimplementasikan sistem
+informasi, multimedia, atau jaringan komputer.
+4
+Mahasiswa mampu menjelaskan konsep evaluasi instalasi fiber optik menggunakan VFL,
+OPM, dan OTDR; konsep troubleshooting atas masalah pada instalasi fiber optik; serta
+konsep komisioning dan uji terima (acceptance test) instalasi fiber optik.
+Lulusan mampu menganalisis isu dan permasalahan terkini
+untuk menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik
+Penilaian
+Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Konsep Dasar Sistem Komunikasi Optik Ceramah Kuis 2 x 50 menit 1
+2 1 Sifat dan Propagasi Cahaya Ceramah Kuis 2 x 50 menit 1
+3 1, 3
+Konsep dan Karakteristik Kabel Serat
+Optik
+1. Ceramah
+2. Tugas/Kerja Mandiri
+Kuis 2 x 50 menit 1
+4 1, 3 Degradasi Sinyal dan Dispersi Ceramah Kuis 2 x 50 menit 1
+5 1, 3
+Sumber Cahaya Optik Sebagai
+Transmitters
+Ceramah Kuis 2 x 50 menit 1
+6 1, 3 Detektor Optik Sebagai Penerima Ceramah Kuis 2 x 50 menit 1
+7 1, 3 Penguat Optikal Ceramah Kuis 2 x 50 menit 1
+8 1, 3 Kopling Sinyal Optik Ceramah Kuis 2 x 50 menit 1
+9 1, 3 Ujian Tengah Semester Kuis/Evaluasi
+1. Kuis
+2. UTS
+2 x 50 menit 1
+10 1, 3 Splicing dan Terminasi Ceramah Kuis 2 x 50 menit 1
+11 1, 3 Sistem Transmisi Pada Serat Optik Ceramah Kuis 2 x 50 menit 1
+12 4 Alat Ukur Serat Optik
+1. Ceramah
+2. Tugas/Kerja Mandiri
+Kuis 2 x 50 menit 1
+13 1, 2, 3, 4 Link Budget Jaringan Serat Optik
+1. Ceramah
+2. Tugas/Kerja Mandiri
+Kuis 2 x 50 menit 1
+14 1, 3 Teknologi WDM
+1. Ceramah
+2. Tugas/Kerja Mandiri
+Kuis 2 x 50 menit 1
+15 1, 2, 3 Teknologi PON dan FTTH
+1. Ceramah
+2. Tugas/Kerja Mandiri
+Kuis 2 x 50 menit 1
+16 1, 2, 3, 4 Link Budget FTTH Berbasis GPON
+1. Ceramah
+2. Tugas/Kerja Mandiri
+Kuis 2 x 50 menit 1
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 10 3.4 3.3 3.3
+c. Tugas 0
+d. UTS 15 2.0 3.0 10.0
+e. UAS 25 2.0 3.0 10.0 10.0
+2. Partisipatif
+a. Studi Kasus 50 10.0 10.0 15.0 15.0
+b. Team Based Project 0
+TOTAL 100 17.4 16 38.3 28.3
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60286-Sistem Komunikasi Optik (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 6 3600
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 15 1500
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5280 menit
+Total dalam Jam 88 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+International Telecommunication Union. (2009). Optical fibres, cables and systems. Jenewa, Swiss: ITU-T Manual. (Gastone Bonaventura, Chief Editor).
+1.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Rizqi Aji Surya Putra M.Pd.
+NIP: 1199111302021071073
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60286-2025-2-J
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

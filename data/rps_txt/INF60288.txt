@@ -1,0 +1,342 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Semantic Web/INF60288
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Teguh Puji Widianto S.Kom., M.Cs.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini memperkenalkan gagasan tentang aplikasi Semantik Web, memberikan gambaran teori dan teknologi Semantik Web, mencakup alat yang ada dan
+praktik, serta menyoroti aplikasi perkembangan saat ini dan potensinya. Mahasiswa diharapkan membaca, membahas, memahami dan menyajikan beberapa
+makalah penelitian seputar Semantik Web melalui beberapa tugas. Selain itu, mahasiswa juga akan bekerja pada proyek- menggunakan alat bantu terkait dengan
+pembangunan Semantik Web.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Menjelaskan konsep dasar Semantic Web dan perbedaannya dengan
+Web tradisional.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang dimiliki
+untuk mengambil keputusan yang tepat dalam menyelesaikan suatu
+permasalahan pekerjaan.
+2
+Menerapkan teknologi dasar Semantic Web seperti RDF, RDFS, dan
+OWL untuk membangun representasi pengetahuan.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+3
+Mengembangkan kueri data semantik menggunakan SPARQL untuk
+mengekstraksi informasi dari berbagai sumber berbasis RDF.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+4
+Menganalisis dan merancang aplikasi web semantik yang memanfaatkan
+ontologi dan reasoning.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Introduction to
+semantic web
+1. Ceramah
+2. Membaca Referensi
+Mahasiswa mengetahui
+peranan semantic web dalam
+infrastruktur web.
+Mahasiswa mampu
+menjelaskan tentang
+semantic web.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+2 2 Basics of XML
+1. Ceramah
+2. Membaca Referensi
+Mahasiswa memahami
+lapisan-lapisan dalam
+arsitektur semantic web.
+Mahasiswa mampu
+menganalisis dasar XML.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+3 2
+RDF and RDF
+Schema
+1. Ceramah
+2. Tugas/Kerja Mandiri
+Mahasiswa memahami
+lapisan-lapisan dalam
+arsitektur semantic web.
+Mahasiswa mampu
+menjelaskan RDF dan RDF
+Schema.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+4 2
+RDF and RDF
+Schema
+Demonstrasi
+Mahasiswa memahami
+lapisan-lapisan dalam
+arsitektur semantic web.
+Mahasiswa mampu
+menganalisis RDF dan RDF
+Schema.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+5 2
+Review on
+formal
+semantics and
+first order logic
+Diskusi
+Mahasiswa mengetahui
+peranan semantic web dalam
+infrastruktur web.
+Mahasiswa mampu
+menjelaskan formal
+semantics dan first order
+logic.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+6 2
+RDF(S)
+semantics
+1. Ceramah
+2. Membaca Referensi
+Mahasiswa mampu
+menerapkan metode RDF
+untuk menyelesaikan suatu
+kasus.
+Mahasiswa mampu
+menganalisis RDF(S)
+semantics.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+7 2 OWL
+1. Ceramah
+2. Membaca Referensi
+Mahasiswa memahami
+lapisan-lapisan dalam
+arsitektur semantic web.
+Mahasiswa mampu
+menjelaskan OWL.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+8 2 OWL
+1. Demonstrasi
+2. Tugas/Kerja Mandiri
+Mahasiswa memahami
+lapisan-lapisan dalam
+arsitektur semantic web.
+Mahasiswa mampu
+menganalisis OWL.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+9 2
+Penugasan
+OWL dan
+RDFS
+Tugas/Kerja Mandiri
+Mahasiswa mengetahui
+peranan semantic web dalam
+infrastruktur web.
+Mahasiswa menyelesaikan
+ujian tengah semester.
+Tugas
+2 x 50
+menit
+1, 2
+10 2, 3
+OWL
+Semantics
+1. Ceramah
+2. Diskusi
+Mahasiswa memahami
+lapisan-lapisan dalam
+arsitektur semantic web.
+Mahasiswa mampu
+menjelaskan OWL
+Semantics.
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 2
+11 3
+SPARQL and
+its semantics
+1. Ceramah
+2. Membaca Referensi
+Mahasiswa memahami
+lapisan-lapisan dalam
+arsitektur semantic web.
+Mahasiswa mampu
+menjelaskan tentang
+SPARQL beserta
+semanticsnya.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+12 3
+SPARQL and
+its semantics
+Tugas/Kerja Mandiri
+Mahasiswa memahami
+lapisan-lapisan dalam
+arsitektur semantic web.
+Mahasiswa mampu
+menganalisis SPARQL
+beserta semanticsnya.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+13 3 OWL Query Demonstrasi
+Mahasiswa memahami
+lapisan-lapisan dalam
+arsitektur semantic web.
+Mahasiswa mampu
+menjelaskan tentang query
+pada OWL.
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 2
+14 4 Project akhir Tugas/Kerja Mandiri
+Mahasiswa memahami
+lapisan-lapisan dalam
+arsitektur semantic web.
+Mahasiswa mampu
+menjelaskan tentang OWL
+dan aturan-aturannya.
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2
+15 4
+Presentasi
+Tugas Akhir
+1. Diskusi
+2. Eksperimen/Praktek
+Mahasiswa memahami
+lapisan-lapisan dalam
+arsitektur semantic web.
+Mahasiswa mampu
+menganalisis tentang OWL
+dan aturan-aturannya.
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. UAS
+2 x 50
+menit
+1, 2
+16 4
+Laporan tugas
+akhir
+Eksperimen/Praktek
+Mahasiswa mampu
+menjelaskan peran OWL
+dalam pembangunan sistem
+berbasis pengetahuan
+dengan memanfaatkan
+Semantic Web.
+Mahasiswa mampu
+menganalisis aplikasi yang
+menerapkan semantics web.
+1. Studi Kasus
+2. UAS
+2 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 1.0 1.0 1.0 2.0
+b. Kuis 0
+c. Tugas 20 5.0 5.0 5.0 5.0
+d. UTS 0
+e. UAS 25 6.0 6.0 6.0 7.0
+2. Partisipatif
+a. Studi Kasus 50 12.0 12.0 12.0 14.0
+b. Team Based Project 0
+TOTAL 100 24 24 24 28
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60288-Semantic Web (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 2 440
+2 Tugas/Kerja Mandiri 5 1530
+3 Demonstrasi 3 810
+4 Membaca Referensi 5 680
+5 Term Paper 0 0
+6 Ceramah 7 910
+7 Diskusi 3 1100
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5470 menit
+Total dalam Jam 91.17 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Breitman, K. K., Casanova, M. A., & Truszkowski, W. (2010). Semantic Web: Concepts, technologies and applications. New York: Springer.
+1.
+Antoniou, G. (2014). Semantic Web Primer. Cambridge: MIT Press.
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Teguh Puji Widianto S.Kom., M.Cs.
+NIP: 1198711292023091081
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60288-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

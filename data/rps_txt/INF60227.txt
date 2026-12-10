@@ -1,0 +1,629 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Bisnis Era Transformasi Digital/INF60227
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Yuniar Indrihapsari S.T., M.Eng.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Membahas bagaimana teknologi digital mengubah cara organisasi menciptakan nilai, menjalankan proses bisnis, dan berinteraksi dengan pelanggan dalam
+ekosistem Society 5.0. Mahasiswa mempelajari konsep dasar bisnis sebagai sistem (lingkungan, model bisnis, strategi, organisasi, dan keuangan) serta implikasi
+transformasi digital terhadap perilaku konsumen, etika, privasi, dan keamanan data. Mata kuliah ini menekankan keterkaitan antara dan keputusan bisnis melalui
+analisis studi kasus (platform, marketplace/UMKM digital, pemasaran digital, dan live commerce), serta praktik perancangan solusi berbasis data dan keterlibatan
+pelanggan. Pada akhir perkuliahan, mahasiswa mampu merumuskan solusi bisnis digital yang layak, terukur, dan bertanggung jawab, serta
+mengomunikasikannya dalam bentuk proposal/presentasi berbasis analisis.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar transformasi digital dalam dunia bisnis serta
+implikasinya terhadap model bisnis, konsumen, dan strategi pemasaran.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menganalisis peluang bisnis berbasis teknologi digital dengan
+menggunakan pendekatan data, inovasi, dan pemanfaatan platform digital (e-commerce,
+IoT, AI, dll).
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu merancang model bisnis digital menggunakan tools (seperti Business
+Model Canvas), serta mengintegrasikan strategi pemasaran digital (digital marketing).
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+4
+Mahasiswa mampu mempresentasikan ide bisnis digital secara profesional dalam bentuk
+pitch deck, termasuk analisis pasar, strategi monetisasi, dan keberlanjutan bisnis.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengantar mata kuliah,
+kontrak kuliah, konsep
+bisnis, penciptaan nilai,
+dan kerangka bisnis
+digital.
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Mahasiswa mengikuti
+pengantar perkuliahan,
+memahami kontrak kuliah,
+mendiskusikan ruang lingkup
+bisnis era transformasi digital,
+serta mengidentifikasi contoh
+penciptaan nilai dalam bisnis
+digital.Mahasiswa mampu
+menjelaskan konsep bisnis
+digital, penciptaan nilai, dan
+ruang lingkup transformasi
+digital secara tepat.
+Mahasiswa mampu
+menjelaskan konsep bisnis
+digital, penciptaan nilai,
+dan ruang lingkup
+transformasi digital secara
+tepat.
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2, 3, 6
+2 1
+Digitalisasi, digitalisasi
+proses bisnis,
+transformasi digital,
+dan dampaknya
+terhadap organisasi.
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja
+Mandiri
+5. Membaca
+Referensi
+Mahasiswa mempelajari
+perbedaan antara digitalisasi,
+digitalisasi proses, dan
+transformasi digital melalui
+penjelasan konsep, contoh
+kasus, dan diskusi penerapan
+dalam organisasi.
+Mahasiswa mampu
+membedakan digitalisasi,
+digitalisasi proses, dan
+transformasi digital serta
+menjelaskan implikasinya
+terhadap proses bisnis dan
+organisasi.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 6
+3 1
+Proses bisnis digital,
+perubahan organisasi,
+perilaku konsumen
+digital, dan implikasi
+transformasi digital.
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Mahasiswa menganalisis
+perubahan proses bisnis dan
+perilaku konsumen akibat
+transformasi digital, kemudian
+menghubungkannya dengan
+contoh layanan digital yang
+digunakan sehari-hari.
+Mahasiswa mampu
+menjelaskan dampak
+transformasi digital
+terhadap proses bisnis,
+organisasi, dan perilaku
+konsumen digital.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 6
+4 2
+Society 5.0, human-
+centered technology,
+inovasi layanan, dan
+perubahan sosial-
+ekonomi digital.
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Mahasiswa mengkaji konsep
+Society 5.0 dan
+mendiskusikan perannya
+dalam menciptakan layanan
+yang berpusat pada manusia
+melalui pemanfaatan
+teknologi digital.
+Mahasiswa mampu
+menganalisis peran
+Society 5.0 dalam
+mendukung inovasi
+layanan, peningkatan
+kualitas hidup, dan
+transformasi organisasi.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2, 5, 6
+5 2
+AI, Big Data, IoT,
+platform digital, dan
+peran teknologi dalam
+pengambilan
+keputusan berbasis
+data.
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja
+Mandiri
+5. Membaca
+Referensi
+Mahasiswa mempelajari
+peran teknologi penggerak
+bisnis digital melalui contoh
+penggunaan AI, Big Data,
+IoT, dan platform digital
+dalam organisasi dan layanan
+digital.
+Mahasiswa mampu
+menjelaskan kontribusi
+teknologi penggerak dalam
+inovasi layanan,
+pengambilan keputusan
+berbasis data, dan
+keunggulan bersaing
+organisasi.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2, 5, 6
+6 2, 4
+Etika digital, privasi
+data, keamanan
+informasi, kepercayaan
+digital, dan tanggung
+jawab organisasi.
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Mahasiswa menganalisis isu
+etika, privasi, keamanan, dan
+kepercayaan dalam bisnis
+digital melalui diskusi kasus
+dan identifikasi potensi risiko
+pada layanan digital.
+Mahasiswa mampu
+mengidentifikasi risiko
+etika, privasi, keamanan,
+dan trust dalam penerapan
+bisnis digital serta
+memberikan contoh
+mitigasi awal.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 5, 6
+7 1, 2
+Bentuk perusahaan
+digital, model bisnis
+digital, platform
+business, marketplace,
+subscription, dan
+freemium model.
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Mahasiswa membandingkan
+beberapa bentuk perusahaan
+dan model bisnis digital
+berdasarkan cara organisasi
+menciptakan, menyampaikan,
+dan menangkap nilai.
+Mahasiswa mampu
+menganalisis bentuk
+perusahaan dan model
+bisnis digital berdasarkan
+value proposition, target
+pelanggan, kanal, relasi
+pelanggan, aktivitas
+utama, dan sumber
+pendapatan.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 6
+8 1, 2, 3
+Konsep bisnis digital,
+Society 5.0, teknologi
+penggerak, etika
+digital, dan model
+bisnis digital.
+1. Resitasi
+2. Kuis/Evaluasi
+3. Membaca
+Referensi
+Mahasiswa mengikuti Ujian
+Tengah Semester untuk
+mengukur pemahaman
+konseptual dan analitis
+terhadap materi minggu 1
+sampai minggu 7.
+Mahasiswa mampu
+menjawab soal konseptual
+dan analitis terkait bisnis
+digital, transformasi digital,
+Society 5.0, teknologi
+penggerak, etika digital,
+dan model bisnis digital.
+UTS
+2 x 50
+menit
+1, 2, 3, 5,
+6
+9 4
+Perancangan ide bisnis
+digital, identifikasi
+masalah, peluang
+pasar, value
+proposition, dan
+segmentasi awal.
+1. Ceramah
+2. Diskusi
+3.
+Eksperimen/Praktek
+4. Tugas/Kerja
+Mandiri
+Mahasiswa mulai menyusun
+ide solusi bisnis digital
+berbasis masalah nyata,
+target pengguna, peluang
+pasar, dan value proposition.
+Mahasiswa mampu
+merumuskan ide awal
+solusi bisnis digital yang
+relevan dengan masalah,
+target pengguna, peluang
+pasar, dan nilai yang
+ditawarkan.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3. Proyek
+2 x 50
+menit
+1, 2, 3, 6
+10 3
+Digital marketing, STP,
+kanal pemasaran
+digital, strategi konten,
+dan integrasi
+entrepreneurship.
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+Mahasiswa merancang
+strategi pemasaran digital
+dengan memperhatikan
+segmenting, targeting,
+positioning, kanal digital, jenis
+konten, dan tujuan
+pemasaran.
+Mahasiswa mampu
+menyusun rancangan
+strategi digital marketing
+yang terintegrasi dan
+sesuai dengan
+karakteristik target
+konsumen.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3. Proyek
+2 x 50
+menit
+4, 5
+11 3
+Perilaku konsumen
+digital, customer
+journey mapping,
+touchpoint, pain point,
+dan pengalaman
+pelanggan.
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja
+Mandiri
+Mahasiswa menyusun
+pemetaan customer journey,
+mengidentifikasi touchpoint,
+pain point, kebutuhan
+konsumen, dan peluang
+peningkatan pengalaman
+pelanggan.
+Mahasiswa mampu
+menganalisis perilaku
+konsumen digital dan
+menyusun customer
+journey map secara logis
+sesuai target pasar.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3. Proyek
+2 x 50
+menit
+4, 5
+12 3
+Engagement strategy,
+content strategy, live
+commerce, komunitas
+digital, dan interaksi
+konsumen.
+1. Ceramah
+2. Diskusi
+3.
+Eksperimen/Praktek
+4. Tugas/Kerja
+Mandiri
+Mahasiswa merancang
+strategi engagement, strategi
+konten, dan pemanfaatan live
+commerce untuk mendukung
+interaksi dengan konsumen
+digital.
+Mahasiswa mampu
+merancang strategi
+engagement, konten, dan
+live commerce yang
+sesuai dengan customer
+journey dan karakteristik
+konsumen digital.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3. Proyek
+2 x 50
+menit
+4, 5
+13 2, 3
+Marketing technology,
+analytics, metrik/KPI
+digital marketing, data-
+driven decision, dan
+evaluasi kampanye
+digital.
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja
+Mandiri
+Mahasiswa menentukan
+metrik/KPI pemasaran digital
+dan menjelaskan
+pemanfaatan data untuk
+mengevaluasi efektivitas
+strategi pemasaran digital.
+Mahasiswa mampu
+memilih KPI yang relevan
+dan menjelaskan
+penggunaan data dalam
+evaluasi strategi
+pemasaran digital.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3. Proyek
+2 x 50
+menit
+2, 4, 5
+14 4
+Organisasi/SDM
+digital, rancangan
+sistem informasi
+konseptual, proses
+bisnis, dan dasar
+keuangan bisnis digital.
+1. Ceramah
+2. Diskusi
+3.
+Eksperimen/Praktek
+4. Tugas/Kerja
+Mandiri
+Mahasiswa menyusun
+rancangan organisasi/SDM,
+proses bisnis, sistem
+informasi konseptual, dan
+keuangan dasar sebagai
+bagian dari proposal bisnis
+digital.
+Mahasiswa mampu
+menyusun komponen
+organisasi, SDM, proses
+bisnis, sistem informasi
+konseptual, dan dasar
+keuangan dalam proposal
+solusi bisnis digital.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3. Proyek
+2 x 50
+menit
+1, 2, 3, 6
+15 4
+Manajemen risiko
+digital, etika, privasi,
+keamanan, trust,
+mitigasi risiko, dan opsi
+teknologi seperti
+blockchain bila relevan.
+1. Ceramah
+2. Diskusi
+3. Resitasi
+4. Tugas/Kerja
+Mandiri
+Mahasiswa mengevaluasi
+risiko etika, privasi,
+keamanan, trust, dan
+keberlanjutan solusi bisnis
+digital, kemudian menyusun
+strategi mitigasi yang relevan.
+Mahasiswa mampu
+mengidentifikasi risiko
+utama dan merumuskan
+strategi mitigasi yang
+relevan, layak, dan
+bertanggung jawab.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3. Proyek
+2 x 50
+menit
+1, 2, 5, 6
+16 4
+Presentasi project
+kelompok/UAS:
+proposal solusi bisnis
+digital, analisis
+lingkungan, strategi,
+sistem konseptual,
+keuangan dasar, risiko,
+dan mitigasi.
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Kuis/Evaluasi
+Mahasiswa
+mempresentasikan proposal
+solusi bisnis digital secara
+berkelompok, menerima
+umpan balik dari dosen dan
+teman sejawat, serta
+menunjukkan kelayakan dan
+tanggung jawab dari solusi
+yang dirancang.
+Mahasiswa mampu
+mempresentasikan
+proposal bisnis digital
+secara sistematis, layak,
+berbasis analisis, dan
+bertanggung jawab.
+1. Presentasi
+2. Studi Kasus
+3. Proyek
+2 x 50
+menit
+1, 2, 3, 4,
+5, 6
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 10 2.0 2.0 3.0 3.0
+b. Kuis 0
+c. Tugas 10 2.0 8.0
+d. UTS 30 10.0 10.0 10.0
+e. UAS 0
+2. Partisipatif
+a. Studi Kasus 50 5.0 10.0 15.0 20.0
+b. Team Based Project 0
+TOTAL 100 17 22 30 31
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60227-Bisnis Era Transformasi Digital (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 3 300
+2 Tugas/Kerja Mandiri 15 1648
+3 Demonstrasi 4 290
+4 Membaca Referensi 8 550
+5 Term Paper 0 0
+6 Ceramah 14 970
+7 Diskusi 15 1310
+8 Resitasi 2 170
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 2 280
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5518 menit
+Total dalam Jam 91.97 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Hermawan, A., & Handayati, P. (Eds.). (2022). Transformasi Bisnis Digital. Penerbit Universitas Wisnuwardhana Malang Press.
+1.
+Napitupulu, D., Calista, V., Lestari, A. P., Alfarisi, D. L., Sarbani, D., & Wirawan, N. (2023). Transfomasi bisnis di era digital. PT. Sonpedia Publishing
+2.
+Indonesia.
+Sidanti, H., & Purwanto, H. (2022). Dasar-dasar bisnis di era tranformasi digital. UNIPMA Press.
+3.
+Soliha, E., Rasyid, A., Surahman, Phradiansah, Pramesthi, R. D., Martini, & Milasari, D. (2024). Live streaming marketing trend. PT. Green Pustaka
+4.
+Indonesia.
+Yanto, I. A., Rukmana, Y., Erwin, Ratnaningrum, L. P. R. A. A., Setiawan, M. A. R., Judijanto, L., & Setiawan, H. (2024). Pemasaran digital di era Society
+5.
+5.0. PT. Sonpedia Publishing Indonesia.
+Yulianto, E. (2025). Dasar-dasar bisnis di era transformasi digital. CV. Eureka Media Aksara.
+6.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Yuniar Indrihapsari S.T., M.Eng.
+NIP: 198206212010122002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60227-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

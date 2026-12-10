@@ -1,0 +1,361 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Logika/INF60206
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Nur Hasanah S.T., M.Cs., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Logika adalah mata kuliah yang wajib ditempuh oleh mahasiswa semester 1 Teknologi Informasi. Pokok bahasan utama mata kuliah adalah tentang aturan-aturan
+logika yang menggunakan kaidah-kaidah matematika untuk membuktikan validitas suatu argumen. Diharapkan setelah menempuh matakuliah ini, mahasiswa
+dapat membuat argumen sebagai pernyataan matematika dan membuktikan validitasnya. Materi kuliah terbagi dalam dua kelompok besar, yaitu Logika
+Proposisional dan Logika Predikat. Logika Proposisional membahas tentang pernyataan-pernyataan yang dapat digolongkan sebagai proposisi. Sedangkan untuk
+pernyataan pernyataan yang mengandung kuantifikasi diproses sebagai Logika Predikat.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menggunakan kaidah dan aturan logika
+matematika dalam upaya penyelesaian masalah dengan konsep
+propisisi dasar sains dan rekayasa
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang konsep
+dasar sains dan rekayasa.
+2
+Mahasiswa mampu memahami konsep dasar logika matematika terkait
+Teori Himpunan dasar sains dan rekayasa
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang konsep
+dasar sains dan rekayasa.
+3 Memahami relasi
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang konsep
+dasar sains dan rekayasa.
+4 Menyebutkan bentuk konsep fungsi
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang konsep
+dasar sains dan rekayasa.
+5
+Mempunyai kemampuan berfikir dan konsep-konsep dasar logika
+matematika terkait Aljabar Boole
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang konsep
+dasar sains dan rekayasa.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Pengenalan Logika Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+Kehadiran/Keaktifan
+2 x 50
+menit
+1
+2 1 Logika Proposisional
+1. Ceramah
+2. Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1
+3 1, 2
+Tabel Kebenaran dan
+Proposisi Majemuk
+1. Ceramah
+2. Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+4 1, 2 Tautologi
+1. Ceramah
+2. Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+5 1, 2 Ekuivalensi Logis
+1. Ceramah
+2. Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+6 1, 3
+Penyederhanaan dan
+Bentuk Normal
+1. Ceramah
+2. Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+7 1, 3 Strategi Pembalikan
+1. Ceramah
+2. Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+8 1, 2, 3
+Ujian Tengah
+Semester
+Tugas/Kerja
+Mandiri
+UTS
+2 x 50
+menit
+1
+9 1, 4
+Resolusi dan Tablo
+Semantik
+1. Ceramah
+2. Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+10 1, 4 Deduksi Alami
+1. Ceramah
+2. Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+11 1, 4
+Penganta rLogika
+Predikat
+1. Ceramah
+2. Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+12 1, 4 Kuantor
+1. Ceramah
+2. Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+13 1, 5
+Penafsiran dan
+Validitas
+1. Ceramah
+2. Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+14 1, 5 Derivasi
+1. Ceramah
+2. Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+15 1, 5
+Validitas pada Logika
+Predikat
+1. Ceramah
+2. Diskusi
+Mahasiswa mencari informasi dari
+sumber bacaan dan internet
+selanjutnya mediskusikan di kelas
+untuk menyelesaikan studi kasus.
+Aspek belajar kognitif
+dan afektif
+(kevalidan, ketepatan
+waktu)
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+16 1, 4, 5 Ujian Akhir Semester
+Tugas/Kerja
+Mandiri
+UAS
+2 x 50
+menit
+1
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 5
+c. Tugas 5
+d. UTS 15
+e. UAS 15
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60206-Logika (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 2 199
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 13 1300
+7 Diskusi 14 100
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 1599 menit
+Total dalam Jam 26.65 jam
+Keterangan: Beban kerja mahasiswa kurang.
+F. REFERENSI
+Soesianto, F., Dwijono, D. Logika Matematika untuk Ilmu Komputer. Penerbit Andi, 2010.
+1.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Nur Hasanah S.T., M.Cs., Ph.D.
+NIP: 198503242014042001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60206-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

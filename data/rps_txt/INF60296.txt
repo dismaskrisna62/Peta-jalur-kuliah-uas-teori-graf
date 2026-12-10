@@ -1,0 +1,166 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Sistem Operasi/INF60296
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Agus Qomaruddin Munir S.T., M.Cs.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Sistem Operasi membahas konsep, fungsi, struktur, dan mekanisme kerja sistem operasi sebagai pengelola sumber daya komputer. Materi meliputi
+pengenalan sistem operasi, manajemen proses, manajemen memori, sistem berkas (*file system*), manajemen perangkat masukan dan keluaran (*input/output*),
+penjadwalan CPU, sinkronisasi proses, keamanan sistem, virtualisasi, serta administrasi dasar sistem operasi. Mahasiswa diharapkan mampu memahami prinsip
+kerja sistem operasi, menganalisis pengelolaan sumber daya komputer, serta menerapkan penggunaan dan konfigurasi dasar sistem operasi pada lingkungan
+komputasi modern. Pembelajaran dilakukan melalui teori, studi kasus, diskusi, dan praktikum menggunakan sistem operasi seperti Linux dan Windows.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu memahami fungsi sistem operasi sebagai pengelola
+sumber daya dan antarmuka antara pengguna dengan perangkat keras.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+2
+Mahasiswa dapat menjelaskan konsep proses, penjadwalan CPU,
+sinkronisasi, dan komunikasi antar proses serta menerapkan algoritma
+penjadwalan secara tepat.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+3
+Mahasiswa dapat menjelaskan alokasi memori, segmentasi, paging, dan
+teknik manajemen memori virtual serta menganalisis performa dari masing-
+masing teknik.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia, atau
+jaringan komputer.
+4
+Mahasiswa mampu memahami struktur sistem berkas, pengelolaan direktori,
+serta mekanisme manajemen perangkat input/output dalam sistem operasi.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia, atau
+jaringan komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Pengantar sistem operasi Ceramah
+Pengantar sistem
+operasi
+Kehadiran/Keaktifan 2 x 50 menit 1
+2 1 Arsitektur sistem operasi
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2, 3, 4
+3 1, 2 Konsep proses dan thread Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2, 3, 4
+4 1, 2 Algoritma penjadwalan CPU Ceramah
+Algoritma
+penjadwalan CPU
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2
+5 1, 2 Mutex, semaphore Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2, 3, 4
+6 3 Konsep dan pencegahan Deadlock
+1. Ceramah
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2, 3, 4
+7 3 Review materi
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50 menit 1, 2, 3, 4
+8 2 Ujian Tengah Semester Kuis/Evaluasi UTS 2 x 50 menit 1, 2, 3
+9 2, 3 Manajemen memori
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2, 3, 4
+10 3 Paging, segmentation Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2, 3, 4
+11 2, 3 Struktur file system Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2, 3, 4
+12 3, 4 Manajemen penyimpanan
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2, 3, 4
+13 3, 4 Virtualisasi & cloud Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2, 3, 4
+14 3, 4 Linux command & shell Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2, 3, 4
+15 4 Review akhir Diskusi Presentasi 2 x 50 menit 1, 2, 3, 4
+16 3, 4 UAS Tugas/Kerja Mandiri UAS 2 x 50 menit 1, 2, 3, 4
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 1.0 1.0 1.0 2.0
+b. Kuis 5 1.0 1.0 1.0 2.0
+c. Tugas 5 1.0 1.0 1.0 2.0
+d. UTS 10 2.0 2.0 3.0 3.0
+e. UAS 25 5.0 5.0 5.0 10.0
+2. Partisipatif
+a. Studi Kasus 50 10.0 10.0 15.0 15.0
+b. Team Based Project 0
+TOTAL 100 20 20 26 34
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60296-Sistem Operasi (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 1 600
+3 Demonstrasi 1 360
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 13 1300
+7 Diskusi 5 3000
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5440 menit
+Total dalam Jam 90.67 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Pearson Education -- Silberschatz, A., Galvin, P. B., & Gagne, G. Operating System Concepts. Wiley.
+1.
+Wiley -- Stallings, W. Operating Systems: Internals and Design Principles.
+2.
+Cambridge University Press -- Anderson, T., & Dahlin, M. Operating Systems: Principles and Practice.
+3.
+McGraw Hill -- Deitel, H. M., Deitel, P. J., & Choffnes, D. R. Operating Systems.
+4.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Agus Qomaruddin Munir S.T., M.Cs.
+NIP: 1198303182023091063
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60296-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

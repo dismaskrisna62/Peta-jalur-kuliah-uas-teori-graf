@@ -1,0 +1,697 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Bahasa Indonesia/MWK60209
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Faisal Isnan M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Bahasa Indonesia merupakan mata kuliah wajib kurikulum (MKWK) yang bertujuan mengembangkan kecakapan berbahasa Indonesia mahasiswa
+secara akademik dan profesional. Mata kuliah ini memberikan landasan teoritis dan praktis mengenai bahasa Indonesia sebagai bahasa nasional, bahasa negara,
+serta sarana berpikir ilmiah dalam dunia pendidikan tinggi. Materi dalam mata kuliah ini meliputi pemahaman tentang hakikat bahasa, fungsi dan ragam bahasa,
+serta struktur dan genre teks akademik, baik mikro, maupun makro. Mahasiswa dilatih menyusun kalimat efektif, paragraph yang koheren dan padu, serta menulis
+kutipan dan daftar pustaka secara tepat sesuai kaidah ilmiah. Selain itu, mata kuliah ini membekali mahasiswa dengan kemampuan me-review referensi secara
+kritis, menyusun proposal dan laporan kegiatan, menyusun proposal dan laporan penelitian. Mahasiswa juga diarahkan untuk menulis artikel ilmiah melalui
+pembelajaran kolaboratif dan berbasis proyek. Perkuliahan dilaksanakan melalui berbagai strategi yang disesuaikan dengan karakteristik capaian pembelajaran
+dan materi ajar. Pendekatan utama yang digunakan adalah ceramah interaktif, diskusi terstruktur, studi kasus (case method), dan pembelajaran berbasis proyek
+(project-based learning). Metode-metode ini diterapkan secara kolaboratif dan reflektif untuk mendukung pencapaian kemampuan berpikir kritis, komunikasi ilmiah,
+serta kolaborasi akademik mahasiswa.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan fungsi dan peran Bahasa Indonesia sebagai bahasa
+ilmu dalam konteks akademik dan profesional.
+Lulusan mampu mengembangkan jaringan kerja sama dengan
+pemangku kepentingan.
+2
+Mahasiswa mampu menyusun karya ilmiah dengan struktur dan kaidah bahasa
+Indonesia yang baik dan benar.
+Lulusan mampu mengembangkan jaringan kerja sama dengan
+pemangku kepentingan.
+3
+Mahasiswa mampu mengidentifikasi dan memperbaiki kesalahan berbahasa dalam
+tulisan akademik dan komunikasi profesional.
+Lulusan mampu mengembangkan jaringan kerja sama dengan
+pemangku kepentingan.
+4
+Mahasiswa mampu menggunakan Bahasa Indonesia secara efektif dalam presentasi,
+diskusi, dan komunikasi tertulis di bidang teknologi informasi.
+Lulusan mampu mengembangkan jaringan kerja sama dengan
+pemangku kepentingan.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/
+Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Konsep bahasa,
+sejarah bahasa
+Indonesia,
+hakikat bahasa
+Indonesia
+sebagai bahasa
+persatuan dan
+bahasa negara,
+dan sejarah ejaan
+1. Ceramah
+2. Diskusi
+3. Resitasi
+4. Tugas/Kerja
+Mandiri
+5. Kuis/Evaluasi
+Membaca dan merefleksi
+bacaan pilihan tentang
+konsep dasar bahasa,
+sejarah perkembangan
+bahasa Indonesia, dan
+peranannya sebagai bahasa
+persatuan dan bahasa
+negara. Mendiskusikan
+secara kelompok peran
+bahasa Indonesia dalam
+membentuk identitas
+nasional dan sebagai alat
+komunikasi ilmiah.
+Indikator Pencapaian: 1. Mahasiswa
+dapat menyebutkan definisi bahasa.
+2. Mahasiswa dapat menguraikan
+berbagai fungsi bahasa dalam
+konteks sosial, budaya, dan
+akademik. 3. Mahasiswa dapat
+memberikan contoh konkret dari
+masing-masing fungsi bahasa. 4.
+Mahasiswa dapat menjelaskan
+sejarah bahasa Indonesia. 5.
+Mahasiswa dapat mengidentifikasi
+tonggak sejarah penting
+perkembangan bahasa Indonesia. 6.
+Mahasiswa dapat menjelaskan
+sejarah ejaan dari masa ke masa 7.
+Mahasiswa dapat menjelaskan peran
+bahasa Indonesia sebagai bahasa
+negara 8. Mahasiswa dapat
+menjelaskan peran bahasa Indonesia
+sebagai bahasa persatuan
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+12, 14, 15,
+22
+2 1
+Fungsi, ragam,
+dan laras bahasa
+Indonesia
+1. Diskusi
+2. Resitasi
+3. Tugas/Kerja
+Mandiri
+Mahasiswa melakukan
+diskusi kelompok untuk
+mengidentifikasi fungsi
+bahasa dalam kehidupan
+akademik dan sosial.
+Mahasiswa menganalisis
+teks dengan ragam dan
+laras berbeda, lalu
+mempresentasikan temuan
+mereka dalam forum kelas.
+1. Mahasiswa dapat menganalisis
+berbagai fungsi bahasa dalam
+konteks sosial dan akademik. 2.
+Mahasiswa dapat menjelaskan
+perbedaan fungsi bahasa Indonesia
+dalam konteks formal, nonformal, dan
+ilmiah. 3. Mahasiswa dapat
+membedakan ragam bahasa
+berdasarkan situasi, hubungan
+penutur, dan tujuan komunikasi. 4.
+Menjelaskan konsep laras bahasa dan
+penggunaannya dalam bidang
+tertentu (akademik, jurnalistik, dsb.).
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+10, 13, 23
+3 1
+Genre teks
+akademik
+1. Ceramah
+2. Diskusi
+3. Resitasi
+4. Tugas/Kerja
+Mandiri
+5. Membaca
+Referensi
+Mahasiswa mengamati
+contoh-contoh teks mikro
+dan makro, kemudian
+membuat peta konsep yang
+membedakan struktur
+keduanya. Mahasiswa
+melakukan studi kasus
+terhadap struktur artikel
+ilmiah, laporan, dan
+proposal.
+1. Mahasiswa dapat menjelaskan
+pengertian teks akademik dan
+tujuannya dalam konteks pendidikan
+tinggi. 2. Mahasiswa dapat
+mengidentifikasi ciri-ciri kebahasaan
+dan struktur teks akademik
+(objektivitas, logis, sistematis, dsb). 3.
+Mahasiswa dapat menjelaskan
+perbedaan genre mikro dan genre
+makro. 4. Mahasiswa dapat
+menganalisis struktur dan tujuan
+masing-masing genre.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50
+menit
+1, 19, 22
+4 3
+Tata bahasa
+Indonesia dan
+kalimat efektif
+1. Diskusi
+2. Resitasi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Mahasiswa menyunting
+paragraf yang mengandung
+kesalahan ejaan dan struktur
+kalimat tidak efektif.
+Mahasiswa membuat refleksi
+atas pentingnya penggunaan
+bahasa ilmiah yang tepat
+dan efektif dalam tulisan
+akademik.
+1. Mahasiswa dapat mengidentifikasi
+kesalahan umum dalam ejaan
+(penulisan huruf kapital, kata depan,
+gabungan kata, imbuhan asing, dll.).
+2. Mahasiswa dapat memperbaiki
+kesalahan penulisan sesuai dengan
+kaidah ejaan yang berlaku. 3.
+Mahasiswa dapat menjelaskan
+prinsip-prinsip kalimat efektif
+(kesatuan, kepaduan, kehematan,
+kevariasian, logika). 4. Mahasiswa
+dapat mengidentifikasi kalimat yang
+tidak efektif dan menjelaskan alasan
+ketidakefektifannya.
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+10, 14, 20,
+23
+5 3
+Pengembangan
+paragraf
+1. Diskusi
+2. Resitasi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Mahasiswa menyusun
+paragraf berdasarkan topik
+tertentu, lalu melakukan
+peer-review untuk menilai
+kepaduan dan koherensi.
+Mahasiswa merevisi
+paragraf berdasarkan
+masukan dosen dan teman
+sekelas.
+1. Mahasiswa dapat menjelaskan
+konsep dasar paragraf dan tujuannya
+dalam penulisan akademik. 2.
+Mahasiswa dapat mengidentifikasi
+jenis dan struktur paragraf (deduktif,
+induktif, campuran, narasi, eksposisi,
+dll.). 3. Mahasiswa dapat menyusun
+paragraf dengan kalimat utama dan
+kalimat penjelas yang logis dan runtut.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50
+menit
+5, 6, 21,
+22, 24
+6 4
+Review bahan
+referensi
+Diskusi
+Mahasiswa membandingkan
+dua artikel ilmiah untuk
+mengidentifikasi kelebihan
+dan kelemahan
+argumennya. Mahasiswa
+menyusun rangkuman dari
+referensi dengan
+menekankan analisis, bukan
+sekadar deskripsi.
+1. Mahasiswa dapat mengevaluasi
+kredibilitas, relevansi, dan objektivitas
+suatu sumber bacaan. 2. Mahasiswa
+dapat menyisipkan gagasan yang
+diperoleh dari referensi untuk
+mendukung argumentasi. 3.
+Mahasiswa dapat menyusun argumen
+tertulis yang logis dan berdasarkan
+sumber referensi yang kredibel.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+5, 7, 8, 18,
+22
+7 4 Penulisan kutipan
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+Mahasiswa berlatih menulis
+kutipan langsung dan tidak
+langsung menggunakan
+gaya APA atau lainnya.
+Mahasiswa mengidentifikasi
+bentuk kutipan yang salah
+dan memperbaikinya sesuai
+aturan.
+1. Mahasiswa dapat menjelaskan
+peran kutipan dalam menjaga
+integritas akademik dan menghindari
+plagiarisme. 2. Mahasiswa dapat
+membedakan antara kutipan langsung
+dan tidak langsung serta situasi
+penggunaannya. 3. Mahasiswa dapat
+menuliskan kutipan langsung dan
+tidak langsung dengan format yang
+sesuai (APA).
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+4, 5, 6, 8,
+16, 18, 19,
+22
+8 4
+Penulisan daftar
+pustaka
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Kuis/Evaluasi
+5. Membaca
+Referensi
+Mahasiswa menyusun daftar
+pustaka dari sumber cetak
+dan digital sesuai dengan
+gaya rujukan tertentu.
+Mahasiswa mempraktikkan
+penggunaan aplikasi
+pengelola referensi (seperti
+Mendeley atau Zotero).
+1. Mahasiswa dapat menjelaskan
+fungsi daftar pustaka dalam penulisan
+ilmiah untuk menghargai sumber dan
+menghindari plagiarisme. 2.
+Mahasiswa dapat mengidentifikasi
+elemen wajib dalam daftar pustaka
+(penulis, tahun, judul, tempat terbit,
+penerbit, URL/DOI jika daring). 3.
+Mahasiswa dapat menyusun daftar
+pustaka sesuai gaya penulisan
+tertentu (APA Edisi 7).
+1.
+Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+3, 4, 5, 6,
+7, 8, 18,
+19, 22
+9 2
+Penulisan
+proposal kegiatan
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+Mahasiswa merancang
+proposal kegiatan secara
+berkelompok, disertai
+penyesuaian struktur dan
+sasaran audiens.
+1. Mahasiswa dapat menyusun
+proposal kegiatan dengan sistematika
+yang tepat (latar belakang, tujuan,
+rencana kegiatan, anggaran,
+penutup). 2. Mahasiswa dapat
+menyesuaikan isi proposal dengan
+jenis dan sasaran kegiatan (akademik,
+sosial, pelatihan, dsb.).
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+9, 11, 17
+10 2
+Penulisan
+laporan hasil
+kegiatan
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Kuis/Evaluasi
+4. Membaca
+Referensi
+Mahasiswa membuat
+laporan kegiatan
+berdasarkan simulasi
+pelaksanaan kegiatan yang
+dirancang.
+1. Mahasiswa dapat menyusun
+laporan kegiatan dengan struktur yang
+benar (pendahuluan, pelaksanaan,
+hasil, evaluasi, penutup). 2.
+Mahasiswa dapat melaporkan secara
+objektif proses dan hasil kegiatan
+dengan bahasa baku dan jelas
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+9, 11, 17
+11 2
+Penulisan
+proposal
+penelitian
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+Mahasiswa merancang
+proposal penelitian dengan
+tema sesuai bidang studi
+masing-masing.
+Mahasiswa dapat menyusun proposal
+dengan unsur: latar belakang,
+rumusan masalah, tujuan, landasan
+teori, metode, dan daftar pustaka.
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+5, 6, 8
+12 2
+Penulisan
+proposal
+penelitian
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+Mahasiswa merancang
+proposal penelitian dengan
+tema sesuai bidang studi
+masing-masing.
+Mahasiswa dapat menyusun proposal
+dengan unsur: latar belakang,
+rumusan masalah, tujuan, landasan
+teori, metode, dan daftar pustaka.
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+5, 6, 8
+13 2
+Penulisan
+laporan hasil
+penelitian
+1. Diskusi
+2. Membaca
+Referensi
+3. Term Paper
+Mahasiswa menyusun
+laporan hasil penelitian
+sederhana berdasarkan
+studi literatur atau data
+lapangan.
+1. Mahasiswa dapat menulis laporan
+hasil penelitian dengan struktur:
+pendahuluan, metode, hasil,
+pembahasan, dan simpulan. 2.
+Mahasiswa dapat menyajikan data
+hasil penelitian secara logis dan
+mendukung temuan secara ilmiah.
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+1, 4, 6, 8,
+22
+14 2
+Penulisan
+laporan hasil
+penelitian
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+4. Term Paper
+Mahasiswa menyusun
+laporan hasil penelitian
+sederhana berdasarkan
+studi literatur atau data
+lapangan.
+1. Mahasiswa dapat menulis laporan
+hasil penelitian dengan struktur:
+pendahuluan, metode, hasil,
+pembahasan, dan simpulan. 2.
+Mahasiswa dapat menyajikan data
+hasil penelitian secara logis dan
+mendukung temuan secara ilmiah.
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+1, 4, 6, 8,
+22
+15 2
+Penyusunan
+artikel ilmiah
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+4. Term Paper
+Mahasiswa menulis artikel
+ilmiah berbasis kajian
+pustaka atau hasil mini riset,
+kemudian merevisinya
+berdasarkan umpan balik.
+Mahasiswa
+mempresentasikan
+artikelnya dalam forum
+diskusi kelas.
+1. Mahasiswa dapat menjelaskan
+bagian-bagian artikel ilmiah (judul,
+abstrak, pendahuluan, metode, hasil,
+pembahasan, simpulan, daftar
+pustaka). 2. Mahasiswa dapat
+menyusun artikel ilmiah berdasarkan
+hasil penelitian atau studi pustaka
+dengan sistematika yang benar. 3.
+Mahasiswa dapat menyampaikan
+argumen secara ilmiah dan didukung
+oleh referensi yang relevan dan
+kredibel.
+1. Presentasi
+2. Studi Kasus
+2 x 50
+menit
+1, 4, 6, 7,
+8
+16 2
+Penulisan artikel
+ilmiah
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+5. Term Paper
+Mahasiswa menulis artikel
+ilmiah berbasis kajian
+pustaka atau hasil mini riset,
+kemudian merevisinya
+berdasarkan umpan balik.
+Mahasiswa
+mempresentasikan
+artikelnya dalam forum
+akademik kelas atau
+seminar mini.
+1. Mahasiswa dapat menjelaskan
+bagian-bagian artikel ilmiah (judul,
+abstrak, pendahuluan, metode, hasil,
+pembahasan, simpulan, daftar
+pustaka). 2. Mahasiswa dapat
+menyusun artikel ilmiah berdasarkan
+hasil penelitian atau studi pustaka
+dengan sistematika yang benar. 3.
+Mahasiswa dapat menyampaikan
+argumen secara ilmiah dan didukung
+oleh referensi yang relevan dan
+kredibel.
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+1, 4, 6, 7,
+8, 22
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 10 2.5 2.5 2.5 2.5
+b. Kuis 5 5.0
+c. Tugas 10 2.5 2.5 2.5 2.5
+d. UTS 10 5.0 5.0
+e. UAS 15 5.0 5.0 5.0
+2. Partisipatif
+a. Studi Kasus 50 50.0
+b. Team Based Project 0
+TOTAL 100 5 65 15 15
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK MWK60209-Bahasa Indonesia (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 14 1205
+3 Demonstrasi 0 0
+4 Membaca Referensi 12 1290
+5 Term Paper 4 1115
+6 Ceramah 4 75
+7 Diskusi 16 1365
+8 Resitasi 5 280
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 3 50
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5380 menit
+Total dalam Jam 89.67 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Sugihastuti. (2012). Bahasa laporan penelitian (Cetakan ke-3). Pustaka Pelajar.
+1.
+________. (2009). Editor bahasa (Cetakan ke-2). Pustaka Pelajar.
+2.
+Sugono, D. (2009). Mahir berbahasa Indonesia dengan benar. PT Gramedia Pustaka Utama.
+3.
+Sugono, D. & Sudjiman, P. (1998). Petunjuk penulisan karya ilmiah. Kelompok 24 Pengajar Bahasa Indonesia.
+4.
+Suwignyo, H. (2013). Bahasa Indonesia keilmuan perguruan tinggi. Aditya Media Publishing.
+5.
+Syamsudin, M. (1994). Dasar-dasar dan metode penulisan ilmiah. Sebelas Maret Press.
+6.
+Wibowo, R. M. (2019). Cermat menulis dalam bahasa Indonesia. Cetakan Ke-3 (Revisi ISBN). A.Com Printing.
+7.
+Widyartono, D. 2014. Bahasa Indonesia riset: Panduan menulis karya ilmiah di perguruan tinggi. Brawijaya University Press.
+8.
+Allen, J. (2008). Event planning. John Wiley & Sons Canada, Ltd.
+9.
+Chaer, A. (2012). Linguistik umum. Rineka Cipta.
+10.
+Christie, M. & McAteer, L. (2006). Events management: A practical guide. EventScotland.
+11.
+Halim, A. (1976). Fungsi dan kedudukan bahasa Indonesia politik bahasa nasional 2. Pusat Pembinaan dan Pengambangan Bahasa.
+12.
+Halliday, M.A.K. & Hasan, R. (1976). Bahasa, konteks, dan teks. Gadjah Mada University Press.
+13.
+Kemendikbud. (2016). Pedoman umum ejaan bahasa Indonesia. Badan Pengembangan dan Pembinaan Bahasa.
+14.
+Kridalaksana, H. (2008). Kamus linguistik. Gramedia.
+15.
+Kuntarto, N. M. (2011). Cermat dalam berbahasa teliti dalam berpikir (Edisi kedua). Penerbit Mitra Wacana Media.
+16.
+Natoradjo, S. (2011). Event organizing: Dasar-dasar event management. Gramedia Pustaka Utama.
+17.
+Nugraheni, A. S. (2017). Bahasa Indonesia di perguruan tinggi berbasis pembelajaran aktif. Kencana.
+18.
+Nurwardani, P., et al. (2016). Bahasa Indonesia untuk perguruan tinggi. Direktur Jenderal Pembelajaran dan Kemahasiswaan.
+19.
+Sasangka. (2014). Kalimat. Pusat Pembinaan Badan Pengembangan dan Pembinaan Bahasa Kemendikbud.
+20.
+Soeseno, S. (1993). Teknik penulisan ilmiah-populer: Kiat menulis nonfiksi untuk majalah. PT Gramedia Pustaka Utama.
+21.
+Sugihastuti & Saudah, S. (2016). Buku ajar bahasa Indonesia akademik. Pustaka Pelajar.
+22.
+Alwi, H., et al. (2014). Tata bahasa baku bahasa Indonesia. Balai Pustaka.
+23.
+Akhadiah, S., et al. (1996). Pembinaan kemampuan menulis bahasa Indonesia. Erlangga.
+24.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Faisal Isnan M.Pd.
+NIP: 1199011272018091019
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-MWK60209-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

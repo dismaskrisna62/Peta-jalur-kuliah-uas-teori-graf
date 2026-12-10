@@ -1,0 +1,242 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Komunikasi Data/INF60218
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Rizqi Aji Surya Putra M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membahas prinsip, arsitektur, dan teknologi komunikasi data sebagai dasar dari jaringan komputer modern. Cakupan meliputi konsep model
+referensi OSI dan TCP/IP, media dan teknik transmisi, pengkodean data, antarmuka komunikasi, pengendalian data link, multiplexing, deteksi dan koreksi
+kesalahan, serta protokol komunikasi data. Selain itu, mahasiswa akan dikenalkan pada teknologi jaringan nirkabel dan satelit, mekanisme switching, serta
+implementasi protokol dan teknologi jaringan seperti Frame Relay, ATM, dan ISDN. Melalui kuliah, diskusi, dan studi kasus, mahasiswa diharapkan mampu
+menganalisis dan merancang sistem komunikasi data yang efisien, andal, dan aman.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar komunikasi data, termasuk elemen
+komunikasi (sender, receiver, medium, protocol), jenis sinyal (analog, digital), dan
+bentuk transmisi data (sinkron, asinkron).
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi,
+multimedia, atau jaringan komputer.
+2
+Mahasiswa mampu menguraikan struktur lapisan protokol OSI dan TCP/IP, serta
+menjelaskan fungsi protokol penting seperti IP, TCP, UDP, dan HTTP sebagai dasar
+komunikasi pada sistem IoT, metode transmisi (serial/paralel, guided/unguided) dan
+teknik pengkodean (NRZ, Manchester, 4B/5B) dalam konteks efisiensi, kecepatan,
+dan reliabilitas transmisi data digital.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi,
+multimedia, atau jaringan komputer.
+3
+Mahasiswa mampu mengevaluasi performa sistem komunikasi data berdasarkan
+parameter throughput, delay, jitter, dan error rate, serta mengkaji efektivitasnya dalam
+mendukung sistem berbasis IoT.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi,
+multimedia, atau jaringan komputer.
+4
+Mahasiswa mampu merancang model skematik komunikasi data sederhana yang
+merepresentasikan koneksi antarperangkat IoT, termasuk pemilihan protokol, media
+transmisi, dan format data.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi,
+multimedia, atau jaringan komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Prinsip dasar komunikasi data dan arsitektur
+jaringan
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4
+2 2 Standar protokol dan addressing
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50 menit 1, 2, 3, 4
+3 1
+Jenis transmisi data (serial, paralel, sinkron,
+asinkron, full-duplex, half-duplex)
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50 menit 1, 2, 3, 4
+4 1
+Media transmisi (guided dan unguided),
+termasuk twisted pair, kabel koaksial, serat
+optik, dan teknologi nirkabel
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50 menit 1, 2, 3, 4
+5 2
+Data coding (konversi digital ke digital),
+proses decoding/encoding, mode transmisi
+data; transmisi analog keanalog; digital ke
+analog
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4
+6 4
+Antarmuka: paralel Centronics; V24 &
+EIA232; Null Modem; EIA422; Modem
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2, 3, 4
+7 2, 3
+Datalink control: framing; flow & error control;
+protocols; noiseless/noisy channels; HDLC;
+PPP
+1. Ceramah
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4, 6, 7
+8 1, 2, 4 Mid Project Presentation
+1. Diskusi
+2. Demonstrasi
+Presentasi 2 x 50 menit 1, 2, 3, 4, 6, 7
+9 3
+FDM; TDM; hierarki T1; hierarki E1;
+Statistical TDM; Spread Spectrum;
+SONET/SDH
+1. Ceramah
+2. Diskusi
+Kehadiran/Keaktifan 2 x 50 menit 1, 2, 3, 4
+10 3
+Tipe kesalahan; redundancy; Hamming
+Code; ARQ
+Ceramah
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 2, 3, 4, 6, 7
+11 3 Protokol stop/wait
+1. Ceramah
+2. Diskusi
+Kehadiran/Keaktifan 2 x 50 menit 1, 2, 3, 4
+12 3 Protokol stop/wait
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2, 3, 4
+13 2 Jaringan radio dan satelit
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2, 3, 4, 6, 7
+14 3
+Circuit switching & packet switching: konsep,
+control signaling, softswitch architecture,
+packet size, X.25, message switching
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3, 4, 6, 7
+15 2, 3 Frame Relay and ATM
+1. Ceramah
+2. Diskusi
+Kehadiran/Keaktifan 2 x 50 menit 1, 2, 3, 4, 6, 7
+16 4 ISDN
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50 menit 6
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 10
+c. Tugas 0
+d. UTS 15
+e. UAS 25
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60218-Komunikasi Data (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 1 100
+3 Demonstrasi 4 960
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 15 1500
+7 Diskusi 13 2900
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5460 menit
+Total dalam Jam 91 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Martin A. (1989). Data Communication Technology. Prentise - Hall.
+1.
+Forouzn, Behrouz A, ( 2001), Data Communication and Networking, McGraw- Hill.
+2.
+Halsall, Fred, (1996), Data Communication, Computer Networks, and Open System, Addison-Wesley.
+3.
+Stallings, William (2001), Data and Computer Commonication, 10th Edition, Prentice Hall International Inc.
+4.
+Stalling, William (1995), An Introduction To ISDN, Second Edition, Prentice-Hall Publishing.
+5.
+Tanenbaum, Adrew s, (2003), Computer Network, 4th Edition, Prentice-Hall Inc.
+6.
+Uyless Black (1993). Computer Network. Second Edition. Prentise - Hall.
+7.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Rizqi Aji Surya Putra M.Pd.
+NIP: 1199111302021071073
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60218-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

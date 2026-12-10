@@ -1,0 +1,210 @@
+konsentrasi,kode,nama,pilihan,semester,sks,semester_lulus,keterlambatan,mk_bergeser,daftar_bergeser
+jaringan,INF60371,Capstone Project,False,6,3,10,2,2,Capstone Project; Tugas Akhir Sarjana
+jaringan,MKK60801,Tugas Akhir Sarjana,False,8,8,10,2,1,Tugas Akhir Sarjana
+jaringan,MLK60603,Praktik Industri,False,7,6,9,1,1,Praktik Industri
+jaringan,MLK60605,Kuliah Kerja Nyata,False,7,6,9,1,1,Kuliah Kerja Nyata
+jaringan,INF60202,Pemrograman 1,False,1,2,8,0,11,Pemrograman 1; Pemrograman 2; Praktik Pemrograman 2; Pemrograman Visual; Algoritma Pemrograman; Praktik Algoritma Pemrograman; Arsitektur Perangkat Lunak; Bahasa Indonesia; Teknologi Hijau; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+jaringan,INF60222,Kalkulus Diferensial,False,1,2,8,0,8,Kalkulus Diferensial; Aljabar Linear dan Persamaan Diferensial; Kalkulus Integral; Praktik Basis Data; Teori Peluang dan Statistika; Metode Numerik; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+jaringan,INF60204,Elektronika Digital,False,1,2,8,0,8,Elektronika Digital; Struktur Diskret; Organisasi dan Arsitektur Komputer; Teori Graf dan Aplikasinya; Teori Peluang dan Statistika; Analisis Algoritma; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+jaringan,INF60221,Jaringan Komputer,False,3,2,8,0,8,Jaringan Komputer; Keamanan Siber; Administrasi Jaringan; Praktik Administrasi Jaringan; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API; Jaringan Terdistribusi; Praktik Jaringan Terdistribusi
+jaringan,INF60206,Logika,False,1,2,8,0,7,Logika; Struktur Diskret; Teori Graf dan Aplikasinya; Teori Peluang dan Statistika; Analisis Algoritma; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+jaringan,INF60275,Struktur Diskret,False,2,2,8,0,6,Struktur Diskret; Teori Graf dan Aplikasinya; Teori Peluang dan Statistika; Analisis Algoritma; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+jaringan,INF60223,Basis Data,False,3,2,8,0,6,Basis Data; Pemrograman Web; Aplikasi Web; Praktik Aplikasi Web; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API
+jaringan,INF60226,Rekayasa Perangkat Lunak,False,3,2,8,0,6,Rekayasa Perangkat Lunak; Arsitektur Perangkat Lunak; Manajemen Proyek; Interaksi Manusia Komputer; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+jaringan,INF60203,Praktik Pemrograman 1,False,1,2,8,0,5,Praktik Pemrograman 1; Praktik Pemrograman 2; Praktik Basis Data; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+jaringan,INF60307,Aljabar Linear dan Persamaan Diferensial,False,2,3,8,0,5,Aljabar Linear dan Persamaan Diferensial; Teori Peluang dan Statistika; Metode Numerik; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+jaringan,INF60212,Struktur Data,False,2,2,8,0,5,Struktur Data; Algoritma Pemrograman; Praktik Algoritma Pemrograman; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+jaringan,INF60218,Komunikasi Data,False,3,2,8,0,5,Komunikasi Data; Komunikasi Nirkabel; Praktik Komunikasi Nirkabel; Internet of Things; Praktik Internet of Things
+jaringan,INF60216,Pemrograman Web,False,4,2,8,0,5,Pemrograman Web; Aplikasi Web; Praktik Aplikasi Web; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API
+jaringan,INF60238,Keamanan Siber,False,4,2,8,0,5,Keamanan Siber; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API; Jaringan Terdistribusi; Praktik Jaringan Terdistribusi
+jaringan,INF60209,Pemrograman 2,False,2,2,8,0,4,Pemrograman 2; Pemrograman Visual; Arsitektur Perangkat Lunak; Olahraga dan Kebugaran Jasmani
+jaringan,INF60225,Media Digital,False,2,2,8,0,4,Media Digital; Teknologi Multimedia; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+jaringan,INF60208,Organisasi dan Arsitektur Komputer,False,2,2,8,0,3,Organisasi dan Arsitektur Komputer; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+jaringan,INF60211,Kalkulus Integral,False,2,2,8,0,3,Kalkulus Integral; Metode Numerik; Olahraga dan Kebugaran Jasmani
+jaringan,INF60210,Praktik Pemrograman 2,False,2,2,8,0,3,Praktik Pemrograman 2; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+jaringan,INF60296,Sistem Operasi,False,2,2,8,0,3,Sistem Operasi; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+jaringan,INF60217,Teori Graf dan Aplikasinya,False,3,2,8,0,3,Teori Graf dan Aplikasinya; Analisis Algoritma; Olahraga dan Kebugaran Jasmani
+jaringan,MKK60301,Metodologi Penelitian,False,4,3,8,0,3,Metodologi Penelitian; Olahraga dan Kebugaran Jasmani; Praktik Data Mining
+jaringan,INF60285,Aplikasi Web,False,5,2,8,0,3,Aplikasi Web; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API
+jaringan,INF60147,Komunikasi Nirkabel,True,5,1,8,0,3,Komunikasi Nirkabel; Internet of Things; Praktik Internet of Things
+jaringan,MWK60201-MWK60206,Pendidikan Agama (sesuai agama mahasiswa),False,1,2,8,0,2,Pendidikan Agama (sesuai agama mahasiswa); Praktik Basis Data
+jaringan,MWU60201,Bahasa Inggris Tujuan Khusus,False,1,2,8,0,2,Bahasa Inggris Tujuan Khusus; Praktik Basis Data
+jaringan,TEK60201,"Kesehatan, Keselamatan Kerja, dan Lingkungan",False,1,2,8,0,2,"Kesehatan, Keselamatan Kerja, dan Lingkungan; Praktik Basis Data"
+jaringan,INF60205,Praktik Elektronika Digital,False,1,2,8,0,2,Praktik Elektronika Digital; Praktik Basis Data
+jaringan,INF60214,Fisika,False,1,2,8,0,2,Fisika; Praktik Basis Data
+jaringan,INF60234,Arsitektur Perangkat Lunak,False,4,2,8,0,2,Arsitektur Perangkat Lunak; Olahraga dan Kebugaran Jasmani
+jaringan,INF60201,Teori Peluang dan Statistika,False,4,2,8,0,2,Teori Peluang dan Statistika; Olahraga dan Kebugaran Jasmani
+jaringan,MWK60208,Pancasila,False,4,2,8,0,2,Pancasila; Olahraga dan Kebugaran Jasmani
+jaringan,MWK60209,Bahasa Indonesia,False,4,2,8,0,2,Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+jaringan,INF60228,Manajemen Proyek,False,4,2,8,0,2,Manajemen Proyek; Olahraga dan Kebugaran Jasmani
+jaringan,INF60263,Analisis Algoritma,False,4,2,8,0,2,Analisis Algoritma; Olahraga dan Kebugaran Jasmani
+jaringan,INF60227,Bisnis Era Transformasi Digital,True,4,2,8,0,2,Bisnis Era Transformasi Digital; Olahraga dan Kebugaran Jasmani
+jaringan,INF60289,Metode Numerik,True,4,2,8,0,2,Metode Numerik; Olahraga dan Kebugaran Jasmani
+jaringan,INF60112,Praktik Struktur Data,False,2,1,8,0,1,Praktik Struktur Data
+jaringan,INF60215,Praktik Jaringan Komputer,False,3,2,8,0,1,Praktik Jaringan Komputer
+jaringan,INF60239,Teknologi Multimedia,False,3,2,8,0,1,Teknologi Multimedia
+jaringan,INF60113,Praktik Algoritma Pemrograman,False,3,1,8,0,1,Praktik Algoritma Pemrograman
+jaringan,INF60213,Algoritma Pemrograman,False,3,2,8,0,1,Algoritma Pemrograman
+jaringan,INF60219,Praktik Komunikasi Data,False,3,2,8,0,1,Praktik Komunikasi Data
+jaringan,INF60220,Pemrograman Visual,False,3,2,8,0,1,Pemrograman Visual
+jaringan,INF60224,Praktik Basis Data,False,3,2,8,0,1,Praktik Basis Data
+jaringan,MWK60207,Pendidikan Kewarganegaraan,False,5,2,8,0,1,Pendidikan Kewarganegaraan
+jaringan,TEK60202,Proyek Kewirausahaan,False,5,2,8,0,1,Proyek Kewirausahaan
+jaringan,TEK60203,Teknologi Hijau,False,5,2,8,0,1,Teknologi Hijau
+jaringan,INF60242,Interaksi Manusia Komputer,False,5,2,8,0,1,Interaksi Manusia Komputer
+jaringan,MWU60203,Pendidikan dan Pembangunan Berkelanjutan,False,5,2,8,0,1,Pendidikan dan Pembangunan Berkelanjutan
+jaringan,INF60295,Praktik Aplikasi Web,False,5,2,8,0,1,Praktik Aplikasi Web
+jaringan,INF60270,Data Mining,False,6,2,8,0,1,Data Mining
+jaringan,INF60170,Praktik Data Mining,False,6,1,8,0,1,Praktik Data Mining
+jaringan,INF60280,Etika Profesi dan Hak Kekayaan Intelektual,False,6,2,8,0,1,Etika Profesi dan Hak Kekayaan Intelektual
+jaringan,INF60355,Proyek Mandiri,False,6,3,8,0,1,Proyek Mandiri
+jaringan,INF60256,Perancangan dan Pengembangan Service API,False,6,2,8,0,1,Perancangan dan Pengembangan Service API
+jaringan,INF60156,Praktik Pengembangan Service API,False,6,1,8,0,1,Praktik Pengembangan Service API
+jaringan,MWU60202,Olahraga dan Kebugaran Jasmani,False,6,2,8,0,1,Olahraga dan Kebugaran Jasmani
+jaringan,INF60248,Praktik Komunikasi Nirkabel,True,5,2,8,0,1,Praktik Komunikasi Nirkabel
+jaringan,INF60251,Administrasi Jaringan,True,5,2,8,0,1,Administrasi Jaringan
+jaringan,INF60252,Praktik Administrasi Jaringan,True,5,2,8,0,1,Praktik Administrasi Jaringan
+jaringan,INF60259,Jaringan Terdistribusi,True,6,2,8,0,1,Jaringan Terdistribusi
+jaringan,INF60260,Praktik Jaringan Terdistribusi,True,6,2,8,0,1,Praktik Jaringan Terdistribusi
+jaringan,INF60271,Internet of Things,True,6,2,8,0,1,Internet of Things
+jaringan,INF60272,Praktik Internet of Things,True,6,2,8,0,1,Praktik Internet of Things
+multimedia,INF60371,Capstone Project,False,6,3,10,2,2,Capstone Project; Tugas Akhir Sarjana
+multimedia,MKK60801,Tugas Akhir Sarjana,False,8,8,10,2,1,Tugas Akhir Sarjana
+multimedia,MLK60603,Praktik Industri,False,7,6,9,1,1,Praktik Industri
+multimedia,MLK60605,Kuliah Kerja Nyata,False,7,6,9,1,1,Kuliah Kerja Nyata
+multimedia,INF60202,Pemrograman 1,False,1,2,8,0,11,Pemrograman 1; Pemrograman 2; Praktik Pemrograman 2; Pemrograman Visual; Algoritma Pemrograman; Praktik Algoritma Pemrograman; Arsitektur Perangkat Lunak; Bahasa Indonesia; Teknologi Hijau; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+multimedia,INF60222,Kalkulus Diferensial,False,1,2,8,0,10,Kalkulus Diferensial; Aljabar Linear dan Persamaan Diferensial; Kalkulus Integral; Praktik Basis Data; Teori Peluang dan Statistika; Pancasila; Bahasa Indonesia; Data Mining; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+multimedia,INF60204,Elektronika Digital,False,1,2,8,0,8,Elektronika Digital; Struktur Diskret; Organisasi dan Arsitektur Komputer; Teori Graf dan Aplikasinya; Teori Peluang dan Statistika; Analisis Algoritma; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+multimedia,INF60223,Basis Data,False,3,2,8,0,8,Basis Data; Pemrograman Web; Aplikasi Web; Disain Web; Praktik Disain Web; Praktik Aplikasi Web; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API
+multimedia,INF60206,Logika,False,1,2,8,0,7,Logika; Struktur Diskret; Teori Graf dan Aplikasinya; Teori Peluang dan Statistika; Analisis Algoritma; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+multimedia,INF60216,Pemrograman Web,False,4,2,8,0,7,Pemrograman Web; Aplikasi Web; Disain Web; Praktik Disain Web; Praktik Aplikasi Web; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API
+multimedia,INF60275,Struktur Diskret,False,2,2,8,0,6,Struktur Diskret; Teori Graf dan Aplikasinya; Teori Peluang dan Statistika; Analisis Algoritma; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+multimedia,INF60225,Media Digital,False,2,2,8,0,6,Media Digital; Teknologi Multimedia; Praktik Desain Komunikasi Visual; Desain Komunikasi Visual; Olahraga dan Kebugaran Jasmani; Praktik Data Mining
+multimedia,INF60226,Rekayasa Perangkat Lunak,False,3,2,8,0,6,Rekayasa Perangkat Lunak; Arsitektur Perangkat Lunak; Manajemen Proyek; Interaksi Manusia Komputer; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+multimedia,INF60203,Praktik Pemrograman 1,False,1,2,8,0,5,Praktik Pemrograman 1; Praktik Pemrograman 2; Praktik Basis Data; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+multimedia,INF60307,Aljabar Linear dan Persamaan Diferensial,False,2,3,8,0,5,Aljabar Linear dan Persamaan Diferensial; Teori Peluang dan Statistika; Bahasa Indonesia; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+multimedia,INF60212,Struktur Data,False,2,2,8,0,5,Struktur Data; Algoritma Pemrograman; Praktik Algoritma Pemrograman; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+multimedia,INF60209,Pemrograman 2,False,2,2,8,0,4,Pemrograman 2; Pemrograman Visual; Arsitektur Perangkat Lunak; Olahraga dan Kebugaran Jasmani
+multimedia,INF60221,Jaringan Komputer,False,3,2,8,0,4,Jaringan Komputer; Keamanan Siber; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API
+multimedia,INF60208,Organisasi dan Arsitektur Komputer,False,2,2,8,0,3,Organisasi dan Arsitektur Komputer; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+multimedia,INF60211,Kalkulus Integral,False,2,2,8,0,3,Kalkulus Integral; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+multimedia,INF60112,Praktik Struktur Data,False,2,1,8,0,3,Praktik Struktur Data; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+multimedia,INF60210,Praktik Pemrograman 2,False,2,2,8,0,3,Praktik Pemrograman 2; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+multimedia,INF60296,Sistem Operasi,False,2,2,8,0,3,Sistem Operasi; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+multimedia,INF60217,Teori Graf dan Aplikasinya,False,3,2,8,0,3,Teori Graf dan Aplikasinya; Analisis Algoritma; Olahraga dan Kebugaran Jasmani
+multimedia,INF60238,Keamanan Siber,False,4,2,8,0,3,Keamanan Siber; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API
+multimedia,MKK60301,Metodologi Penelitian,False,4,3,8,0,3,Metodologi Penelitian; Olahraga dan Kebugaran Jasmani; Praktik Data Mining
+multimedia,INF60285,Aplikasi Web,False,5,2,8,0,3,Aplikasi Web; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API
+multimedia,MWK60201-MWK60206,Pendidikan Agama (sesuai agama mahasiswa),False,1,2,8,0,2,Pendidikan Agama (sesuai agama mahasiswa); Praktik Basis Data
+multimedia,MWU60201,Bahasa Inggris Tujuan Khusus,False,1,2,8,0,2,Bahasa Inggris Tujuan Khusus; Praktik Basis Data
+multimedia,TEK60201,"Kesehatan, Keselamatan Kerja, dan Lingkungan",False,1,2,8,0,2,"Kesehatan, Keselamatan Kerja, dan Lingkungan; Praktik Basis Data"
+multimedia,INF60205,Praktik Elektronika Digital,False,1,2,8,0,2,Praktik Elektronika Digital; Praktik Basis Data
+multimedia,INF60214,Fisika,False,1,2,8,0,2,Fisika; Praktik Basis Data
+multimedia,INF60234,Arsitektur Perangkat Lunak,False,4,2,8,0,2,Arsitektur Perangkat Lunak; Olahraga dan Kebugaran Jasmani
+multimedia,INF60201,Teori Peluang dan Statistika,False,4,2,8,0,2,Teori Peluang dan Statistika; Olahraga dan Kebugaran Jasmani
+multimedia,MWK60208,Pancasila,False,4,2,8,0,2,Pancasila; Olahraga dan Kebugaran Jasmani
+multimedia,MWK60209,Bahasa Indonesia,False,4,2,8,0,2,Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+multimedia,INF60228,Manajemen Proyek,False,4,2,8,0,2,Manajemen Proyek; Olahraga dan Kebugaran Jasmani
+multimedia,INF60263,Analisis Algoritma,False,4,2,8,0,2,Analisis Algoritma; Olahraga dan Kebugaran Jasmani
+multimedia,INF60227,Bisnis Era Transformasi Digital,True,4,2,8,0,2,Bisnis Era Transformasi Digital; Olahraga dan Kebugaran Jasmani
+multimedia,INF60143,Desain Komunikasi Visual,True,4,1,8,0,2,Desain Komunikasi Visual; Praktik Data Mining
+multimedia,INF60244,Praktik Desain Komunikasi Visual,True,4,2,8,0,2,Praktik Desain Komunikasi Visual; Olahraga dan Kebugaran Jasmani
+multimedia,INF60215,Praktik Jaringan Komputer,False,3,2,8,0,1,Praktik Jaringan Komputer
+multimedia,INF60239,Teknologi Multimedia,False,3,2,8,0,1,Teknologi Multimedia
+multimedia,INF60113,Praktik Algoritma Pemrograman,False,3,1,8,0,1,Praktik Algoritma Pemrograman
+multimedia,INF60213,Algoritma Pemrograman,False,3,2,8,0,1,Algoritma Pemrograman
+multimedia,INF60218,Komunikasi Data,False,3,2,8,0,1,Komunikasi Data
+multimedia,INF60219,Praktik Komunikasi Data,False,3,2,8,0,1,Praktik Komunikasi Data
+multimedia,INF60220,Pemrograman Visual,False,3,2,8,0,1,Pemrograman Visual
+multimedia,INF60224,Praktik Basis Data,False,3,2,8,0,1,Praktik Basis Data
+multimedia,MWK60207,Pendidikan Kewarganegaraan,False,5,2,8,0,1,Pendidikan Kewarganegaraan
+multimedia,TEK60202,Proyek Kewirausahaan,False,5,2,8,0,1,Proyek Kewirausahaan
+multimedia,TEK60203,Teknologi Hijau,False,5,2,8,0,1,Teknologi Hijau
+multimedia,INF60242,Interaksi Manusia Komputer,False,5,2,8,0,1,Interaksi Manusia Komputer
+multimedia,MWU60203,Pendidikan dan Pembangunan Berkelanjutan,False,5,2,8,0,1,Pendidikan dan Pembangunan Berkelanjutan
+multimedia,INF60295,Praktik Aplikasi Web,False,5,2,8,0,1,Praktik Aplikasi Web
+multimedia,INF60270,Data Mining,False,6,2,8,0,1,Data Mining
+multimedia,INF60170,Praktik Data Mining,False,6,1,8,0,1,Praktik Data Mining
+multimedia,INF60280,Etika Profesi dan Hak Kekayaan Intelektual,False,6,2,8,0,1,Etika Profesi dan Hak Kekayaan Intelektual
+multimedia,INF60355,Proyek Mandiri,False,6,3,8,0,1,Proyek Mandiri
+multimedia,INF60256,Perancangan dan Pengembangan Service API,False,6,2,8,0,1,Perancangan dan Pengembangan Service API
+multimedia,INF60156,Praktik Pengembangan Service API,False,6,1,8,0,1,Praktik Pengembangan Service API
+multimedia,MWU60202,Olahraga dan Kebugaran Jasmani,False,6,2,8,0,1,Olahraga dan Kebugaran Jasmani
+multimedia,INF60177,Praktik Pengolahan Citra Digital,True,5,1,8,0,1,Praktik Pengolahan Citra Digital
+multimedia,INF60267,Disain Web,True,5,2,8,0,1,Disain Web
+multimedia,INF60268,Praktik Disain Web,True,5,2,8,0,1,Praktik Disain Web
+multimedia,INF60276,Pengolahan Citra Digital,True,5,2,8,0,1,Pengolahan Citra Digital
+multimedia,INF60232,Game Edukasi,True,6,2,8,0,1,Game Edukasi
+multimedia,INF60233,Praktik Game Edukasi,True,6,2,8,0,1,Praktik Game Edukasi
+multimedia,INF60281,Broadcasting,True,6,2,8,0,1,Broadcasting
+multimedia,INF60274,Praktik Broadcasting,True,6,2,8,0,1,Praktik Broadcasting
+software,INF60371,Capstone Project,False,6,3,10,2,2,Capstone Project; Tugas Akhir Sarjana
+software,MKK60801,Tugas Akhir Sarjana,False,8,8,10,2,1,Tugas Akhir Sarjana
+software,MLK60603,Praktik Industri,False,7,6,9,1,1,Praktik Industri
+software,MLK60605,Kuliah Kerja Nyata,False,7,6,9,1,1,Kuliah Kerja Nyata
+software,INF60202,Pemrograman 1,False,1,2,8,0,12,Pemrograman 1; Pemrograman 2; Praktik Pemrograman 2; Pemrograman Visual; Algoritma Pemrograman; Praktik Algoritma Pemrograman; Arsitektur Perangkat Lunak; Bahasa Indonesia; Praktik Pengembangan Aplikasi Mobile; Pengembangan Aplikasi Mobile; Pengembangan Sistem Berorientasi Objek; Praktik Pengembangan Sistem Berorientasi Objek
+software,INF60226,Rekayasa Perangkat Lunak,False,3,2,8,0,12,Rekayasa Perangkat Lunak; Arsitektur Perangkat Lunak; Sistem Pendukung Keputusan; Manajemen Proyek; Praktik Sistem Pendukung Keputusan; Interaksi Manusia Komputer; Manajemen Sistem Informasi; Praktik Manajemen Sistem Informasi; Pengembangan Sistem Berorientasi Objek; Praktik Pengembangan Sistem Berorientasi Objek; Artificial Inteligence; Praktik Artificial Inteligence
+software,INF60222,Kalkulus Diferensial,False,1,2,8,0,10,Kalkulus Diferensial; Aljabar Linear dan Persamaan Diferensial; Kalkulus Integral; Praktik Basis Data; Teori Peluang dan Statistika; Pancasila; Bahasa Indonesia; Data Mining; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+software,INF60204,Elektronika Digital,False,1,2,8,0,8,Elektronika Digital; Struktur Diskret; Organisasi dan Arsitektur Komputer; Teori Graf dan Aplikasinya; Teori Peluang dan Statistika; Analisis Algoritma; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+software,INF60206,Logika,False,1,2,8,0,7,Logika; Struktur Diskret; Teori Graf dan Aplikasinya; Teori Peluang dan Statistika; Analisis Algoritma; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+software,INF60209,Pemrograman 2,False,2,2,8,0,7,Pemrograman 2; Pemrograman Visual; Arsitektur Perangkat Lunak; Praktik Pengembangan Aplikasi Mobile; Pengembangan Aplikasi Mobile; Pengembangan Sistem Berorientasi Objek; Praktik Pengembangan Sistem Berorientasi Objek
+software,INF60275,Struktur Diskret,False,2,2,8,0,6,Struktur Diskret; Teori Graf dan Aplikasinya; Teori Peluang dan Statistika; Analisis Algoritma; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+software,INF60223,Basis Data,False,3,2,8,0,6,Basis Data; Pemrograman Web; Aplikasi Web; Praktik Aplikasi Web; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API
+software,INF60203,Praktik Pemrograman 1,False,1,2,8,0,5,Praktik Pemrograman 1; Praktik Pemrograman 2; Praktik Basis Data; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+software,INF60307,Aljabar Linear dan Persamaan Diferensial,False,2,3,8,0,5,Aljabar Linear dan Persamaan Diferensial; Teori Peluang dan Statistika; Bahasa Indonesia; Etika Profesi dan Hak Kekayaan Intelektual; Olahraga dan Kebugaran Jasmani
+software,INF60212,Struktur Data,False,2,2,8,0,5,Struktur Data; Algoritma Pemrograman; Praktik Algoritma Pemrograman; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+software,INF60216,Pemrograman Web,False,4,2,8,0,5,Pemrograman Web; Aplikasi Web; Praktik Aplikasi Web; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API
+software,INF60225,Media Digital,False,2,2,8,0,4,Media Digital; Teknologi Multimedia; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+software,INF60221,Jaringan Komputer,False,3,2,8,0,4,Jaringan Komputer; Keamanan Siber; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API
+software,INF60208,Organisasi dan Arsitektur Komputer,False,2,2,8,0,3,Organisasi dan Arsitektur Komputer; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+software,INF60211,Kalkulus Integral,False,2,2,8,0,3,Kalkulus Integral; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+software,INF60112,Praktik Struktur Data,False,2,1,8,0,3,Praktik Struktur Data; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+software,INF60210,Praktik Pemrograman 2,False,2,2,8,0,3,Praktik Pemrograman 2; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+software,INF60296,Sistem Operasi,False,2,2,8,0,3,Sistem Operasi; Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+software,INF60217,Teori Graf dan Aplikasinya,False,3,2,8,0,3,Teori Graf dan Aplikasinya; Analisis Algoritma; Olahraga dan Kebugaran Jasmani
+software,INF60220,Pemrograman Visual,False,3,2,8,0,3,Pemrograman Visual; Praktik Pengembangan Aplikasi Mobile; Pengembangan Aplikasi Mobile
+software,INF60234,Arsitektur Perangkat Lunak,False,4,2,8,0,3,Arsitektur Perangkat Lunak; Pengembangan Sistem Berorientasi Objek; Praktik Pengembangan Sistem Berorientasi Objek
+software,INF60238,Keamanan Siber,False,4,2,8,0,3,Keamanan Siber; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API
+software,MKK60301,Metodologi Penelitian,False,4,3,8,0,3,Metodologi Penelitian; Olahraga dan Kebugaran Jasmani; Praktik Data Mining
+software,INF60285,Aplikasi Web,False,5,2,8,0,3,Aplikasi Web; Perancangan dan Pengembangan Service API; Praktik Pengembangan Service API
+software,INF60130,Sistem Pendukung Keputusan,True,4,1,8,0,3,Sistem Pendukung Keputusan; Artificial Inteligence; Praktik Artificial Inteligence
+software,MWK60201-MWK60206,Pendidikan Agama (sesuai agama mahasiswa),False,1,2,8,0,2,Pendidikan Agama (sesuai agama mahasiswa); Praktik Basis Data
+software,MWU60201,Bahasa Inggris Tujuan Khusus,False,1,2,8,0,2,Bahasa Inggris Tujuan Khusus; Praktik Basis Data
+software,TEK60201,"Kesehatan, Keselamatan Kerja, dan Lingkungan",False,1,2,8,0,2,"Kesehatan, Keselamatan Kerja, dan Lingkungan; Praktik Basis Data"
+software,INF60205,Praktik Elektronika Digital,False,1,2,8,0,2,Praktik Elektronika Digital; Praktik Basis Data
+software,INF60214,Fisika,False,1,2,8,0,2,Fisika; Praktik Basis Data
+software,INF60201,Teori Peluang dan Statistika,False,4,2,8,0,2,Teori Peluang dan Statistika; Olahraga dan Kebugaran Jasmani
+software,MWK60208,Pancasila,False,4,2,8,0,2,Pancasila; Olahraga dan Kebugaran Jasmani
+software,MWK60209,Bahasa Indonesia,False,4,2,8,0,2,Bahasa Indonesia; Olahraga dan Kebugaran Jasmani
+software,INF60228,Manajemen Proyek,False,4,2,8,0,2,Manajemen Proyek; Olahraga dan Kebugaran Jasmani
+software,INF60263,Analisis Algoritma,False,4,2,8,0,2,Analisis Algoritma; Olahraga dan Kebugaran Jasmani
+software,INF60227,Bisnis Era Transformasi Digital,True,4,2,8,0,2,Bisnis Era Transformasi Digital; Olahraga dan Kebugaran Jasmani
+software,INF60231,Praktik Sistem Pendukung Keputusan,True,4,2,8,0,2,Praktik Sistem Pendukung Keputusan; Olahraga dan Kebugaran Jasmani
+software,INF60215,Praktik Jaringan Komputer,False,3,2,8,0,1,Praktik Jaringan Komputer
+software,INF60239,Teknologi Multimedia,False,3,2,8,0,1,Teknologi Multimedia
+software,INF60113,Praktik Algoritma Pemrograman,False,3,1,8,0,1,Praktik Algoritma Pemrograman
+software,INF60213,Algoritma Pemrograman,False,3,2,8,0,1,Algoritma Pemrograman
+software,INF60218,Komunikasi Data,False,3,2,8,0,1,Komunikasi Data
+software,INF60219,Praktik Komunikasi Data,False,3,2,8,0,1,Praktik Komunikasi Data
+software,INF60224,Praktik Basis Data,False,3,2,8,0,1,Praktik Basis Data
+software,MWK60207,Pendidikan Kewarganegaraan,False,5,2,8,0,1,Pendidikan Kewarganegaraan
+software,TEK60202,Proyek Kewirausahaan,False,5,2,8,0,1,Proyek Kewirausahaan
+software,TEK60203,Teknologi Hijau,False,5,2,8,0,1,Teknologi Hijau
+software,INF60242,Interaksi Manusia Komputer,False,5,2,8,0,1,Interaksi Manusia Komputer
+software,MWU60203,Pendidikan dan Pembangunan Berkelanjutan,False,5,2,8,0,1,Pendidikan dan Pembangunan Berkelanjutan
+software,INF60295,Praktik Aplikasi Web,False,5,2,8,0,1,Praktik Aplikasi Web
+software,INF60270,Data Mining,False,6,2,8,0,1,Data Mining
+software,INF60170,Praktik Data Mining,False,6,1,8,0,1,Praktik Data Mining
+software,INF60280,Etika Profesi dan Hak Kekayaan Intelektual,False,6,2,8,0,1,Etika Profesi dan Hak Kekayaan Intelektual
+software,INF60355,Proyek Mandiri,False,6,3,8,0,1,Proyek Mandiri
+software,INF60256,Perancangan dan Pengembangan Service API,False,6,2,8,0,1,Perancangan dan Pengembangan Service API
+software,INF60156,Praktik Pengembangan Service API,False,6,1,8,0,1,Praktik Pengembangan Service API
+software,MWU60202,Olahraga dan Kebugaran Jasmani,False,6,2,8,0,1,Olahraga dan Kebugaran Jasmani
+software,INF60145,Pengembangan Aplikasi Mobile,True,5,1,8,0,1,Pengembangan Aplikasi Mobile
+software,INF60246,Praktik Pengembangan Aplikasi Mobile,True,5,2,8,0,1,Praktik Pengembangan Aplikasi Mobile
+software,INF60249,Manajemen Sistem Informasi,True,5,2,8,0,1,Manajemen Sistem Informasi
+software,INF60250,Praktik Manajemen Sistem Informasi,True,5,2,8,0,1,Praktik Manajemen Sistem Informasi
+software,INF60257,Pengembangan Sistem Berorientasi Objek,True,6,2,8,0,1,Pengembangan Sistem Berorientasi Objek
+software,INF60258,Praktik Pengembangan Sistem Berorientasi Objek,True,6,2,8,0,1,Praktik Pengembangan Sistem Berorientasi Objek
+software,INF60269,Artificial Inteligence,True,6,2,8,0,1,Artificial Inteligence
+software,INF60282,Praktik Artificial Inteligence,True,6,2,8,0,1,Praktik Artificial Inteligence

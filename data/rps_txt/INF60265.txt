@@ -1,0 +1,320 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Voice dan Video Network/INF60265
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Ahmad Awaluddin Baiti S.Pd.T., M.Pd., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membahas konsep dasar, prinsip, dan teknologi yang digunakan dalam jaringan suara (Voice over IP/VoIP) dan video berbasis IP. Mahasiswa
+akan mempelajari berbagai protokol komunikasi, termasuk SIP (Session Initiation Protocol), RTP (Real-time Transport Protocol), dan RTSP (Real-Time Streaming
+Protocol) yang digunakan untuk mengatur aliran data suara dan video dalam jaringan IP. Selain itu, mata kuliah ini juga mencakup topik mengenai Quality of
+Service (QoS) untuk memastikan kualitas suara dan video yang optimal, serta tantangan dalam mengelola latensi, jitter, packet loss, dan throughput. Mahasiswa
+juga akan diajarkan tentang topologi jaringan yang digunakan untuk mendukung layanan suara dan video berbasis IP, serta pentingnya keamanan dalam
+transmisi data multimedia.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan prinsip kerja, proses kompresi, protokol dasar,
+serta standar transmisi yang digunakan dalam layanan suara dan video
+berbasis jaringan.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia,
+atau jaringan komputer.
+2
+Mahasiswa mampu menguraikan fungsi, karakteristik, dan penerapan protokol
+seperti SIP, RTP, RTSP, serta standar kompresi audio-video seperti G.711,
+H.264, dan H.265.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia,
+atau jaringan komputer.
+3
+Mahasiswa mampu menganalisis kebutuhan bandwidth, parameter QoS (Quality
+of Service), dan faktor teknis yang memengaruhi kualitas layanan suara dan
+video beserta hasil evaluasi alternatif teknologi dan arsitektur jaringan
+berdasarkan kinerja, efisiensi, kompatibilitas, dan keamanan.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia,
+atau jaringan komputer.
+4
+Mahasiswa mampu merancang topologi jaringan, konfigurasi perangkat, serta
+pengaturan QoS untuk menghasilkan kualitas layanan suara dan video yang
+optimal sesuai kebutuhan pengguna dan kondisi infrastruktur.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia,
+atau jaringan komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengantar VoIP & Video
+Network
+1. Ceramah
+2. Diskusi
+Kuliah via Zoom,
+diskusi tren teknologi
+Partisipasi aktif Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+2 1
+Standar komunikasi
+(ITU/IETF) & Evolusi VoIP
+1. Ceramah
+2. Membaca
+Referensi
+Membaca sumber &
+membuat ringkasan
+Membaca sumber &
+membuat ringkasan
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+3 2
+Protokol dasar (SIP, RTP,
+RTSP)
+1. Diskusi
+2. Membaca
+Referensi
+Analisis protokol dari
+contoh call flow
+Analisis tepat
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+4 2
+arsitektur VoIP (PBX,
+Softswitch)
+Diskusi
+Presentasi online:
+model call center
+Dapat
+mempresentasikan
+hasilnya
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1
+5 2
+Arsitektur Video Streaming
+(unicast, multicast, CDN)
+1. Ceramah
+2. Diskusi
+Analisis kasus:
+streaming event online
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+2, 3
+6 3
+QoS (latency, jitter, packet
+loss)
+Diskusi
+Analisis QoS dari
+laporan penelitian
+Laporan Sesuai
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+7 3 Keamanan VoIP & Video Diskusi
+Identifikasi ancaman &
+solusi (misal SIP
+attack)
+Solusi Logis
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 4, 5
+8 1, 2, 3
+UTS: Analisis studi kasus
+individu
+Tugas/Kerja
+Mandiri
+Ujian berbasis kasus
+(Google Form/Essay)
+Sistematika Analisis
+1. Kehadiran/Keaktifan
+2. UTS
+2 x 50
+menit
+1, 2, 3, 4, 5
+9 4
+Integrasi VoIP (UC, Call
+Center, CRM)
+1. Ceramah
+2. Diskusi
+Diskusi integrasi
+VoIP-UC
+Diskusi relevan
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2
+10 4
+Studi kasus: Implementasi
+VoIP di perusahaan
+Diskusi
+Analisis laporan
+implementasi
+Laporan dan analisanya
+tepat
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2
+11 4
+Studi kasus: Video
+Streaming untuk
+kampus/event
+Diskusi
+Analisis kebutuhan &
+solusi
+Solusi sesuai konsep Tugas
+2 x 50
+menit
+3
+12 4
+Troubleshooting jaringan
+multimedia
+Diskusi
+Identifikasi masalah &
+solusi
+Solusi realistis Tugas
+2 x 50
+menit
+3
+13 4
+Presentasi studi kasus
+kelompok
+Diskusi
+Presentasi kasus
+kelompok
+Penampilan Presentasi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 2, 4, 5
+14 4
+Presentasi studi kasus
+kelompok
+Diskusi
+Presentasi kasus
+kelompok
+Presentasi komprehensif
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50
+menit
+4
+15 4
+Refleksi & tren masa depan
+VoIP/Streaming
+Diskusi
+Forum refleksi: 5-10
+tahun ke depan
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 4, 5
+16
+1, 2, 3,
+4
+UAS: Presentasi & Laporan
+Studi Kasus Kelompok
+Diskusi
+Demo analisis kasus
+kelompok
+Laporan lengkap UAS
+2 x 50
+menit
+1, 2, 3, 4, 5
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 5
+c. Tugas 10
+d. UTS 10
+e. UAS 20
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60265-Voice dan Video Network (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 1 200
+3 Demonstrasi 0 0
+4 Membaca Referensi 2 70
+5 Term Paper 0 0
+6 Ceramah 4 260
+7 Diskusi 14 1870
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 2400 menit
+Total dalam Jam 40 jam
+Keterangan: Beban kerja mahasiswa kurang.
+F. REFERENSI
+Jonathan Davidson, et al., Voice over IP Fundamentals, Cisco Press.
+1.
+Flanagan, VoIP and Unified Communications, O'Reilly
+2.
+William Stallings, Data and Computer Communications, Pearson.
+3.
+- M.?K.?Kishore, D.?Lavanya, K.?Dennypaul, G.?Bhavani, S.?Manikanteswarao A Comprehensive Review of Voip Technologies and Performance Metrics
+4.
+(2024) Journal of Electrical Systems- RARQY?Putri Analysis of?5G Network Quality of Service on VoIP Application (2024) Ijeepse- I.?Nedyalkov Studying
+the Impact of a UDP DoS Attack on the Parameters of VoIP Voice and Video Streams (2025) MDPI- H.?Mahmoud & R.?Abozariba A Systematic Review on
+WebRTC for Potential Applications and Challenges beyond Audio Video Streaming (2025) SpringerLink- Pooja?Sharma & Ajay?Kaul Enhancing Quality of
+Service of Video Streaming Applications Over Vehicular Ad?Hoc Networks (2025) Science Publications- A.?Gani [Judul terkait streaming video QoS dalam
+jaringan modern] (2025) EJournal Nusa Mandiri- Pengcheng?Zhou,?Zhengyang?Fang,?Zhongliang?Yang,?Zhili?Zhou,?Linna?Zhou Efficient Streaming
+Voice Steganalysis in Challenging Detection Scenarios (2024) arXiv- Raza?Ul?Mustafa & Sesha?Dassanayake Machine Learning?Based Prediction of
+Quality Shifts on Video Streaming Over 5G (2025) arXiv
+Dokumentasi standar ITU-T, IETF (SIP, RTP, RTSP). RFC 3261: Session Initiation Protocol (SIP) RFC 3550: RTP: A Transport Protocol for Real-Time
+5.
+Applications RFC 2326: Real-Time Streaming Protocol (RTSP)
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Ahmad Awaluddin Baiti S.Pd.T., M.Pd., Ph.D.
+NIP: 198704142015041002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60265-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

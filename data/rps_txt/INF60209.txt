@@ -1,0 +1,246 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Pemrograman 2/INF60209
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Nurkhamid S.Si., M.Kom., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Pemrograman 2 merupakan mata kuliah lanjutan yang membahas konsep dan implementasi Object-Oriented Programming (OOP) menggunakan
+bahasa pemrograman Java. Mata kuliah ini dirancang untuk membekali mahasiswa dengan kemampuan merancang, mengembangkan, dan mengelola perangkat
+lunak berbasis objek melalui penerapan prinsip-prinsip pemrograman modern. Materi yang dipelajari meliputi konsep dasar OOP seperti class dan object,
+encapsulation, inheritance, polymorphism, dan abstraction, serta pengembangan aplikasi menggunakan interface, exception handling, collection framework,
+generic programming, dan file processing. Selain itu, mahasiswa juga diperkenalkan pada teknik perancangan program yang baik, debugging, dan pengujian
+perangkat lunak sederhana.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu merancang dan mengimplementasikan solusi berorientasi objek dengan
+mendefinisikan class, object, method, dan encapsulation untuk memodelkan entitas dunia nyata.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menerapkan konsep pewarisan (inheritance), polimorfisme, dan antarmuka
+(interface) untuk membangun hierarki kelas yang logis, fleksibel, dan dapat diperluas (extensible).
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu menganalisis dan memanfaatkan berbagai struktur data dinamis dari Java
+Collections Framework (seperti ArrayList, LinkedList, Set, Map) untuk mengelola data secara
+efisien sesuai kebutuhan.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+4
+Mahasiswa mampu mengimplementasikan dan menganalisis algoritma fundamental, termasuk
+teknik rekursi, serta algoritma pencarian (searching) dan pengurutan (sorting) untuk mengolah
+data dalam suatu koleksi.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1, 2
+Pengenalan Java, OOP, JVM, JDK,
+IDE, Struktur Program Java
+Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+2 1, 2
+Class, Object, Attribute, Method,
+Constructor, Package
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+3 1, 2
+Encapsulation, Getter-Setter, Access
+Modifier (Public, Private, Protected)
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+4. Studi Kasus
+2 x 50 menit 1, 2
+4 1, 2
+Inheritance, Superclass, Subclass,
+Keyword Super
+Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+5 1, 2, 3
+Method Overriding, Dynamic Binding,
+Polymorphism
+Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Studi Kasus
+2 x 50 menit 1, 2
+6 1, 2, 3
+Abstract Class, Interface, Multiple
+Interface
+Eksperimen/Praktek
+1. Presentasi
+2. Studi Kasus
+2 x 50 menit 1, 2
+7 1, 2, 3
+Exception, Try-Catch-Finally, Throw,
+Throws, Custom Exception
+1. Eksperimen/Praktek
+2. Resitasi
+3. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+8 1, 2, 3
+ArrayList, LinkedList, HashSet,
+HashMap, Iterator
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Studi Kasus
+2 x 50 menit 1, 2
+9 1, 2, 3
+Generic Class, Generic Method, Type
+Parameter
+Resitasi
+1. Kuis
+2. Tugas
+3. Studi Kasus
+4. Proyek
+2 x 50 menit 1, 2
+10 2, 3
+File Handling, FileReader, FileWriter,
+BufferedReader, Serialization
+Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Studi Kasus
+4. Proyek
+2 x 50 menit 1, 2
+11 3, 4
+Java Swing atau JavaFX, Event
+Handling
+1. Kuis/Evaluasi
+2. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+2 x 50 menit 1, 2
+12 2, 3, 4 Thread, Runnable, Synchronization Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Studi Kasus
+2 x 50 menit 1, 2
+13 2, 3, 4
+Studi Kasus, Project-Based Learning,
+Software Design
+Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+4. Proyek
+2 x 50 menit 1, 2
+14 3, 4
+Debugging, Testing, Code
+Documentation
+1. Eksperimen/Praktek
+2. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+5. Proyek
+2 x 50 menit 1, 2
+15 2, 3, 4
+Proyek Pengembangan Perangkat
+Lunak
+1. Kerja Lapangan
+2. Kuis/Evaluasi
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+4. Proyek
+2 x 50 menit 1, 2
+16 1, 2, 3, 4
+Presentasi Proyek, Evaluasi dan
+Refleksi
+Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UAS
+2 x 50 menit 1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 5.0
+b. Kuis 5 5.0
+c. Tugas 5 5.0
+d. UTS 15 5.0 10.0
+e. UAS 20 5.0 5.0 5.0 5.0
+2. Partisipatif
+a. Studi Kasus 50 12.5 12.5 12.5 12.5
+b. Team Based Project 0
+TOTAL 100 27.5 37.5 17.5 17.5
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60209-Pemrograman 2 (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 5 850
+2 Tugas/Kerja Mandiri 2 1200
+3 Demonstrasi 2 720
+4 Membaca Referensi 3 360
+5 Term Paper 0 0
+6 Ceramah 1 100
+7 Diskusi 0 0
+8 Resitasi 2 720
+9 Kerja Lapangan 1 600
+10 Kuis/Evaluasi 6 1080
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5630 menit
+Total dalam Jam 93.83 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Introduction to Java Programming and Data Structures Liang, Y. D. (2022). Introduction to Java Programming and Data Structures (13th Edition). Pearson.
+1.
+Core Java Volume I: Fundamentals Horstmann, C. S. (2024). Core Java Volume I: Fundamentals (13th Edition). Addison-Wesley Professional.
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Nurkhamid S.Si., M.Kom., Ph.D.
+NIP: 196807071997021001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60209-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

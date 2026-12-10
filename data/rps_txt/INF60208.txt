@@ -1,0 +1,259 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Organisasi dan Arsitektur Komputer/INF60208
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Ir. Priyanto M.Kom.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membahas konsep arsitektur komputer ditinjau dari level lojik digital (fisik), level microprogramming, dan level operating system. Secara fisik, akan
+membahas konfigurasi hubungan prosesor, memori, dan IO. Prosesor akan membahas tentang organisasi internal dan eksternalnya. Memori akan membahas
+memori utama dan memori sekunder (elektronik, magnetik, dan optik) dari teknologi dasar, fitur, dan penggunaannya dalam sistem komputer. Dari level operating
+system, akan dibahas tentang manajemen memori antara memori utama dan memori sekunder yang dikelola oleh operating system. IO akan membahas tentang
+sistem prinsip dasar IO, pengalamatan IO, dan IO buses & interface, dan teknik transfer data mencakup programmed IO, interrupt driven, dan direct memory
+access. Kuliah ini juga membahas secara singkat tentang konsep dasar arsitektur komputer berkinerja tinggi: RISC dan arsitektur parallel.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Menjelaskan konsep dasar arsitektur komputer pada tiga level abstraksi, yaitu level lojik
+digital (fisik), level microprogramming, dan level operating system, serta arsitektur Von
+Neumann
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+2
+Menganalisis organisasi dan fungsi prosesor, termasuk struktur internal dan
+eksternalnya, prinsip kerja memori (utama dan sekunder) dari segi teknologi, fitur, dan
+penerapannya dalam sistem komputer
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+3 Menjelaskan mekanisme manajemen memori dan input/output oleh sistem operasi
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+4
+Menganalisis alternatif arsitektur komputer dan tren teknologi, termasuk RISC,
+paralelisme, dan embedded systems
+Lulusan menguasai pengetahuan secara luas dan mendalam
+tentang konsep dasar sains dan rekayasa.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Sejarah komputer dan arsitektur
+Von Neumann
+1. Ceramah
+2. Diskusi
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Studi Kasus
+4. UTS
+5. UAS
+2 x 50 menit 1
+2 1, 2
+Antarmuka prosesor, memori, dan
+I/O
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+4. UAS
+2 x 50 menit 1, 2
+3 1, 2
+Antarmuka prosesor, memori, dan
+I/O
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+4. UAS
+2 x 50 menit 1, 2, 3
+4 2
+Organisasi internal prosesor &
+siklus instruksi
+1. Ceramah
+2. Diskusi
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+4. UAS
+2 x 50 menit 1, 2, 3
+5 2 Studi organisasi prosesor modern
+1. Ceramah
+2. Diskusi
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+4. UAS
+2 x 50 menit 1, 2, 3
+6 3 Memori utama (SRAM & DRAM)
+1. Ceramah
+2. Diskusi
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+4. UAS
+2 x 50 menit 1, 2, 3
+7 2 ROM dan flash memory
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+4. UAS
+2 x 50 menit 1, 2, 3
+8 1, 2, 3
+UJIAN TENGAH SEMESTER
+(UTS)
+Kuis/Evaluasi UTS 2 x 50 menit 1, 2, 3
+9 3 Cache memory dan mapping
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+4. Kuis/Evaluasi
+5. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+4. UAS
+2 x 50 menit 1, 2, 3
+10 3
+Memori sekunder & manajemen
+file
+1. Ceramah
+2. Diskusi
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+4. UAS
+2 x 50 menit 1, 2, 3
+11 3 Virtual memory & paging
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+4. UAS
+2 x 50 menit 1, 2, 3
+12 3 Virtual memory & paging (2)
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+4. UAS
+2 x 50 menit 1, 2, 3
+13 3 Sistem I/O & teknik transfer data
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+4. UAS
+2 x 50 menit 1, 2, 3
+14 1, 3 I/O buses dan interkoneksi
+1. Ceramah
+2. Diskusi
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+4. UAS
+2 x 50 menit 1, 2, 3
+15 4
+Konsep arsitektur pipelined dan
+paralel.
+1. Ceramah
+2. Diskusi
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+4. UAS
+2 x 50 menit 1
+16 1, 2, 3, 4 Ujian Akhir Semester Kuis/Evaluasi UAS 2 x 50 menit 1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 2.0 1.0 1.0 1.0
+b. Kuis 10 2.0 2.0 3.0 3.0
+c. Tugas 5 1.0 1.0 2.0 1.0
+d. UTS 15 5.0 5.0 5.0
+e. UAS 15 2.0 2.0 5.0 6.0
+2. Partisipatif
+a. Studi Kasus 50 5.0 5.0 20.0 20.0
+b. Team Based Project 0
+TOTAL 100 17 16 36 31
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60208-Organisasi dan Arsitektur Komputer (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 4 440
+3 Demonstrasi 0 0
+4 Membaca Referensi 14 1680
+5 Term Paper 0 0
+6 Ceramah 14 1400
+7 Diskusi 14 1400
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 6 610
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5530 menit
+Total dalam Jam 92.17 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Patterson & Hennessy (2018). Computer Organization and Design. Cambridge: Morgan Kaufmann
+1.
+Hamacher, C. et.al. (2012). Computer Organization and Embedded Systems. Sixth Edition. NY: The McGraw-Hill Companies, Inc.
+2.
+Tanenbaum, A.S. (2013) Structured Computer Organization. Sixth Edition. NJ: Pearson Education, Inc.
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Ir. Priyanto M.Kom.
+NIP: 196206251985031002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60208-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

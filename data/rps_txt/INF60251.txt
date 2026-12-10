@@ -1,0 +1,329 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Administrasi Jaringan/INF60251
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Teguh Puji Widianto S.Kom., M.Cs.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membahas konsep, teknik, dan praktik dalam mengelola dan mengadministrasikan jaringan komputer berbasis sistem operasi jaringan (Windows
+Server dan Linux Server). Mahasiswa akan mempelajari bagaimana melakukan instalasi, konfigurasi, pengelolaan sumber daya jaringan, keamanan jaringan,
+serta monitoring dan troubleshooting. Fokus utama mata kuliah ini adalah penguasaan keterampilan administratif untuk mendukung operasional jaringan yang
+andal, aman, dan efisien di lingkungan pendidikan maupun industri.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Memahami ruang lingkup tugas seorang administrator jaringan komputer secara global
+dan mampu merencanakan sistim jaringan
+Lulusan mampu menunjukkan ketaatannya kepada Tuhan Yang
+Maha Esa dalam melaksanakan tanggung jawabnya, berperan
+sebagai warga negara yang bangga dan cinta tanah air, sehat
+jasmani dan rohani.
+2
+Mahasiswa mampu menjelaskan sistem operasi jaringan (Linux/Windows Server) dan
+konfigurasi layanan dasar jaringan seperti DNS, DHCP, FTP,SSH,SMTP,Proxy,NFS,
+Job Sceduling, dan Web Server.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+3
+Mahasiswa mampu menjelaskan sistem monitoring, keamanan dasar jaringan (firewall,
+user access control), dan melakukan troubleshooting terhadap permasalahan jaringan.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+4
+Mahasiswa mampu memahami strategi pemulihan jaringan dan data dalam
+menghadapi gangguan kritis
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pendahuluan & Ruang
+Lingkup Administrasi
+Jaringan
+1. Ceramah
+2. Membaca Referensi
+- Pengantar administrasi jaringan
+- Peran dan tanggung jawab
+administrator jaringan - Etika
+profesi dan ruang lingkup
+pekerjaan global
+Mahasiswa
+mampu
+menjelaskan
+peran dan
+tanggung jawab
+administrator
+jaringan serta
+ruang lingkup
+pekerjaannya
+secara lisan
+maupun tertulis
+Kehadiran/Keaktifan
+2 x 50
+menit
+1
+2 1
+Perencanaan Sistem
+Jaringan
+1. Tugas/Kerja Mandiri
+2. Membaca Referensi
+- Analisis kebutuhan jaringan -
+Perancangan topologi - Pemilihan
+perangkat dan media transmisi -
+Dokumentasi desain jaringan
+Mahasiswa
+mampu
+membuat
+rancangan
+topologi dan
+desain jaringan
+sesuai
+kebutuhan
+pengguna
+Studi Kasus
+2 x 50
+menit
+1, 2
+3 2
+Sistem Operasi
+Jaringan: Konsep
+Dasar
+1. Tugas/Kerja Mandiri
+2. Membaca Referensi
+- Arsitektur sistem operasi
+jaringan - Instalasi Linux Server
+dan Windows Server - Konsep
+domain, workgroup, dan peran
+server
+Tugas
+2 x 50
+menit
+1, 2
+4 2
+Manajemen User dan
+Resource Sharing
+1. Demonstrasi
+2. Eksperimen/Praktek
+- Manajemen user & group -
+Permission & policy - File &
+printer sharing
+Proyek
+2 x 50
+menit
+1, 2
+5 2
+Konfigurasi Layanan
+DNS dan DHCP
+1. Eksperimen/Praktek
+2. Kuis/Evaluasi
+- Konsep nama domain dan IP
+dinamis - Instalasi DNS & DHCP
+server - Pengujian konektivitas
+layanan
+Tugas
+2 x 50
+menit
+1, 2
+6 2
+Konfigurasi Layanan
+FTP dan SSH
+Tugas/Kerja Mandiri
+- Konsep FTP dan SSH - Instalasi
+FTP server (vsftpd/FileZilla) -
+Remote access dengan SSH
+Studi Kasus
+2 x 50
+menit
+1, 2
+7 3
+Konfigurasi Layanan
+Web Server dan Proxy
+Server
+Tugas/Kerja Mandiri
+- Instalasi dan konfigurasi
+Apache/Nginx/IIS - Konsep
+caching dan filtering proxy -
+Implementasi kontrol akses
+pengguna
+Studi Kasus
+2 x 50
+menit
+1, 2
+8 1, 2
+UTS (Ujian Tengah
+Semester)
+Tugas/Kerja Mandiri Tugas
+2 x 50
+menit
+1, 2
+9 2
+Konfigurasi Layanan
+NFS, SMTP, dan Job
+Scheduling
+Diskusi
+- NFS dan file sharing antar
+server - SMTP dan mail server
+dasar - Penjadwalan otomatis
+(cron, Task Scheduler)
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1, 2
+10 3 Monitoring Jaringan
+1. Ceramah
+2. Diskusi
+- Tujuan dan prinsip monitoring -
+Tools (Nagios, Zabbix,
+Wireshark) - Analisis performa
+jaringan
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2
+11 3
+Keamanan Dasar
+Jaringan
+1. Eksperimen/Praktek
+2. Kuis/Evaluasi
+3. Membaca Referensi
+- Firewall dan filtering trafik - User
+Access Control - Hardening
+server
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 2
+12 3
+Troubleshooting
+Jaringan
+1. Ceramah
+2. Diskusi
+- Identifikasi permasalahan
+jaringan - Tools diagnostik (ping,
+traceroute, netstat) - Analisis log
+sistem
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+13 4
+Strategi Pemulihan
+Jaringan dan Data
+1. Ceramah
+2. Membaca Referensi
+- Backup & restore - Disaster
+Recovery Plan (DRP) -
+Redundansi sistem
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2
+14 4
+- Integrasi layanan
+DNS, DHCP, Web, dan
+Proxy - Dokumentasi
+konfigurasi - Uji
+fungsional sistem
+1. Kuis/Evaluasi
+2. Membaca Referensi
+- Integrasi layanan DNS, DHCP,
+Web, dan Proxy - Dokumentasi
+konfigurasi - Uji fungsional sistem
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+15 3, 4
+Presentasi Proyek
+Akhir / Evaluasi Sistem
+Tugas/Kerja Mandiri
+- Presentasi hasil proyek
+implementasi jaringan - Evaluasi
+keamanan, efisiensi, dan
+dokumentasi
+Proyek
+2 x 50
+menit
+1, 2
+16
+1, 2, 3,
+4
+UAS (Ujian Akhir
+Semester)
+Tugas/Kerja Mandiri UAS
+2 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 0
+c. Tugas 50
+d. UTS 0
+e. UAS 0
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60251-Administrasi Jaringan (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 3 510
+2 Tugas/Kerja Mandiri 7 2810
+3 Demonstrasi 1 160
+4 Membaca Referensi 6 760
+5 Term Paper 0 0
+6 Ceramah 4 500
+7 Diskusi 3 1260
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 3 540
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 6540 menit
+Total dalam Jam 109 jam
+Keterangan: Beban kerja mahasiswa berlebih.
+F. REFERENSI
+Nemeth E, Snyder G, Hein T, Whaley B. UNIX and Linux System Administration Handbook. 5th ed. Upper Saddle River: Addison-Wesley; 2017.
+1.
+Lammle T. CompTIA Network+ Study Guide: Exam N10-008. Hoboken: Wiley; 2022.
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Teguh Puji Widianto S.Kom., M.Cs.
+NIP: 1198711292023091081
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60251-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

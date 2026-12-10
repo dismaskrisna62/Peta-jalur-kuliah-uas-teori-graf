@@ -1,0 +1,234 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Scripting Languages/INF60264
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Akhsin Nurlayli S.Pd., M.Eng.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini mempraktikan pemrograman dengan bahasa skrip, mulai dari mendemonstrasikan penerapan tipe data, variabel, input / output, operator, struktur
+kontrol, struktur data, fungsi, module, package, hingga implementasi OOP, exceptions handling, pemrosesan file, koneksi ke basis data, dan GUI Tipikal bahasa
+skrip yang dipakai bisa dengan Python
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan dan membedakan konsep dasar, karakteristik,
+serta peran bahasa skrip
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+2
+Mahasiswa mampu menerapkan struktur data, kontrol alur, fungsi, dan modul
+untuk membuat skrip fungsional.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+3
+Mahasiswa mampu mengimplementasikan bahasa skrip untuk manipulasi data
+dan pengembangan sisi server.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+4
+Mahasiswa mampu merancang dan membangun solusi otomasi atau aplikasi
+sederhana secara terintegrasi.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian Bentuk/ Metode Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Instalasi, Pengaturan Lingkungan,
+dan Memulai Pemrograman dengan
+Anaconda/Python
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1
+2 1
+Tipe Data, Variabel, Operasi
+Input/Output, dan Operator
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1
+3 1
+Boolean Values, Conditional
+Execution, Looping, Logical dan
+Bitwise Operations
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1
+4 2 List dan List Processing
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1
+5 2 Function
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1
+6 2 Tuple dan Dictionary
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+2 x 50 menit 1, 2
+7 2 Module dan Package
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+2 x 50 menit 1, 2
+8 1, 2 String dan List Method
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2
+9 1, 2 Class, Object, Method
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+10 1, 2 Class, Object, Method
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+11 1, 2 Exceptions Handling
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+12 3 Working with Files
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+2 x 50 menit 3, 4
+13 3, 4 API & GUI
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50 menit 1, 2, 3, 4
+14 3, 4 API & GUI
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1, 2, 3, 4
+15 3, 4 API & GUI
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+2 x 50 menit 1, 2, 3, 4
+16 3, 4 API & GUI
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Presentasi
+2 x 50 menit 1, 2, 3, 4
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 5
+c. Tugas 5
+d. UTS 5
+e. UAS 25
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60264-Praktik Scripting Languages (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 5 850
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 9 3240
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 16 1600
+7 Diskusi 14 8400
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 14090 menit
+Total dalam Jam 234.83 jam
+Keterangan: Beban kerja mahasiswa berlebih.
+F. REFERENSI
+https://docspythonorg
+1.
+https://wwwprogramizcom/python-programming
+2.
+https://wwww3schoolscom/python/
+3.
+https://wwwtutorialspointcom/python
+4.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Akhsin Nurlayli S.Pd., M.Eng.
+NIP: 199302222019032019
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60264-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

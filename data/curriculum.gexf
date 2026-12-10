@@ -1,0 +1,3314 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-04">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="20" title="sumber" type="string" />
+      <attribute id="21" title="bobot" type="double" />
+      <attribute id="22" title="keyakinan" type="string" />
+      <attribute id="23" title="w_sks" type="long" />
+      <attribute id="24" title="spc" type="long" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="nama" type="string" />
+      <attribute id="1" title="semester" type="long" />
+      <attribute id="2" title="sks" type="long" />
+      <attribute id="3" title="status" type="string" />
+      <attribute id="4" title="penanda" type="string" />
+      <attribute id="5" title="punya_rps" type="boolean" />
+      <attribute id="6" title="in_degree" type="long" />
+      <attribute id="7" title="out_degree" type="long" />
+      <attribute id="8" title="level" type="long" />
+      <attribute id="9" title="slack" type="long" />
+      <attribute id="10" title="blocking" type="long" />
+      <attribute id="11" title="blocking_sks" type="long" />
+      <attribute id="12" title="delay" type="long" />
+      <attribute id="13" title="level_sks" type="long" />
+      <attribute id="14" title="delay_sks" type="long" />
+      <attribute id="15" title="betweenness" type="double" />
+      <attribute id="16" title="pagerank_rev" type="double" />
+      <attribute id="17" title="pagerank_rev_w" type="double" />
+      <attribute id="18" title="kompleksitas" type="long" />
+      <attribute id="19" title="kompleksitas_sks" type="long" />
+    </attributes>
+    <nodes>
+      <node id="MWK60201-MWK60206" label="MWK60201-MWK60206">
+        <attvalues>
+          <attvalue for="0" value="Pendidikan Agama (sesuai agama mahasiswa)" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="MWU60201" label="MWU60201">
+        <attvalues>
+          <attvalue for="0" value="Bahasa Inggris Tujuan Khusus" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60222" label="INF60222">
+        <attvalues>
+          <attvalue for="0" value="Kalkulus Diferensial" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="5" />
+          <attvalue for="11" value="11" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="9" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.02549" />
+          <attvalue for="17" value="0.02583" />
+          <attvalue for="18" value="9" />
+          <attvalue for="19" value="20" />
+        </attvalues>
+      </node>
+      <node id="TEK60201" label="TEK60201">
+        <attvalues>
+          <attvalue for="0" value="Kesehatan, Keselamatan Kerja, dan Lingkungan" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60202" label="INF60202">
+        <attvalues>
+          <attvalue for="0" value="Pemrograman 1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="6" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="12" />
+          <attvalue for="11" value="22" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.04414" />
+          <attvalue for="17" value="0.04553" />
+          <attvalue for="18" value="16" />
+          <attvalue for="19" value="30" />
+        </attvalues>
+      </node>
+      <node id="INF60203" label="INF60203">
+        <attvalues>
+          <attvalue for="0" value="Praktik Pemrograman 1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="1" />
+          <attvalue for="11" value="2" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00845" />
+          <attvalue for="17" value="0.00846" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </node>
+      <node id="INF60204" label="INF60204">
+        <attvalues>
+          <attvalue for="0" value="Elektronika Digital" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="9" />
+          <attvalue for="11" value="18" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.02235" />
+          <attvalue for="17" value="0.02016" />
+          <attvalue for="18" value="13" />
+          <attvalue for="19" value="26" />
+        </attvalues>
+      </node>
+      <node id="INF60205" label="INF60205">
+        <attvalues>
+          <attvalue for="0" value="Praktik Elektronika Digital" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60206" label="INF60206">
+        <attvalues>
+          <attvalue for="0" value="Logika" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="8" />
+          <attvalue for="11" value="16" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.01731" />
+          <attvalue for="17" value="0.01964" />
+          <attvalue for="18" value="12" />
+          <attvalue for="19" value="24" />
+        </attvalues>
+      </node>
+      <node id="INF60214" label="INF60214">
+        <attvalues>
+          <attvalue for="0" value="Fisika" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="4" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="6" />
+          <attvalue for="11" value="10" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.01815" />
+          <attvalue for="17" value="0.01888" />
+          <attvalue for="18" value="9" />
+          <attvalue for="19" value="15" />
+        </attvalues>
+      </node>
+      <node id="INF60208" label="INF60208">
+        <attvalues>
+          <attvalue for="0" value="Organisasi dan Arsitektur Komputer" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60275" label="INF60275">
+        <attvalues>
+          <attvalue for="0" value="Struktur Diskret" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="6" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="7" />
+          <attvalue for="11" value="14" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.00136" />
+          <attvalue for="16" value="0.02678" />
+          <attvalue for="17" value="0.02692" />
+          <attvalue for="18" value="11" />
+          <attvalue for="19" value="22" />
+        </attvalues>
+      </node>
+      <node id="INF60211" label="INF60211">
+        <attvalues>
+          <attvalue for="0" value="Kalkulus Integral" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="1" />
+          <attvalue for="11" value="2" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="5e-05" />
+          <attvalue for="16" value="0.00845" />
+          <attvalue for="17" value="0.00856" />
+          <attvalue for="18" value="4" />
+          <attvalue for="19" value="8" />
+        </attvalues>
+      </node>
+      <node id="INF60112" label="INF60112">
+        <attvalues>
+          <attvalue for="0" value="Praktik Struktur Data" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="1" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="1" />
+        </attvalues>
+      </node>
+      <node id="INF60307" label="INF60307">
+        <attvalues>
+          <attvalue for="0" value="Aljabar Linear dan Persamaan Diferensial" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="3" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="3" />
+          <attvalue for="11" value="6" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="5" />
+          <attvalue for="14" value="9" />
+          <attvalue for="15" value="0.00024" />
+          <attvalue for="16" value="0.01456" />
+          <attvalue for="17" value="0.01485" />
+          <attvalue for="18" value="7" />
+          <attvalue for="19" value="15" />
+        </attvalues>
+      </node>
+      <node id="INF60209" label="INF60209">
+        <attvalues>
+          <attvalue for="0" value="Pemrograman 2" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="6" />
+          <attvalue for="11" value="11" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.00058" />
+          <attvalue for="16" value="0.0242" />
+          <attvalue for="17" value="0.02436" />
+          <attvalue for="18" value="10" />
+          <attvalue for="19" value="19" />
+        </attvalues>
+      </node>
+      <node id="INF60210" label="INF60210">
+        <attvalues>
+          <attvalue for="0" value="Praktik Pemrograman 2" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60296" label="INF60296">
+        <attvalues>
+          <attvalue for="0" value="Sistem Operasi" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="4" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="1" />
+          <attvalue for="10" value="4" />
+          <attvalue for="11" value="8" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.01433" />
+          <attvalue for="17" value="0.01426" />
+          <attvalue for="18" value="6" />
+          <attvalue for="19" value="12" />
+        </attvalues>
+      </node>
+      <node id="INF60212" label="INF60212">
+        <attvalues>
+          <attvalue for="0" value="Struktur Data" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="1" />
+          <attvalue for="10" value="2" />
+          <attvalue for="11" value="3" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.01097" />
+          <attvalue for="17" value="0.00975" />
+          <attvalue for="18" value="4" />
+          <attvalue for="19" value="7" />
+        </attvalues>
+      </node>
+      <node id="INF60225" label="INF60225">
+        <attvalues>
+          <attvalue for="0" value="Media Digital" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="5" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="1" />
+          <attvalue for="10" value="5" />
+          <attvalue for="11" value="9" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.03037" />
+          <attvalue for="17" value="0.03034" />
+          <attvalue for="18" value="8" />
+          <attvalue for="19" value="15" />
+        </attvalues>
+      </node>
+      <node id="INF60217" label="INF60217">
+        <attvalues>
+          <attvalue for="0" value="Teori Graf dan Aplikasinya" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="1" />
+          <attvalue for="11" value="2" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00845" />
+          <attvalue for="17" value="0.00926" />
+          <attvalue for="18" value="5" />
+          <attvalue for="19" value="10" />
+        </attvalues>
+      </node>
+      <node id="INF60221" label="INF60221">
+        <attvalues>
+          <attvalue for="0" value="Jaringan Komputer" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="9" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="11" />
+          <attvalue for="11" value="21" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.03659" />
+          <attvalue for="17" value="0.03672" />
+          <attvalue for="18" value="14" />
+          <attvalue for="19" value="27" />
+        </attvalues>
+      </node>
+      <node id="INF60215" label="INF60215">
+        <attvalues>
+          <attvalue for="0" value="Praktik Jaringan Komputer" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60239" label="INF60239">
+        <attvalues>
+          <attvalue for="0" value="Teknologi Multimedia" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="1" />
+          <attvalue for="10" value="2" />
+          <attvalue for="11" value="4" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.01097" />
+          <attvalue for="17" value="0.01138" />
+          <attvalue for="18" value="5" />
+          <attvalue for="19" value="10" />
+        </attvalues>
+      </node>
+      <node id="INF60113" label="INF60113">
+        <attvalues>
+          <attvalue for="0" value="Praktik Algoritma Pemrograman" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="1" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="3" />
+        </attvalues>
+      </node>
+      <node id="INF60213" label="INF60213">
+        <attvalues>
+          <attvalue for="0" value="Algoritma Pemrograman" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="1" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60218" label="INF60218">
+        <attvalues>
+          <attvalue for="0" value="Komunikasi Data" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="6" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="8" />
+          <attvalue for="11" value="14" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.02319" />
+          <attvalue for="17" value="0.02415" />
+          <attvalue for="18" value="11" />
+          <attvalue for="19" value="19" />
+        </attvalues>
+      </node>
+      <node id="INF60219" label="INF60219">
+        <attvalues>
+          <attvalue for="0" value="Praktik Komunikasi Data" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60220" label="INF60220">
+        <attvalues>
+          <attvalue for="0" value="Pemrograman Visual" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="2" />
+          <attvalue for="11" value="3" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.00039" />
+          <attvalue for="16" value="0.01601" />
+          <attvalue for="17" value="0.01602" />
+          <attvalue for="18" value="6" />
+          <attvalue for="19" value="11" />
+        </attvalues>
+      </node>
+      <node id="INF60223" label="INF60223">
+        <attvalues>
+          <attvalue for="0" value="Basis Data" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="7" />
+          <attvalue for="11" value="13" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.03175" />
+          <attvalue for="17" value="0.03008" />
+          <attvalue for="18" value="11" />
+          <attvalue for="19" value="21" />
+        </attvalues>
+      </node>
+      <node id="INF60224" label="INF60224">
+        <attvalues>
+          <attvalue for="0" value="Praktik Basis Data" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60226" label="INF60226">
+        <attvalues>
+          <attvalue for="0" value="Rekayasa Perangkat Lunak" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="9" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="12" />
+          <attvalue for="11" value="23" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.0523" />
+          <attvalue for="17" value="0.052" />
+          <attvalue for="18" value="15" />
+          <attvalue for="19" value="29" />
+        </attvalues>
+      </node>
+      <node id="INF60234" label="INF60234">
+        <attvalues>
+          <attvalue for="0" value="Arsitektur Perangkat Lunak" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="1" />
+          <attvalue for="10" value="2" />
+          <attvalue for="11" value="4" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.00039" />
+          <attvalue for="16" value="0.01097" />
+          <attvalue for="17" value="0.00954" />
+          <attvalue for="18" value="6" />
+          <attvalue for="19" value="12" />
+        </attvalues>
+      </node>
+      <node id="INF60216" label="INF60216">
+        <attvalues>
+          <attvalue for="0" value="Pemrograman Web" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="4" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="6" />
+          <attvalue for="11" value="11" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.00058" />
+          <attvalue for="16" value="0.03037" />
+          <attvalue for="17" value="0.02841" />
+          <attvalue for="18" value="10" />
+          <attvalue for="19" value="19" />
+        </attvalues>
+      </node>
+      <node id="INF60201" label="INF60201">
+        <attvalues>
+          <attvalue for="0" value="Teori Peluang dan Statistika" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="1" />
+          <attvalue for="10" value="1" />
+          <attvalue for="11" value="2" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="7" />
+          <attvalue for="14" value="9" />
+          <attvalue for="15" value="0.00029" />
+          <attvalue for="16" value="0.00845" />
+          <attvalue for="17" value="0.00754" />
+          <attvalue for="18" value="5" />
+          <attvalue for="19" value="11" />
+        </attvalues>
+      </node>
+      <node id="MWK60208" label="MWK60208">
+        <attvalues>
+          <attvalue for="0" value="Pancasila" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="MWK60209" label="MWK60209">
+        <attvalues>
+          <attvalue for="0" value="Bahasa Indonesia" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60228" label="INF60228">
+        <attvalues>
+          <attvalue for="0" value="Manajemen Proyek" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60238" label="INF60238">
+        <attvalues>
+          <attvalue for="0" value="Keamanan Siber" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="4" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="4" />
+          <attvalue for="11" value="7" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.00019" />
+          <attvalue for="16" value="0.01433" />
+          <attvalue for="17" value="0.01671" />
+          <attvalue for="18" value="7" />
+          <attvalue for="19" value="13" />
+        </attvalues>
+      </node>
+      <node id="INF60263" label="INF60263">
+        <attvalues>
+          <attvalue for="0" value="Analisis Algoritma" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="4" />
+          <attvalue for="9" value="0" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="8" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="4" />
+          <attvalue for="19" value="8" />
+        </attvalues>
+      </node>
+      <node id="MKK60301" label="MKK60301">
+        <attvalues>
+          <attvalue for="0" value="Metodologi Penelitian" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="1" />
+          <attvalue for="11" value="8" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="11" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00845" />
+          <attvalue for="17" value="0.0093" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="19" />
+        </attvalues>
+      </node>
+      <node id="MWK60207" label="MWK60207">
+        <attvalues>
+          <attvalue for="0" value="Pendidikan Kewarganegaraan" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="*" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="TEK60202" label="TEK60202">
+        <attvalues>
+          <attvalue for="0" value="Proyek Kewirausahaan" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="TEK60203" label="TEK60203">
+        <attvalues>
+          <attvalue for="0" value="Teknologi Hijau" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60242" label="INF60242">
+        <attvalues>
+          <attvalue for="0" value="Interaksi Manusia Komputer" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="MWU60203" label="MWU60203">
+        <attvalues>
+          <attvalue for="0" value="Pendidikan dan Pembangunan Berkelanjutan" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60285" label="INF60285">
+        <attvalues>
+          <attvalue for="0" value="Aplikasi Web" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="2" />
+          <attvalue for="11" value="3" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.00039" />
+          <attvalue for="16" value="0.01097" />
+          <attvalue for="17" value="0.00864" />
+          <attvalue for="18" value="6" />
+          <attvalue for="19" value="11" />
+        </attvalues>
+      </node>
+      <node id="INF60295" label="INF60295">
+        <attvalues>
+          <attvalue for="0" value="Praktik Aplikasi Web" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </node>
+      <node id="INF60270" label="INF60270">
+        <attvalues>
+          <attvalue for="0" value="Data Mining" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60170" label="INF60170">
+        <attvalues>
+          <attvalue for="0" value="Praktik Data Mining" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="1" />
+        </attvalues>
+      </node>
+      <node id="INF60280" label="INF60280">
+        <attvalues>
+          <attvalue for="0" value="Etika Profesi dan Hak Kekayaan Intelektual" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60355" label="INF60355">
+        <attvalues>
+          <attvalue for="0" value="Proyek Mandiri" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="3" />
+        </attvalues>
+      </node>
+      <node id="INF60256" label="INF60256">
+        <attvalues>
+          <attvalue for="0" value="Perancangan dan Pengembangan Service API" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="4" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="8" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="4" />
+          <attvalue for="19" value="8" />
+        </attvalues>
+      </node>
+      <node id="INF60156" label="INF60156">
+        <attvalues>
+          <attvalue for="0" value="Praktik Pengembangan Service API" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="4" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="7" />
+          <attvalue for="14" value="7" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="4" />
+          <attvalue for="19" value="7" />
+        </attvalues>
+      </node>
+      <node id="MWU60202" label="MWU60202">
+        <attvalues>
+          <attvalue for="0" value="Olahraga dan Kebugaran Jasmani" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60371" label="INF60371">
+        <attvalues>
+          <attvalue for="0" value="Capstone Project" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="1" />
+          <attvalue for="11" value="8" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="11" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00845" />
+          <attvalue for="17" value="0.00761" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="19" />
+        </attvalues>
+      </node>
+      <node id="MLK60603" label="MLK60603">
+        <attvalues>
+          <attvalue for="0" value="Praktik Industri" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </node>
+      <node id="MLK60605" label="MLK60605">
+        <attvalues>
+          <attvalue for="0" value="Kuliah Kerja Nyata" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="*" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </node>
+      <node id="MKK60801" label="MKK60801">
+        <attvalues>
+          <attvalue for="0" value="Tugas Akhir Sarjana" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="8" />
+          <attvalue for="3" value="Wajib" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="6" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="11" />
+          <attvalue for="14" value="11" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="11" />
+        </attvalues>
+      </node>
+      <node id="INF60227" label="INF60227">
+        <attvalues>
+          <attvalue for="0" value="Bisnis Era Transformasi Digital" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60130" label="INF60130">
+        <attvalues>
+          <attvalue for="0" value="Sistem Pendukung Keputusan" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*1)" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="3" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="3" />
+          <attvalue for="11" value="6" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="0.00029" />
+          <attvalue for="16" value="0.01349" />
+          <attvalue for="17" value="0.01302" />
+          <attvalue for="18" value="6" />
+          <attvalue for="19" value="11" />
+        </attvalues>
+      </node>
+      <node id="INF60136" label="INF60136">
+        <attvalues>
+          <attvalue for="0" value="Cloud Computing" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="1" />
+        </attvalues>
+      </node>
+      <node id="INF60143" label="INF60143">
+        <attvalues>
+          <attvalue for="0" value="Desain Komunikasi Visual" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*3)" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="3" />
+        </attvalues>
+      </node>
+      <node id="INF60231" label="INF60231">
+        <attvalues>
+          <attvalue for="0" value="Praktik Sistem Pendukung Keputusan" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*1)" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60237" label="INF60237">
+        <attvalues>
+          <attvalue for="0" value="Praktik Cloud Computing" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60244" label="INF60244">
+        <attvalues>
+          <attvalue for="0" value="Praktik Desain Komunikasi Visual" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*3)" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60289" label="INF60289">
+        <attvalues>
+          <attvalue for="0" value="Metode Numerik" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="1" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="7" />
+          <attvalue for="14" value="7" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="7" />
+        </attvalues>
+      </node>
+      <node id="INF60145" label="INF60145">
+        <attvalues>
+          <attvalue for="0" value="Pengembangan Aplikasi Mobile" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*1)" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="4" />
+          <attvalue for="9" value="1" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="7" />
+          <attvalue for="14" value="7" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="4" />
+          <attvalue for="19" value="7" />
+        </attvalues>
+      </node>
+      <node id="INF60147" label="INF60147">
+        <attvalues>
+          <attvalue for="0" value="Komunikasi Nirkabel" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*2)" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="2" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="2" />
+          <attvalue for="11" value="4" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="0.00039" />
+          <attvalue for="16" value="0.01097" />
+          <attvalue for="17" value="0.01296" />
+          <attvalue for="18" value="5" />
+          <attvalue for="19" value="9" />
+        </attvalues>
+      </node>
+      <node id="INF60177" label="INF60177">
+        <attvalues>
+          <attvalue for="0" value="Praktik Pengolahan Citra Digital" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*3)" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="1" />
+        </attvalues>
+      </node>
+      <node id="INF60246" label="INF60246">
+        <attvalues>
+          <attvalue for="0" value="Praktik Pengembangan Aplikasi Mobile" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*1)" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="4" />
+          <attvalue for="9" value="1" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="8" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="4" />
+          <attvalue for="19" value="8" />
+        </attvalues>
+      </node>
+      <node id="INF60248" label="INF60248">
+        <attvalues>
+          <attvalue for="0" value="Praktik Komunikasi Nirkabel" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*2)" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60249" label="INF60249">
+        <attvalues>
+          <attvalue for="0" value="Manajemen Sistem Informasi" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="***" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60250" label="INF60250">
+        <attvalues>
+          <attvalue for="0" value="Praktik Manajemen Sistem Informasi" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="***" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60251" label="INF60251">
+        <attvalues>
+          <attvalue for="0" value="Administrasi Jaringan" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="****" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60252" label="INF60252">
+        <attvalues>
+          <attvalue for="0" value="Praktik Administrasi Jaringan" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="****" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60253" label="INF60253">
+        <attvalues>
+          <attvalue for="0" value="Multimedia Interaktif" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*****" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60254" label="INF60254">
+        <attvalues>
+          <attvalue for="0" value="Praktik Multimedia Interaktif" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*****" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60264" label="INF60264">
+        <attvalues>
+          <attvalue for="0" value="Praktik Scripting Languages" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="***" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60265" label="INF60265">
+        <attvalues>
+          <attvalue for="0" value="Voice dan Video Network" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="****" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60266" label="INF60266">
+        <attvalues>
+          <attvalue for="0" value="Praktik Voice dan Video Network" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="****" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60267" label="INF60267">
+        <attvalues>
+          <attvalue for="0" value="Disain Web" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*****" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </node>
+      <node id="INF60268" label="INF60268">
+        <attvalues>
+          <attvalue for="0" value="Praktik Disain Web" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*****" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </node>
+      <node id="INF60273" label="INF60273">
+        <attvalues>
+          <attvalue for="0" value="Scripting Languages" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="***" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60276" label="INF60276">
+        <attvalues>
+          <attvalue for="0" value="Pengolahan Citra Digital" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*3)" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60232" label="INF60232">
+        <attvalues>
+          <attvalue for="0" value="Game Edukasi" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*****" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60233" label="INF60233">
+        <attvalues>
+          <attvalue for="0" value="Praktik Game Edukasi" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*****" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60257" label="INF60257">
+        <attvalues>
+          <attvalue for="0" value="Pengembangan Sistem Berorientasi Objek" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="***" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="4" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="8" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="4" />
+          <attvalue for="19" value="8" />
+        </attvalues>
+      </node>
+      <node id="INF60258" label="INF60258">
+        <attvalues>
+          <attvalue for="0" value="Praktik Pengembangan Sistem Berorientasi Objek" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="***" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="4" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="8" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="4" />
+          <attvalue for="19" value="8" />
+        </attvalues>
+      </node>
+      <node id="INF60259" label="INF60259">
+        <attvalues>
+          <attvalue for="0" value="Jaringan Terdistribusi" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="****" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </node>
+      <node id="INF60260" label="INF60260">
+        <attvalues>
+          <attvalue for="0" value="Praktik Jaringan Terdistribusi" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="****" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </node>
+      <node id="INF60269" label="INF60269">
+        <attvalues>
+          <attvalue for="0" value="Artificial Inteligence" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="***" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </node>
+      <node id="INF60282" label="INF60282">
+        <attvalues>
+          <attvalue for="0" value="Praktik Artificial Inteligence" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="***" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </node>
+      <node id="INF60271" label="INF60271">
+        <attvalues>
+          <attvalue for="0" value="Internet of Things" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="****" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="5" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="5" />
+        </attvalues>
+      </node>
+      <node id="INF60272" label="INF60272">
+        <attvalues>
+          <attvalue for="0" value="Praktik Internet of Things" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="****" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="5" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="5" />
+        </attvalues>
+      </node>
+      <node id="INF60281" label="INF60281">
+        <attvalues>
+          <attvalue for="0" value="Broadcasting" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*****" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </node>
+      <node id="INF60274" label="INF60274">
+        <attvalues>
+          <attvalue for="0" value="Praktik Broadcasting" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="*****" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </node>
+      <node id="INF60278" label="INF60278">
+        <attvalues>
+          <attvalue for="0" value="Sistem Pakar" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="3" />
+          <attvalue for="9" value="3" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="3" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="3" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </node>
+      <node id="INF60279" label="INF60279">
+        <attvalues>
+          <attvalue for="0" value="Riset Operasi" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60286" label="INF60286">
+        <attvalues>
+          <attvalue for="0" value="Sistem Komunikasi Optik" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="4" />
+        </attvalues>
+      </node>
+      <node id="INF60187" label="INF60187">
+        <attvalues>
+          <attvalue for="0" value="Praktik Sistem Komunikasi Optik" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="2" />
+          <attvalue for="9" value="4" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="2" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="2" />
+          <attvalue for="19" value="3" />
+        </attvalues>
+      </node>
+      <node id="INF60288" label="INF60288">
+        <attvalues>
+          <attvalue for="0" value="Semantic Web" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="1" />
+          <attvalue for="9" value="5" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="1" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="1" />
+          <attvalue for="19" value="2" />
+        </attvalues>
+      </node>
+      <node id="INF60290" label="INF60290">
+        <attvalues>
+          <attvalue for="0" value="Machine Learning" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="Mata Kuliah Pilihan" />
+          <attvalue for="4" value="" />
+          <attvalue for="5" value="true" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="4" />
+          <attvalue for="9" value="2" />
+          <attvalue for="10" value="0" />
+          <attvalue for="11" value="0" />
+          <attvalue for="12" value="4" />
+          <attvalue for="13" value="9" />
+          <attvalue for="14" value="9" />
+          <attvalue for="15" value="0.0" />
+          <attvalue for="16" value="0.00593" />
+          <attvalue for="17" value="0.00593" />
+          <attvalue for="18" value="4" />
+          <attvalue for="19" value="9" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="INF60222" target="INF60211" id="0">
+        <attvalues>
+          <attvalue for="20" value="A_nama" />
+          <attvalue for="21" value="1.0" />
+          <attvalue for="22" value="tinggi" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60222" target="INF60307" id="1">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1865" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="3" />
+          <attvalue for="24" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="INF60202" target="INF60209" id="2">
+        <attvalues>
+          <attvalue for="20" value="A_nama" />
+          <attvalue for="21" value="1.0" />
+          <attvalue for="22" value="tinggi" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="INF60202" target="INF60213" id="3">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1993" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60202" target="INF60273" id="4">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1245" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60202" target="INF60210" id="5">
+        <attvalues>
+          <attvalue for="20" value="A_nama+warisan_praktik" />
+          <attvalue for="21" value="1.0" />
+          <attvalue for="22" value="tinggi" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60202" target="INF60113" id="6">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1993" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="1" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60202" target="INF60264" id="7">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1245" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60203" target="INF60210" id="8">
+        <attvalues>
+          <attvalue for="20" value="A_nama" />
+          <attvalue for="21" value="1.0" />
+          <attvalue for="22" value="tinggi" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60204" target="INF60275" id="9">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1682" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="INF60204" target="INF60208" id="10">
+        <attvalues>
+          <attvalue for="20" value="C_kurasi_rps" />
+          <attvalue for="21" value="0.061" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60206" target="INF60275" id="11">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.251" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="INF60214" target="INF60147" id="12">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1388" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="1" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60214" target="INF60286" id="13">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.2232" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60214" target="INF60248" id="14">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1388" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60214" target="INF60187" id="15">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.2232" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="1" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60275" target="INF60217" id="16">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.2769" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60275" target="INF60201" id="17">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1605" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60275" target="INF60263" id="18">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1758" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60275" target="INF60269" id="19">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1644" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60275" target="INF60278" id="20">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1587" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60275" target="INF60282" id="21">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1644" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60211" target="INF60289" id="22">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.2284" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60307" target="INF60201" id="23">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.147" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60307" target="INF60289" id="24">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.2099" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60307" target="INF60290" id="25">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1442" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60209" target="INF60220" id="26">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1499" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60209" target="INF60234" id="27">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1258" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60296" target="INF60251" id="28">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1375" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60296" target="INF60259" id="29">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1515" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60296" target="INF60252" id="30">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1375" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60296" target="INF60260" id="31">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1515" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60212" target="INF60213" id="32">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1213" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60212" target="INF60113" id="33">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1213" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="1" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60225" target="INF60239" id="34">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.5007" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60225" target="INF60143" id="35">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1567" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="1" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60225" target="INF60281" id="36">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1253" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60225" target="INF60244" id="37">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1567" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60225" target="INF60274" id="38">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1253" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60217" target="INF60263" id="39">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.3401" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60221" target="INF60251" id="40">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1482" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60221" target="INF60265" id="41">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1218" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60221" target="INF60238" id="42">
+        <attvalues>
+          <attvalue for="20" value="C_kurasi_rps" />
+          <attvalue for="21" value="0.1025" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="INF60221" target="INF60259" id="43">
+        <attvalues>
+          <attvalue for="20" value="C_kurasi_rps" />
+          <attvalue for="21" value="0.1404" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60221" target="INF60271" id="44">
+        <attvalues>
+          <attvalue for="20" value="C_kurasi_rps" />
+          <attvalue for="21" value="0.0609" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60221" target="INF60252" id="45">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1482" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60221" target="INF60266" id="46">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1218" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60221" target="INF60260" id="47">
+        <attvalues>
+          <attvalue for="20" value="C_kurasi_rps+warisan_praktik" />
+          <attvalue for="21" value="0.1404" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60221" target="INF60272" id="48">
+        <attvalues>
+          <attvalue for="20" value="C_kurasi_rps+warisan_praktik" />
+          <attvalue for="21" value="0.0609" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60239" target="INF60281" id="49">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1468" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60239" target="INF60274" id="50">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1468" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60218" target="INF60147" id="51">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.181" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="1" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60218" target="INF60265" id="52">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1205" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60218" target="INF60286" id="53">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1534" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60218" target="INF60248" id="54">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.181" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60218" target="INF60266" id="55">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1205" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60218" target="INF60187" id="56">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1534" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="1" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60220" target="INF60145" id="57">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1297" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="1" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60220" target="INF60246" id="58">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1297" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60223" target="INF60216" id="59">
+        <attvalues>
+          <attvalue for="20" value="C_kurasi_rps" />
+          <attvalue for="21" value="0.0926" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="INF60226" target="INF60228" id="60">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1352" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60226" target="INF60242" id="61">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1552" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60226" target="INF60130" id="62">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1969" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="1" />
+          <attvalue for="24" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="INF60226" target="INF60249" id="63">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1528" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60226" target="INF60257" id="64">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.2264" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60226" target="INF60234" id="65">
+        <attvalues>
+          <attvalue for="20" value="C_kurasi_rps" />
+          <attvalue for="21" value="0.0864" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60226" target="INF60231" id="66">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1969" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60226" target="INF60250" id="67">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1528" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60226" target="INF60258" id="68">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.2264" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60234" target="INF60257" id="69">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1262" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60234" target="INF60258" id="70">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1262" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60216" target="INF60285" id="71">
+        <attvalues>
+          <attvalue for="20" value="A_nama" />
+          <attvalue for="21" value="1.0" />
+          <attvalue for="22" value="tinggi" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60216" target="INF60267" id="72">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1611" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60216" target="INF60295" id="73">
+        <attvalues>
+          <attvalue for="20" value="A_nama+warisan_praktik" />
+          <attvalue for="21" value="1.0" />
+          <attvalue for="22" value="tinggi" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60216" target="INF60268" id="74">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1611" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60201" target="INF60290" id="75">
+        <attvalues>
+          <attvalue for="20" value="C_kurasi_rps" />
+          <attvalue for="21" value="0.0676" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="INF60238" target="INF60256" id="76">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1574" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60238" target="INF60259" id="77">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1479" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60238" target="INF60156" id="78">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1574" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="1" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60238" target="INF60260" id="79">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1479" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="MKK60301" target="MKK60801" id="80">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.3761" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="8" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60285" target="INF60256" id="81">
+        <attvalues>
+          <attvalue for="20" value="C_kurasi_rps" />
+          <attvalue for="21" value="0.0576" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60285" target="INF60156" id="82">
+        <attvalues>
+          <attvalue for="20" value="C_kurasi_rps+warisan_praktik" />
+          <attvalue for="21" value="0.0576" />
+          <attvalue for="22" value="sedang" />
+          <attvalue for="23" value="1" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60371" target="MKK60801" id="83">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1869" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="8" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60130" target="INF60269" id="84">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1304" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60130" target="INF60278" id="85">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1717" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60130" target="INF60282" id="86">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1304" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="INF60147" target="INF60271" id="87">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf" />
+          <attvalue for="21" value="0.1398" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="INF60147" target="INF60272" id="88">
+        <attvalues>
+          <attvalue for="20" value="B_rps_tfidf+warisan_praktik" />
+          <attvalue for="21" value="0.1398" />
+          <attvalue for="22" value="rendah" />
+          <attvalue for="23" value="2" />
+          <attvalue for="24" value="2" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

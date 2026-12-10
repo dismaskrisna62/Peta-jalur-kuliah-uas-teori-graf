@@ -1,0 +1,320 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Komunikasi Data/INF60219
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Nadhir Fachrul Rozam S.Tr.T, M.Cs.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini berbobot 2 sks praktikum. Mata kuliah ini merupakan pendamping praktik dari teori komunikasi data, yang bertujuan mengembangkan keterampilan
+mahasiswa dalam menerapkan dan menganalisis skenario transmisi data. Mata kuliah ini berfokus pada praktik sistem komunikasi data berbasis IoT
+menggunakan mikrokontroler, modul WiFi, sensor, aktuator, serta server cloud gratis. Mahasiswa akan mempelajari konfigurasi jaringan IoT, transmisi data ke
+cloud, analisis performa komunikasi, hingga implementasi sistem IoT yang terintegrasi dengan aplikasi handphone untuk monitoring atau kontrol.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu mengidentifikasi dan menjelaskan fungsi komponen seperti
+mikrokontroler, modul WiFi, sensor, aktuator, dan perangkat lunak pendukung untuk
+membangun sistem IoT.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik
+yang diperlukan untuk mengimplementasikan sistem informasi,
+multimedia, atau jaringan komputer.
+2
+Mahasiswa mampu menjelaskan konsep komunikasi data dari perangkat IoT ke server
+cloud (gratis) serta pengiriman data ke aplikasi handphone, termasuk peran protokol
+komunikasi seperti HTTP atau MQTT.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik
+yang diperlukan untuk mengimplementasikan sistem informasi,
+multimedia, atau jaringan komputer.
+3
+Mahasiswa mampu mengonfigurasi mikrokontroler untuk terhubung ke jaringan WiFi
+dan mengirimkan data ke server cloud gratis yang dapat diakses melalui aplikasi
+handphone beserta analisis kecepatan, kestabilan, dan keandalan pengiriman data dari
+perangkat IoT ke server cloud dan ke aplikasi handphone, serta mengidentifikasi
+hambatan teknis yang terjadi.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik
+yang diperlukan untuk mengimplementasikan sistem informasi,
+multimedia, atau jaringan komputer.
+4
+Mahasiswa mampu merancang dan mengimplementasikan sistem IoT berbasis
+mikrokontroler dengan koneksi WiFi dan server cloud gratis, serta mengintegrasikannya
+dengan aplikasi handphone untuk monitoring atau kontrol.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik
+yang diperlukan untuk mengimplementasikan sistem informasi,
+multimedia, atau jaringan komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+ESP8266/ESP32, Arduino
+Uno, sensor, aktuator, pin
+digital/analog.
+Eksperimen/Praktek
+Mahasiswa mengenali
+fungsi tiap komponen
+IoT.
+Mahasiswa dapat
+menjelaskan fungsi
+mikrokontroler &
+komponen.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+2 1
+Pembacaan analog, pin
+ADC, mapping nilai analog.
+Eksperimen/Praktek
+Menghubungkan &
+membaca
+potensiometer.
+Nilai analog berhasil
+terbaca dan
+ditampilkan.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+3 1
+Sensor HC-SR04,
+echo-trigger, perhitungan
+jarak.
+Eksperimen/Praktek
+Mengukur jarak
+menggunakan
+mikrokontroler.
+Output jarak stabil dan
+akurat.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+4 1
+Pembacaan suhu &
+kelembapan, penggunaan
+library DHT.
+Eksperimen/Praktek Membaca data sensor
+Sensor membaca
+suhu/kelembapan
+dengan benar.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+5 1
+PWM, posisi servo, control
+angle.
+Eksperimen/Praktek
+Mengendalikan sudut
+servo.
+Servo bergerak sesuai
+perintah.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+6 1
+Piezo buzzer, nada (tone),
+PWM.
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+7 1 Sensor cahaya LDR Eksperimen/Praktek
+Membaca intensitas
+cahaya.
+Nilai cahaya berubah
+sesuai kondisi
+lingkungan.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+8 1 UTS Praktikum
+1. Tugas/Kerja Mandiri
+2. Kuis/Evaluasi
+UTS
+2 x 50
+menit
+1, 2, 3
+9 2
+IoT Menggunakan Wemos
+(Telegram BotFather)
+Eksperimen/Praktek
+Mengirim data sensor
+via Telegram bot.
+Pesan & data terkirim
+ke Telegram.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+10 2, 3
+ESP32 WebServer: HTML
+sederhana, server lokal
+ESP, baca sensor &
+kontrol dari web
+Eksperimen/Praktek
+Membuat dashboard
+web pada ESP32.
+Sensor tampil di
+halaman HTML.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+11 2
+Konsep MQTT, instalasi
+MQTT client, struktur topic.
+Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+12 2, 3
+Broker MQTT,
+publish-subscribe, MQTT
+Dashboard Android.
+Eksperimen/Praktek
+Mengirim & menerima
+data real-time via
+MQTT.
+Payload MQTT terbaca
+di HP.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+13 2, 3, 4
+Blynk IoT: Dashboard
+Blynk, widget gauge, LED,
+terminal, HTTP API
+Eksperimen/Praktek
+Integrasi perangkat
+IoT ke dashboard
+mobile Blynk.
+Data tampil & kontrol
+berjalan.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+14 4 Project: Penentuan Ide
+1. Diskusi
+2. Tugas/Kerja Mandiri
+Merancang ide project
+IoT kelompok.
+Proposal sistem IoT
+(flow, sensor, aktuator,
+cloud).
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Proyek
+2 x 50
+menit
+1, 2, 3
+15 4
+Project: Presentasi Ide +
+Simulasi
+1. Diskusi
+2. Eksperimen/Praktek
+Menunjukkan konsep
+& simulasi awal.
+Ide diterima dan layak
+diimplementasi.
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Proyek
+2 x 50
+menit
+1, 2, 3
+16 4
+Project: Final Presentation
++ Demo
+Kuis/Evaluasi
+Sistem berjalan end-to-
+end (sensor  WiFi 
+cloud  HP).
+1. Kehadiran/Keaktifan
+2. Proyek
+3. UAS
+2 x 50
+menit
+1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 0
+c. Tugas 20
+d. UTS 10
+e. UAS 15
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60219-Praktik Komunikasi Data (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 12 2040
+2 Tugas/Kerja Mandiri 3 1800
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 0 0
+7 Diskusi 2 1200
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 2 360
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5400 menit
+Total dalam Jam 90 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Forouzn, Behrouz A, (2001), Data Communication and Networking, Mc Graw- Hill.
+1.
+Stallings, William, (2001), Data and Computer Commonication, 10th Edition, Prentice Hall International Inc.
+2.
+Tanenbaum, Adrew S, (2003), Computer Network, 4th Edition, Prentice Hall Inc.
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Nadhir Fachrul Rozam S.Tr.T, M.Cs.
+NIP: 199607062024061002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60219-2025-1-I.1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

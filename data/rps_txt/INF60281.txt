@@ -1,0 +1,358 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Broadcasting/INF60281
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Ahmad Awaluddin Baiti S.Pd.T., M.Pd., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini akan membahas tentang teknologi dalam penyiaran baik di radio maupun televisi. Mata kuliah dasar penyiaran tunduk pada persyaratan beberapa
+mata kuliah lanjutan seperti Jurnalisme Media dan Sinematografi. Dalam beberapa mata kuliah persyaratan tersebut diperlukan pemahaman dasar tentang
+penyiaran. Sehingga mahasiswa dapat lebih mudah memahami materi yang disampaikan pada mata kuliah lanjutan tersebut. selain itu, basis penyiaran juga akan
+membahas berbagai materi terkait penyiaran. Diantaranya adalah sistem telekomunikasi (frekuensi, sistem satelit), teknik audio dan video, keahlian tradisi
+lisan/oral dalam bidang penyiaran (senam dan pemrosesan vokal), manajemen radio dan televisi, dasar-dasar pemrograman, karakteristik radio siaran,
+karakteristik televisi, teknik penyuntingan, penyutradaraan, periklanan, dan kebijakan penyiaran.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan prinsip kerja dan fungsi utama peralatan
+audio-video dalam sistem siaran digital.
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+2
+Mahasiswa mampu menganalisis alur kerja produksi siaran digital dari
+proses pra-produksi, produksi, hingga pasca-produksi.
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+3
+Mahasiswa mampu memahami konsep dasar sistem broadcasting berbasis
+digital dan aplikasinya dalam pendidikan dan media informasi.
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+4
+Mahasiswa mampu mengevaluasi kebutuhan perangkat keras dan
+perangkat lunak dalam sistem siaran edukatif berbasis digital
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1, 2
+Penjelasan kontrak kuliah
+dan Penjelasan
+mekanisme tugas
+Ceramah
+- Memahami kontrak belajar -
+Menguasai tema-tema dalam RPS
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+2 1
+Aturan hukum penyiaran
+dan mekanisme media
+sebagai institusi
+profesional yang memiliki
+keunikan dan orientasi
+tersendiri
+1. Ceramah
+2. Diskusi
+- Mampu mengerjakan kuis
+tentang aturan dasar penyiaran -
+Mampu menjelaskan keuinikan
+dan orientasi lembaga penyiaran
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2, 4
+3 1
+Mekanisme media sebagai
+institusi profesional yang
+memiliki keunikan dan
+orientasi tersendir
+1. Ceramah
+2. Diskusi
+Mampu menjelaskan fungsi dari
+institusi penyiaran yang
+profesional
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+2 x 50
+menit
+3
+4 1
+Batas wilayah lembaga
+penyiaran di Indonesia
+1. Ceramah
+2. Diskusi
+Memahami dasar teori tentang
+apa dan bagaimana batasan
+lembaga penyiaran di Indonesia
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+5
+5 1, 4
+Ilustrasi sistem penyiaran
+yang efektif
+1. Ceramah
+2. Diskusi
+Memahami konsep dan tujuan
+sistem penyiaran efektif
+1. Studi Kasus
+2. UTS
+2 x 50
+menit
+6
+6 2
+Peralatan produksi siaran
+radio dan teknik
+pengoperasiannya
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+Mampu memahami prinsip
+operasional penyiaran audio
+visual
+1. Kehadiran/Keaktifan
+2. UTS
+2 x 50
+menit
+4, 6
+7 2, 4
+Streamer radio berbasis
+internet
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+Mampu memahami operasi alat
+streaming radio
+1. Kuis
+2. UTS
+2 x 50
+menit
+4, 6
+8 2
+pengertian penyiaran
+televisi, manajemen siaran
+televisi dan peralatannya
+1. Ceramah
+2. Diskusi
+Mampu memahami operasional
+alat penyiaran televisi modern
+[digital]
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. UTS
+2 x 50
+menit
+4, 6
+9 1, 3
+analisis produksi media
+Indonesia dilihat dari tiga
+orientasi media massa,
+identifikasi praktik media
+massa dari institusi
+[ideologi dan visi misi]
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+Mampu memahami analisis
+produksi media secara
+komprehensif
+1. Studi Kasus
+2. UTS
+2 x 50
+menit
+2, 7
+10 2, 4
+Teknik analisis peralatan
+produksi televisi
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+Mampu menjelaskan kebutuhan
+peralatan produksi audio visual
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+4. UAS
+2 x 50
+menit
+2, 7
+11 3
+perancangan siaran: dasar
+penyiaran, presentasi
+kebutuhn program siaran
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+Mampu mengimpelemntasikan
+dasar produksi siar dan mampi
+menunjukkan kebutuhan
+penyiaran televisi, hotclock dan
+prime time
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Proyek
+2 x 50
+menit
+2, 7
+12 2, 3
+teknik olah video dan teori
+warna
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+Mampu menganalisis teknik-teknik
+yang digunakan pada produk
+penyiaran, mampu
+mengidentifikasi keseimbangan
+warna sebagai kebutuhan
+penyiaran
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+6, 7
+13 2, 3
+Video editing, Dasar
+pemanfaatan green screen
+[chroma key]
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+Mampu memahami prinsip
+penggunaan chroma key dan
+implementasi dalam siara audio
+visual
+1. Kehadiran/Keaktifan
+2. UAS
+2 x 50
+menit
+6, 7
+14 3
+Proses produksi pertama :
+pengambilan gambar
+Ceramah
+Mampu menjelaskan dan
+mengoperasikan pengambilan
+gambar dengan camera studio
+1. Proyek
+2. UAS
+2 x 50
+menit
+6, 7
+15 3
+Proses produksi kedua :
+pengambilan gambar
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+Mampu menjelaskan dan
+mengoperasikan pengambilan
+gambar dengan camera studio
+1. Kehadiran/Keaktifan
+2. Proyek
+3. UAS
+2 x 50
+menit
+4, 5
+16
+1, 2, 3,
+4
+Screening rought cut dan
+peer assessment kelompok
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+Mahasiswa mampu menggunakan
+software editing untuk
+menyempurnakan karya video
+1. Kehadiran/Keaktifan
+2. Proyek
+3. UAS
+2 x 50
+menit
+1, 2, 3, 4,
+5, 6, 7
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 1.0 1.0 2.0 1.0
+b. Kuis 10 2.0 3.0 3.0 2.0
+c. Tugas 10 2.0 3.0 3.0 2.0
+d. UTS 10 5.0 5.0
+e. UAS 15 3.0 4.0 4.0 4.0
+2. Partisipatif
+a. Studi Kasus 50 10.0 15.0 15.0 10.0
+b. Team Based Project 0
+TOTAL 100 23 31 27 19
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60281-Broadcasting (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 6 620
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 6 150
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 16 1190
+7 Diskusi 12 2860
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5000 menit
+Total dalam Jam 83.33 jam
+Keterangan: Beban kerja mahasiswa kurang.
+F. REFERENSI
+Boyd, Andrew. 2001. Broadcast Journalism: techniques of radio and television news (5th ed). Focal Press: Oxford.
+1.
+Hoeg, Wolfgang & Lauterbach, Thomas (Eds). 2001. Digital audio broadcasting: principles and applications. John Wiley & Sons: England
+2.
+Ribber, Fossard. 2005. Writing and producing for television and film. New Delhi: Sage Publication
+3.
+Keith, Michael, C. . The radio station: Broadcast, satellite and internet (8th ed). Focal Press: Amsterdam
+4.
+Astuti, Santi Indra. 2005. Jurnalisme Radio, Teori dan Praktik. Bandung. Sembiosa Rekatama Media
+5.
+Arnheim, Rudolf. 1957. Film as Art. University of California Press
+6.
+Barus, Sedia Willing. 2011. Jurnalistik: Petunjuk Teknis Menulis Berita. Jakarta: Penerbit Erlangga
+7.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Ahmad Awaluddin Baiti S.Pd.T., M.Pd., Ph.D.
+NIP: 198704142015041002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60281-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

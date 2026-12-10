@@ -1,0 +1,312 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Pengembangan Sistem Berorientasi Objek/INF60258
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Zaenal Mustofa M.Kom.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+MK Praktek Pengembangan Sistem Berorientasi Objek, memiliki bobot 2 sks, membahas pemrograman berorientasi objek yang dapat digunakan untuk
+menyelesaikan program engineering yang kompleks Mata kuliah ini diajarkan melalui metode pembelajaran simulasi, demonstrasi dan praktik Tujuannya
+mahasiswa dapat menggunakan lingkungan pengembangan terintegrasi untuk membangun aplikasi berorientasi objek, menerapkan desain berorientasi objek
+yang memecahkan masalah, mengumpulkan berbagai data berdasarkan pengalaman untuk menerapkan aplikasi berorientasi objek, dan mengembangkan
+prototipe yang menunjukkan paradigma berorientasi objek.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu mengidentifikasi kebutuhan pengguna dan menyusun
+spesifikasi sistem berbasis objek secara terstruktur.
+Lulusan mampu menunjukkan kinerja yang independen, berkualitas,
+dan dapat terukur.
+2
+Mahasiswa mampu membuat model analisis dan desain sistem menggunakan
+UML lengkap (Use Case, Class, Sequence, Activity Diagram).
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang
+konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu membangun prototipe sederhana dari sistem yang telah
+dianalisis dan dirancang.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+4
+Mahasiswa mampu mengevaluasi sistem berorientasi objek yang telah
+dikembangkan terhadap fungsi dan alur sistem.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang
+dimiliki untuk mengambil keputusan yang tepat dalam menyelesaikan
+suatu permasalahan pekerjaan.
+5
+Mahasiswa mampu menyusun dokumentasi sistem berorientasi objek secara
+terstruktur, lengkap, dan sesuai standar, mencakup hasil analisis, desain, dan
+rencana pengujian.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Konsep Object
+Oriented
+Eksperimen/Praktek
+Mahasiswa mempelajari
+dan mepraktikkan
+Mahasiswa mampu
+memahami konsep
+berorientasi objek
+Proyek
+2 x 50
+menit
+1
+2 1
+Perbedaan OOP
+dan Structured
+Program
+Eksperimen/Praktek
+Mahasiswa
+mengeksplorasi dan
+mempraktikkan
+Mahasiswa mampu
+membedakan antara
+pengembangan sistem
+tradisional dan
+pengembangan sistem
+berorientasi objek
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+3 1, 2
+Object Oriented
+Analysis Design
+Eksperimen/Praktek
+Mahasiswa mempelajari
+dan mengerjakan modul
+dan tugas
+Mahasiswa mampu
+mendeskripsikan analisis dan
+desain berorientasi objek
+Tugas
+2 x 50
+menit
+1, 3
+4 2
+Unified Modeling
+Language
+Eksperimen/Praktek
+Mahasiswa mempelajari
+dan mengerjakan modul
+dan tugas praktikum
+Mahasiswa mampu
+menerapkan penggunaan
+UML
+Tugas
+2 x 50
+menit
+1, 3
+5 1, 3
+proses
+Pengembangan
+Sistem
+Eksperimen/Praktek
+Mahasiswa
+mengeksplorasi dan
+mengerjakan modul daan
+tugas
+Mahasiswa mampu
+mengidentifikasi proses
+pengembangan perangkat
+lunak
+Tugas
+2 x 50
+menit
+1, 4
+6 1, 3
+Rational Unified
+Process
+Eksperimen/Praktek
+Mahasiswa
+mengeksplorasi dan
+mengerjakan modul dan
+tugas
+Mahasiswa mampu
+menerapkan proses terpadu
+rasional (RUP)
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3, 4
+7 2
+Use Case
+Modeling
+Eksperimen/Praktek
+Mahasiswa
+mengeksplorasi dan
+mengerjakan proyek
+Mahasiswa mampu membuat
+model use case suatu sistem
+Studi Kasus
+2 x 50
+menit
+2, 3, 4
+8 2 Class dan package Eksperimen/Praktek
+Mahasiswa mampu membuat
+kelas dan paket
+Proyek
+2 x 50
+menit
+3, 4
+9 2 Class Diagram Eksperimen/Praktek
+Mahasiswa
+mengeksplorasi dan
+mengerjakan proyek
+Mahasiswa mampu membuat
+diagram kelas
+Proyek
+2 x 50
+menit
+1, 2
+10 2 Object Diagram Eksperimen/Praktek
+Mahasiswa
+mengeksplorasi dan
+mengerjakan proyek
+Mahasiswa mampu membuat
+diagram objek
+Proyek
+2 x 50
+menit
+1, 2
+11 2
+Composite
+Structure Diagram
+Eksperimen/Praktek
+Mahasiswa mampu membuat
+diagram struktur komposit
+Studi Kasus
+2 x 50
+menit
+2, 3
+12 2, 3
+Component
+Diagram
+Eksperimen/Praktek
+Mahasiswa
+mengeksplorasi dan
+mengerjakan proyek
+Mahasiswa mampu membuat
+diagram komponen
+Proyek
+2 x 50
+menit
+3, 4
+13 2, 3 Activity Diagram Eksperimen/Praktek
+Mahasiswa
+mengeksplorasi dan
+mengerjakan proyek
+Mahasiswa mampu
+mendesain diagram aktivitas
+Proyek
+2 x 50
+menit
+2, 3
+14 2, 4 Behaviour Diagram Eksperimen/Praktek
+Mahasiswa
+mengeksplorasi dan
+mengerjakan proyek
+Mahasiswa mampu
+merancang diagram perilaku
+Proyek
+2 x 50
+menit
+3, 4
+15 3, 4, 5 Responsi Kuis/Evaluasi
+Mahasiswa
+mempresentasikan proyek
+yang dikerjakan
+Mahasiswa mampu
+mengkomunikasikan hasil
+proyek
+1. Presentasi
+2. UAS
+2 x 50
+menit
+1, 2, 3, 4
+16 4, 5 Responsi Kuis/Evaluasi
+Mahasiswa
+mempresentasikan hasil
+proyek
+Mahasiswa mampu
+mengkomunikasikan hasil
+proyek
+UAS
+2 x 50
+menit
+1, 2, 3, 4
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4 CPMK 5
+1. Kognitif
+a. Kehadiran 10 2.0 2.0 2.0 2.0 2.0
+b. Kuis 0
+c. Tugas 20 5.0 5.0 10.0
+d. UTS 10 10.0
+e. UAS 10 10.0
+2. Partisipatif
+a. Studi Kasus 50 10.0 10.0 10.0 20.0
+b. Team Based Project 0
+TOTAL 100 7 12 27 12 42
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60258-Praktik Pengembangan Sistem Berorientasi Objek (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 14 2380
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 0 0
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 2 360
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 2740 menit
+Total dalam Jam 45.67 jam
+Keterangan: Beban kerja mahasiswa kurang.
+F. REFERENSI
+Object-Oriented Analysis, Design and Implementation, 2nd Edition Brahma Dathan, Sarnath Ramnath
+1.
+Booch, G., Jacobsen, I., and Rumbaugh, J. (1997). The UML specification documents. Rational Software Corp., www.rational.com
+2.
+Booch, G., Rumbaugh, J. and Jacobson, I. (1999). The Unified Modeling Language user guide. Addison Wesley Longman, Inc. Reading, MA.USA
+3.
+Craig Larman, (2005). Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development. Prentice-Hall.
+4.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Zaenal Mustofa M.Kom.
+NIP: 199101232023211010
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60258-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

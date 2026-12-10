@@ -1,0 +1,340 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Manajemen Proyek/INF60228
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Ir. Bekti Wulandari S.Pd.T., M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini memberikan wawasan dan keterampilan dasar dalam perencanaan, pelaksanaan, pengendalian, dan evaluasi proyek teknologi informasi.
+Mahasiswa mempelajari penjadwalan, pengelolaan sumber daya, risiko proyek, serta penggunaan tools manajemen proyek (mis. Gantt Chart, PERT/CPM).
+Pembelajaran melalui studi kasus dan proyek kelompok. Mata kuliah ini mendukung CPL 2, CPL 5, dan CPL 10.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar manajemen proyek dan siklus
+hidup proyek dalam konteks teknologi informasi.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+2
+Mahasiswa mampu menyusun perencanaan proyek yang mencakup ruang
+lingkup, waktu, biaya, dan sumber daya secara sistematis.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+3
+Mahasiswa mampu menerapkan teknik pengendalian dan evaluasi proyek
+menggunakan metode dan alat bantu yang relevan.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+4
+Mahasiswa mampu berkomunikasi dan bekerja sama dalam tim proyek secara
+efektif serta menunjukkan tanggung jawab profesional dalam pelaksanaan proyek
+TI.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Foundations of
+Software Project
+Management
+1. Ceramah
+2. Diskusi
+Memahami
+karakteristik & konteks
+proyek perangkat
+lunak
+Menjelaskan konsep
+proyek software secara
+tepat
+Kehadiran/Keaktifan
+2 x 50
+menit
+2, 3
+2 1
+Foundations of
+Software Project
+Management
+1. Ceramah
+2. Diskusi
+3. Membaca Referensi
+Analisis perbedaan
+proyek TI (perangkat
+lunaka) vs Non-TI
+Ketepatan Analisis
+kontekstual
+Kehadiran/Keaktifan
+2 x 50
+menit
+3, 4
+3 1, 2
+Project Initiation &
+Scope Management
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+Identifikasi
+stakeholder & tujuan
+proyek
+Stakeholder
+teridentifikasi dengan
+benar dan tepat
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 5
+4 2
+Project Initiation &
+Scope Management
+1. Diskusi
+2. Eksperimen/Praktek
+Penyusunan Project
+Charter
+Project Charter
+sistematis & realistis
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+4, 6
+5 2
+WBS & Effort
+Estimation
+1. Diskusi
+2. Eksperimen/Praktek
+Dekomposisi
+pekerjaan proyek
+software (menyusun
+Job Description)
+WBS lengkap & hierarkis
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+3, 4
+6 2
+Scheduling &
+Dependency
+Management
+1. Diskusi
+2. Eksperimen/Praktek
+Penyusunan Gantt
+Chart
+Jadwal proyek logis dan
+realistis
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+2, 4
+7 2
+Scheduling &
+Dependency
+Management
+1. Diskusi
+2. Eksperimen/Praktek
+Analisis PERT/CPM &
+jalur kritis
+Ketepatan Analisis
+PERT/CPM & jalur kritis
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 3
+8 1, 2
+UTS (Evaluasi BK-1
+s.d. BK-4)
+1. Kuis/Evaluasi
+2. Membaca Referensi
+Integrasi konsep
+dasar & perencanaan
+Analisis kasus
+komprehensif
+1. Kehadiran/Keaktifan
+2. UTS
+2 x 50
+menit
+1, 2, 3, 4,
+5, 6
+9 3 Monitoring & Control
+1. Ceramah
+2. Eksperimen/Praktek
+Monitoring progres
+proyek
+Progres dan
+keterlambatan atau
+ketidaksesuaian jadwal
+teridentifikasi
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 5
+10 3 Monitoring & Control
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+Pengendalian jadwal
+& biaya
+Ketepatan Interpretasi
+kontrol
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+2, 5
+11 3 Risk Management
+1. Diskusi
+2. Eksperimen/Praktek
+Identifikasi & analisis
+risiko proyek
+Risiko & mitigasi relevan
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 4
+12 3
+Monitoring & Change
+Management
+1. Diskusi
+2. Eksperimen/Praktek
+Analisis perubahan
+proyek
+Dampak perubahan jelas
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 5
+13 4
+Communication &
+Collaboration
+1. Diskusi
+2. Eksperimen/Praktek
+Evaluasi kerja tim
+proyek
+Kolaborasi dan
+teamwork efektif
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 5
+14 4
+Ethics &
+Professionalism
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+Analisis isu etika
+proyek TI
+Penyampaian argumen
+dilakukan secara etis
+dan tepat
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+4, 5
+15 4
+Project Closure &
+Reflection
+Demonstrasi
+Penutupan proyek &
+lessons learned
+Produk dari project
+dapat diselesaikan dan
+Refleksi komprehensif
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Proyek
+2 x 50
+menit
+5
+16 1, 3
+UAS (Evaluasi BK-1
+s.d. BK-10)
+1. Kuis/Evaluasi
+2. Membaca Referensi
+Evaluasi terpadu
+proyek PL
+1. Kehadiran/Keaktifan
+2. UAS
+2 x 50
+menit
+1, 2, 3, 4, 5
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 10 2.0 2.0 3.0 3.0
+b. Kuis 0
+c. Tugas 0
+d. UTS 20 20.0
+e. UAS 20 20.0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50 5.0 15.0 15.0 15.0
+TOTAL 100 7 17 38 38
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60228-Manajemen Proyek (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 11 1870
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 1 360
+4 Membaca Referensi 3 360
+5 Term Paper 0 0
+6 Ceramah 6 280
+7 Diskusi 12 2020
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 2 360
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5250 menit
+Total dalam Jam 87.5 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Wiley. Kerzner, H. (2017). Project Management: A Systems Approach to Planning, Scheduling, and Controlling (12th ed.)
+1.
+Schwalbe, K. (2015). Information Technology Project Management (8th ed.). Cengage Learning
+2.
+Meredith, J. R., & Mantel, S. J. (2014). Project Management: A Managerial Approach (8th ed.)
+3.
+Wiley. Marchewka, J. T. (2016). Information Technology Project Management (5th ed.)
+4.
+Wiley. PMI. (2017). A Guide to the Project Management Body of Knowledge (PMBOK Guide) (6th ed.). Project Management Institute.
+5.
+Ratna Wardani (2025). DIVEXPLORE-3D: Model Pengelolaan Wisata bahari Berbasis Web-3D dengan Pendekatan Design Thinking untuk Pemberdayaan
+6.
+Desa Envodigital. Laporan Penelitian RKLII-LPTK.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Ir. Bekti Wulandari S.Pd.T., M.Pd.
+NIP: 198812242014042002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60228-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

@@ -1,0 +1,454 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Metodologi Penelitian/MKK60301
+Jumlah SKS : 3
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Ratna Wardani M.T.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini memberikan pemahaman tentang pendekatan, jenis, dan prosedur penelitian ilmiah, baik kuantitatif maupun kualitatif. Mahasiswa akan menyusun
+proposal penelitian, merancang instrumen, dan memahami teknik pengumpulan serta analisis data. Mata kuliah ini mendukung CPL 5 dan CPL 10.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar metode ilmiah
+dan peranannya dalam sains dan rekayasa TI
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang konsep dasar
+sains dan rekayasa.
+2
+Mahasiswa mampu mengidentifikasi permasalahan dan
+merumuskan tujuan penelitian
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang konsep dasar
+sains dan rekayasa.
+3 Mahasiswa mampu merancang proposal penelitian
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang dimiliki untuk
+mengambil keputusan yang tepat dalam menyelesaikan suatu permasalahan pekerjaan.
+4 menemukan solusi optimal dalam suatu permasalahan
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang dimiliki untuk
+mengambil keputusan yang tepat dalam menyelesaikan suatu permasalahan pekerjaan.
+5
+Mahasiswa mampu menyusun dan mempresentasikan hasil
+rancangan penelitian secara komunikatif dan etis
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk menyebarluaskan
+ide ke masyarakat dan lingkungan sekitar.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Hakikat
+penelitian TI &
+Informatics
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Mahasiswa menganalisis peran
+penelitian TI sebagai disiplin ilmiah
+dan rekayasa melalui diskusi
+terarah dan refleksi kasus inovasi
+teknologi
+Mampu menjelaskan
+peran penelitian TI
+dalam pengembangan
+algoritma, sistem, atau
+artefak digital secara
+logis
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50
+menit
+7, 8
+2 1
+Metode ilmiah &
+peranannya
+dalam bidang
+penelitian TI
+1. Ceramah
+2. Diskusi
+3.
+Eksperimen/Praktek
+4. Membaca
+Referensi
+Mahasiswa mengkaji kasus nyata
+pelanggaran etika penelitian TI dan
+mendiskusikan dampaknya
+terhadap validitas riset dan artefak
+digital
+Mampu menganalisis
+kasus etika penelitian TI
+dan implikasinya
+terhadap kualitas riset
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50
+menit
+1, 3, 4, 8
+3 2
+Identifikasi
+masalah &
+research gap TI
+1. Ceramah
+2. Diskusi
+3.
+Eksperimen/Praktek
+4. Membaca
+Referensi
+Mahasiswa menelaah artikel jurnal
+TI untuk mengidentifikasi
+keterbatasan solusi teknologi dan
+research gap yang relevan
+Mampu merumuskan
+masalah TI yang
+spesifik dan
+menunjukkan research
+gap berbasis literatur
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50
+menit
+6, 7, 8
+4 2
+Tujuan &
+pertanyaan
+penelitian TI
+1. Ceramah
+2. Diskusi
+3.
+Eksperimen/Praktek
+4. Membaca
+Referensi
+Mahasiswa merumuskan tujuan
+dan pertanyaan penelitian yang
+berorientasi pada pengembangan
+atau perbaikan solusi teknologi
+Tujuan dan RQ
+konsisten dengan
+masalah dan dapat
+diteliti secara
+metodologis
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50
+menit
+1, 2
+5 3
+Konsep studi
+literatur & state
+of the art TI
+1. Ceramah
+2. Diskusi
+3.
+Eksperimen/Praktek
+4. Membaca
+Referensi
+Mengkaji literatur TI (algoritma,
+sistem, metode) untuk memahami
+solusi yang ada
+Literatur relevan,
+mutakhir, dan sesuai
+topik TI
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50
+menit
+1, 6, 8
+6 3
+Analisis state of
+the art &
+research gap TI
+1. Ceramah
+2. Diskusi
+3.
+Eksperimen/Praktek
+4. Membaca
+Referensi
+Membandingkan pendekatan,
+metode, atau teknologi TI untuk
+menemukan research gap
+Research gap jelas,
+logis, dan berbasis
+literatur TI
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50
+menit
+1, 8
+7 3
+Integrasi Bab I-II
+& rancangan
+metodologi TI
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca
+Referensi
+Mengintegrasikan Bab I dan II
+serta merancang pendekatan
+metodologi TI
+Draft koheren dan
+menunjukkan alur logis
+proposal TI
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50
+menit
+1, 8
+8 1, 2, 3
+UTS - Review
+Proposal
+1. Diskusi
+2. Demonstrasi
+3. Tugas/Kerja
+Mandiri
+Mempresentasikan dan merevisi
+proposal berdasarkan umpan balik
+Kemajuan proposal
+terlihat pada kejelasan
+masalah, gap, dan arah
+metodologi
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+3. UTS
+3 x 50
+menit
+1, 2, 6, 7,
+8
+9 4
+Jenis &
+pendekatan
+penelitian TI
+1. Ceramah
+2. Diskusi
+3.
+Eksperimen/Praktek
+4. Membaca
+Referensi
+Menentukan pendekatan riset
+(eksperimental,
+design/constructive, evaluatif)
+sesuai artefak
+Pendekatan tepat dan
+sesuai karakter masalah
+TI
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50
+menit
+6, 7, 8
+10 4
+Data &
+instrumen
+penelitian TI
+1. Ceramah
+2. Diskusi
+3.
+Eksperimen/Praktek
+4. Membaca
+Referensi
+Merancang instrumen teknis
+(dataset, metrik performa, usability)
+Instrumen relevan,
+terukur, dan valid
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50
+menit
+2, 3, 4
+11 4
+Teknik analisis,
+validitas &
+reproducibility TI
+1. Ceramah
+2. Diskusi
+3.
+Eksperimen/Praktek
+4. Membaca
+Referensi
+Merancang strategi analisis,
+validitas, dan reproducibility riset TI
+Strategi analisis dan
+validitas tepat dan dapat
+diterapkan
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50
+menit
+8
+12 5
+Penulisan ilmiah
+proposal TI
+1.
+Eksperimen/Praktek
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+Menyempurnakan narasi proposal
+sesuai kaidah penulisan ilmiah TI
+Penulisan akademik
+jelas, konsisten, dan
+tepat
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50
+menit
+1, 8
+13 5
+Presentasi
+proposal
+penelitian TI
+Demonstrasi
+Simulasi seminar proposal dan
+pertahanan argumentasi teknis
+Presentasi logis,
+komunikatif, dan
+argumentatif
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+3 x 50
+menit
+1, 8
+14 5
+Etika publikasi &
+HKI TI
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Menganalisis plagiarisme kode,
+data, dan HKI dalam penelitian TI
+Pemahaman etika dan
+HKI TI tepat
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50
+menit
+8
+15
+1, 2, 3,
+4, 5
+Finalisasi
+proposal
+penelitian TI
+Tugas/Kerja Mandiri
+Merevisi proposal berdasarkan
+umpan balik menyeluruh
+Proposal utuh,
+konsisten, dan siap
+diimplementasikan
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+3 x 50
+menit
+1, 2, 3, 4,
+5, 6, 7, 8
+16 3, 4, 5
+UAS - Proposal
+Penelitian TI
+1. Demonstrasi
+2. Tugas/Kerja
+Mandiri
+Mempertanggungjawabkan
+proposal secara akademik dan
+teknis
+Proposal valid secara
+metodologis, teknis, dan
+etis
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+3. UAS
+3 x 50
+menit
+1, 2, 3, 4,
+5, 6, 7, 8
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4 CPMK 5
+1. Kognitif
+a. Kehadiran 10 2.0 2.0 2.0 2.0 2.0
+b. Kuis 0
+c. Tugas 0
+d. UTS 20 10.0 10.0
+e. UAS 20 10.0 5.0 5.0
+2. Partisipatif
+a. Studi Kasus 50 10.0 10.0 10.0 10.0 10.0
+b. Team Based Project 0
+TOTAL 100 22 22 22 17 17
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK MKK60301-Metodologi Penelitian (3 sks) = 134.4 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 9 1530
+2 Tugas/Kerja Mandiri 4 2400
+3 Demonstrasi 4 1440
+4 Membaca Referensi 12 1440
+5 Term Paper 0 0
+6 Ceramah 11 360
+7 Diskusi 12 840
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 8010 menit
+Total dalam Jam 133.5 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Creswell, J. W. (2014). Research Design: Qualitative, Quantitative, and Mixed Methods Approaches (4th ed.). SAGE Publications.
+1.
+Sugiyono. (2019). Metode Penelitian Kuantitatif, Kualitatif, dan R&D. Alfabeta.
+2.
+Neuman, W. L. (2014). Social Research Methods (7th ed.). Pearson.
+3.
+Sekaran, U., & Bougie, R. (2016). Research Methods for Business (7th ed.). Wiley.
+4.
+Zikmund, W. G. et al. (2012). Business Research Methods (9th ed.). Cengage Learning.
+5.
+Wardani, R., Sari, TN., Zakaria, M. (2025). DIVEXPLORE-3D: Model Pengelolaan Wisata Bahari Berbasis Web-3D dengan Pendekatan Design Thinking
+6.
+untuk Pengembangan Desa Envodigital. Laporan Penelitian RKLI.
+zobel, J. (2014). writing for Computer Science. Springer-Verlag London Ltd. is part of Springer Science+Business Media
+7.
+Ghezzi, C. (2020). Being a Researcher an Informatics Perspective. Springer-Verlag London Ltd. is part of Springer Science+Business Media
+8.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Ratna Wardani M.T.
+NIP: 197012182005012001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-MKK60301-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

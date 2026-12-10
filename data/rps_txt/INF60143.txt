@@ -1,0 +1,406 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Desain Komunikasi Visual/INF60143
+Jumlah SKS : 1
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Pipit Utami S.Pd.T., M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+d
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar, prinsip, dan elemen
+desain komunikasi visual secara teoritis dan kritis.
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang konsep
+dasar sains dan rekayasa.
+2
+Mahasiswa mampu menganalisis fungsi, makna, dan konteks visual dalam
+berbagai media komunikasi berdasarkan teori desain.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang dimiliki
+untuk mengambil keputusan yang tepat dalam menyelesaikan suatu
+permasalahan pekerjaan.
+3
+Mahasiswa mampu mengevaluasi karya desain komunikasi visual dengan
+pendekatan estetika, semiotika, dan komunikasi visual.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang dimiliki
+untuk mengambil keputusan yang tepat dalam menyelesaikan suatu
+permasalahan pekerjaan.
+4
+Mahasiswa mampu mengidentifikasi perkembangan teori dan isu
+kontemporer dalam bidang desain komunikasi visual secara ilmiah.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/
+Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengantar mata
+kuliah, ruang
+lingkup DKV,
+kontrak belajar
+1. Ceramah
+2. Diskusi
+Mahasiswa mengikuti penjelasan
+dosen mengenai ruang lingkup DKV,
+posisi DKV dalam industri kreatif,
+serta sistem dan kontrak
+perkuliahan. Mahasiswa berdiskusi
+mengenai persepsi awal tentang
+desain komunikasi visual.
+Mahasiswa mampu
+menjelaskan ruang lingkup
+DKV serta menunjukkan
+partisipasi aktif dalam
+diskusi awal.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+2 1
+Konsep dasar
+komunikasi visual
+dan model
+komunikasi
+Ceramah
+Mahasiswa mengikuti penjelasan
+dosen mengenai konsep komunikasi
+visual dan model komunikasi.
+Mahasiswa menganalisis contoh
+pesan visual sederhana dalam
+berbagai media.
+Mahasiswa mampu
+menjelaskan konsep
+komunikasi visual dan
+mengidentifikasi unsur
+komunikasi dalam contoh
+yang diberikan.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+3 1
+Elemen desain
+(warna, tipografi,
+garis, bentuk, ruang,
+tekstur)
+Ceramah
+Mahasiswa mengikuti penjelasan
+dosen mengenai elemen desain.
+Mahasiswa mengidentifikasi dan
+mendiskusikan elemen desain pada
+karya visual yang ditampilkan.
+Mahasiswa mampu
+mengidentifikasi dan
+menjelaskan fungsi elemen
+desain dalam suatu karya
+visual.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+4 1
+Prinsip desain dan
+Gestalt
+Ceramah
+Mahasiswa mengikuti penjelasan
+dosen mengenai prinsip desain dan
+teori Gestalt. Mahasiswa
+menganalisis komposisi layout
+berdasarkan prinsip yang dipelajari.
+Mahasiswa mampu
+menjelaskan prinsip desain
+dan menunjukkan
+penerapannya dalam
+analisis karya.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+5 2
+Fungsi komunikasi
+visual dan konteks
+audiens
+Ceramah
+Mahasiswa mengikuti penjelasan
+dosen mengenai fungsi komunikasi
+visual dan segmentasi audiens.
+Mahasiswa menganalisis
+poster/iklan berdasarkan konteks
+dan target audiens.
+Mahasiswa mampu
+menganalisis fungsi dan
+konteks visual secara
+argumentatif.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+6 2
+Psikologi warna dan
+tipografi
+Ceramah
+Mahasiswa mengikuti penjelasan
+dosen mengenai makna warna dan
+tipografi. Mahasiswa
+membandingkan dua karya desain
+berdasarkan aspek warna dan
+tipografi.
+Mahasiswa mampu
+menjelaskan makna visual
+berdasarkan teori psikologi
+warna dan tipografi.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+7 2
+Branding dan
+identitas visual
+Ceramah
+Mahasiswa mengikuti penjelasan
+dosen mengenai konsep branding
+dan sistem identitas visual.
+Mahasiswa menganalisis konsistensi
+identitas visual suatu brand.
+Mahasiswa mampu
+menganalisis hubungan
+antara desain dan
+positioning brand.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+8 2
+Metode analisis
+desain dan
+pengantar semiotika
+Ceramah
+Mahasiswa mengikuti penjelasan
+dosen mengenai pendekatan
+semiotika visual. Mahasiswa
+melakukan latihan analisis makna
+tanda visual pada suatu karya
+desain.
+Mahasiswa mampu
+mengidentifikasi makna
+denotatif dan konotatif
+dalam desain.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+9 3
+Estetika dalam
+desain dan kriteria
+evaluasi
+Ceramah
+Mahasiswa mengikuti penjelasan
+dosen mengenai pendekatan
+estetika dalam evaluasi desain.
+Mahasiswa mengevaluasi karya
+desain berdasarkan kriteria yang
+disepakati.
+Mahasiswa mampu
+mengevaluasi karya desain
+menggunakan pendekatan
+estetika dan komunikasi
+visual.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+10 3
+Design thinking
+dalam DKV
+Ceramah
+Mahasiswa mengikuti penjelasan
+dosen mengenai tahapan design
+thinking. Mahasiswa berlatih
+merumuskan masalah desain
+berdasarkan studi kasus.
+Mahasiswa mampu
+merumuskan masalah
+desain secara jelas dan
+argumentatif.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+11 3
+Strategi redesain
+dan pengembangan
+konsep
+Ceramah
+Mahasiswa mengikuti penjelasan
+dosen mengenai strategi redesain.
+Mahasiswa menyusun konsep awal
+redesain berdasarkan hasil analisis.
+Mahasiswa mampu
+menyusun konsep redesain
+yang relevan dengan
+permasalahan yang
+ditemukan.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+12 3
+Refleksi dan validasi
+solusi desain
+Ceramah
+Mahasiswa mempresentasikan
+progres Tugas 1 dan menerima
+umpan balik. Mahasiswa merevisi
+konsep berdasarkan refleksi dan
+diskusi.
+Mahasiswa mampu
+mengevaluasi dan
+memperbaiki solusi desain
+secara reflektif.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+13 4
+Isu kontemporer
+DKV (AI design,
+sustainability, digital
+culture)
+Ceramah
+Mahasiswa mengikuti penjelasan
+dosen mengenai isu kontemporer
+dalam DKV. Mahasiswa
+mendiskusikan artikel ilmiah terkait
+perkembangan desain.
+Mahasiswa mampu
+mengidentifikasi dan
+menjelaskan isu
+kontemporer dalam DKV
+secara ilmiah.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+14 4
+Perkembangan teori
+desain modern dan
+postmodern
+Ceramah
+Mahasiswa mengikuti penjelasan
+dosen mengenai perkembangan
+teori desain. Mahasiswa
+mempresentasikan ringkasan kajian
+literatur.
+Mahasiswa mampu
+menjelaskan perkembangan
+teori desain secara
+sistematis dan berbasis
+referensi.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1
+15 2, 3
+Presentasi Tugas 1
+(Analisis dan
+Redesain DKV)
+Ceramah
+Mahasiswa mempresentasikan hasil
+analisis dan redesain secara
+individu. Mahasiswa menanggapi
+pertanyaan dan masukan dari dosen
+serta teman sejawat.
+Mahasiswa mampu
+mengintegrasikan teori,
+analisis, dan evaluasi dalam
+presentasi yang
+argumentatif.
+Presentasi
+1 x 50
+menit
+1
+16
+1, 2, 3,
+4
+UAS (analisis studi
+kasus desain)
+Tugas/Kerja
+Mandiri
+Mahasiswa mengerjakan ujian akhir
+berupa analisis kritis terhadap studi
+kasus desain dengan
+mengintegrasikan teori yang telah
+dipelajari.
+Mahasiswa mampu
+mengintegrasikan konsep,
+analisis, evaluasi, dan isu
+kontemporer dalam jawaban
+esai secara komprehensif.
+UAS
+1 x 50
+menit
+1
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 0
+c. Tugas 0
+d. UTS 0
+e. UAS 50 10.0 10.0 15.0 15.0
+2. Partisipatif
+a. Studi Kasus 50 10.0 10.0 15.0 15.0
+b. Team Based Project 0
+TOTAL 100 20 20 30 30
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60143-Desain Komunikasi Visual (1 sks) = 44.8 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 1 600
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 15 1500
+7 Diskusi 1 600
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 2700 menit
+Total dalam Jam 45 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+sd
+1.
+sd
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Pipit Utami S.Pd.T., M.Pd.
+NIP: 198804222014042001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60143-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

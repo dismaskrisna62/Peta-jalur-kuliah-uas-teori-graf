@@ -1,0 +1,243 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Pemrograman Visual/INF60220
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Ramadhana Setiyawan M.Cs.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Pemrograman Visual, berbobot 2 sks, berisikan pengenalan lingkungan software IDE Visual Basic dan Visual Studio yang digunakan untuk
+pemrograman visual Mata kuliah ini membahas tentang penggunanan Visual Studio IDE untuk membuat dan mengaplikasikan Object Oriented Programming
+termasuk didalamnya : Controls, componen, wizard; Language construcs and structure: Variables, assiggnment, arithmetic, selection, repetition, arrays, function;
+Advance controls: Frames, Labels, Boxes dan yan glainnya; String: Orperasi dan formatting Topik yang dibahas juga meliputi, Classes, Object, Methode, GUI
+Programming, Graphics, Database, XML, Web Pages and Internet Tujuannya mahasiswa mampu membuat program aplikasi sederhana hingga aplikasi komplek
+menggunakan konsep Visual Programming
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan paradigma pemrograman visual dan
+event-driven dalam pengembangan aplikasi GUI (Graphical User
+Interface) menggunakan platform .NET.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+2
+Mahasiswa mampu membangun dan menata antarmuka pengguna (UI)
+yang statis maupun responsif menggunakan bahasa markup XAML
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+3
+Mahasiswa mampu menerapkan pola desain (seperti MVVM) dan teknik
+data binding untuk memisahkan logika dari antarmuka dan mengelola
+data secara efisien
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+4
+Mahasiswa mampu menghubungkan aplikasi visual dengan sumber data
+eksternal, seperti database lokal atau API, untuk menampilkan dan
+memanipulasi data secara dinamis.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian Bentuk/ Metode Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Pengantar Pemrograman Visual
+1. Ceramah
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1
+2 1 Tipe dan Struktur Data
+1. Ceramah
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+3 1, 2 Percabangan Visual
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+4 1, 2
+Kontrol Applikasi dan Program
+Kalkulator
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1, 2
+5 1, 2 Aplikasi Perulangan
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+6 1, 2 Kontrol Environment
+1. Diskusi
+2. Demonstrasi
+3. Eksperimen/Praktek
+4. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+7 1, 2
+Kontrol Aplikasi dan Program
+Kalkulator
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+8 2, 3 Array dan Storage
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. UTS
+2 x 50 menit 1, 3
+9 2, 4
+Perbedaan IDE dan "Stand
+Alone"
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+10 3, 4
+aplikasi kompleks dengan visual
+programming
+1. Ceramah
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2, 3
+11 3, 4 Pengantar MIT APP Inventor
+1. Ceramah
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 2, 3
+12 3, 4
+Perancangan dan Pembangunan
+Aplikasi Desktop
+1. Ceramah
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 2, 3
+13 2, 3 Prototipe Aplikasi Desktop
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 2, 3
+14 3, 4 Umpan Balik Aplikasi Desktop
+1. Ceramah
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 2, 3
+15 2, 3, 4 Proyek Akhir
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+4. Proyek
+2 x 50 menit 1, 2, 3
+16 2, 3, 4 Proyek Akhir
+1. Diskusi
+2. Demonstrasi
+3. Eksperimen/Praktek
+4. Tugas/Kerja Mandiri
+5. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+4. Proyek
+5. UAS
+2 x 50 menit 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 5
+c. Tugas 15
+d. UTS 10
+e. UAS 15
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60220-Pemrograman Visual (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 10 1220
+2 Tugas/Kerja Mandiri 2 650
+3 Demonstrasi 15 1000
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 14 820
+7 Diskusi 4 1240
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 2 230
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5160 menit
+Total dalam Jam 86 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Rh Sianipar, Visual Basic .NET Untuk Programmer, Andi Offset, 2019.
+1.
+Learn?WPF?MVVM - XAML, C# and the MVVM Pattern - Arnaud Weil. Lulu Press, 2017.
+2.
+.NET?MAUI?Cookbook: Build a full?featured app swiftly with MVVM, CRUD, AI, authentication, real?time updates, and more - Alexander Russkov. Packt
+3.
+Publishing Ltd., 2024.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Ramadhana Setiyawan M.Cs.
+NIP: 1199801182023091085
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60220-2025-1-I.1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

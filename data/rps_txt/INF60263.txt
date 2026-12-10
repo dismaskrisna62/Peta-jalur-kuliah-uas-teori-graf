@@ -1,0 +1,295 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Analisis Algoritma/INF60263
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Zaenal Mustofa M.Kom.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata Kuliah Analisis Algoritma memiliki bobot 2 SKS, membahas mengenai desain dan analisis algoritma. Materi mata kuliah analisis Algoritma meliputi
+kompleksitas algoritma, efektivitas waktu, notasi asimtotik, algoritma greedy (exhaustive search, knapsack, minimum spanning tree, algoritma jalur terpendek,
+algoritma huffman), algoritma divide and conquer (closest pair) dan dynamic programming. Metode perkuliahan berupa ceramah, diskusi dan studi kasus.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menganalisis kompleksitas algoritma dan
+efektivitas algoritma dalam notasi asimtotik
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang konsep dasar
+sains dan rekayasa.
+2
+Mahasiswa mampu menganalisis algoritma greedy yang meliputi
+exhaustive search, knapsack problem, minimum spanning tree,
+algoritma jalur terpendek, dan algotima huffman
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang dimiliki untuk
+mengambil keputusan yang tepat dalam menyelesaikan suatu permasalahan
+pekerjaan.
+3
+Mahasiswa mampu menganalisis algoritma divide and conquer dan
+penerapannya dalam algoritma closest pair
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+4
+Mahasiswa mampu menganalisis algoritma dynamic programming
+untuk
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator Penilaian
+Teknik
+Penilaian
+Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1
+1, 2, 3,
+4
+Lingkup Materi, Kontrak
+Perkuliahan, Pendahuluan
+Ceramah
+Mahasiswa dapat memehami
+pengertian dan konseop kompleksitas
+algoritma
+1. Tugas
+2. Presentasi
+2 x 50
+menit
+1, 2
+2
+1, 2, 3,
+4
+Efektifias waktu dan
+kompleksitas waktu (time
+complexity) algoritma
+Ceramah Tugas
+2 x 50
+menit
+1
+3
+1, 2, 3,
+4
+Notasi asimtotik (Notasi Big-
+O)
+1. Ceramah
+2. Diskusi
+Mahasiswa dapat menganalisis
+kompleksitas algoritma dalam notasi
+asimtotik
+Tugas
+2 x 50
+menit
+1
+4
+1, 2, 3,
+4
+Penjelasan algoritma greedy
+1. Ceramah
+2. Diskusi
+Mahasiswa dapat menjelaskan konsep
+algoritma greedy
+Tugas
+2 x 50
+menit
+1, 2
+5 1, 2
+Pendalaman Kompleksitas
+Algoritma, Kompleksitas
+Waktu Asimptotik, Algoritma
+Greedy (Kuis)
+Diskusi
+Mahasiswa dapat menganalisis
+algoritma exhaustive search dan
+knapsack problem
+Kuis
+2 x 50
+menit
+1, 2
+6 2 Algoritma Greedy lanjutan
+1. Ceramah
+2. Diskusi
+Mahasiswa dapat menganalisis
+algoritma pohon merentang minimum
+(minimum spanning tree)
+Tugas
+2 x 50
+menit
+1, 2
+7 2
+Algoritma Exhaustive Search,
+???Knapsack Problem,
+???Minimum Spanning Tree,
+???Shortest Path,
+???Algoritma Huffman
+1. Ceramah
+2. Diskusi
+Mahasiswa dapat menganalisis
+algoritma jalur terpendek (shortest
+path)
+Tugas
+2 x 50
+menit
+1, 2
+8 3 Algoritma Divide and Conquer
+1. Ceramah
+2. Diskusi
+Mahasiswa dapat menganalisis
+algoritma huffman
+Studi Kasus
+2 x 50
+menit
+1, 2
+9 3, 4
+Algoritma Traversal di dalam
+Graf
+1. Ceramah
+2. Diskusi
+Mahasiswa dapat menjelaskan
+algoritma divide and conquer
+Studi Kasus
+2 x 50
+menit
+1, 2
+10 3, 4 UTS secara Daring
+1. Ceramah
+2. Diskusi
+Mahasiswa dapat membedakan
+algoritma greedy dan algoritma divide
+and conquer
+UTS
+2 x 50
+menit
+1, 2
+11 3, 4
+Algoritma Traversal di dalam
+Graf lanjutan
+1. Ceramah
+2. Diskusi
+Mahasiswa dapat menganalisis
+algoritma pengurutan dan pencarian
+dengan konsep divide and conquer
+(quick sort, merge sort, insertion sort,
+binary search)
+Studi Kasus
+2 x 50
+menit
+1, 2
+12 3, 4
+Pendalaman Algoritma
+Traversal di dalam Graf
+Diskusi
+Mahasiswa dapat menganalisis
+algoritma closest pair (algoritma
+pasangan terdekat)
+1. Kuis
+2. Studi
+Kasus
+2 x 50
+menit
+1, 2
+13 3, 4 Pewarnaan Graf
+1. Ceramah
+2. Diskusi
+Mahasiswa dapat menjelaskan
+algoritma dynamic programming
+Studi Kasus
+2 x 50
+menit
+1, 2
+14 3, 4
+Dinamic Programming dengan
+Multistage Graph
+1. Ceramah
+2. Diskusi
+Mahasiswa dapat membedakan
+algoritma greedy dan algoritma divide
+and conquer
+Studi Kasus
+2 x 50
+menit
+1, 2
+15 4
+Menyelesaikan permasalahan
+Multistage Graph
+1. Ceramah
+2. Diskusi
+Mahasiswa dapat menganalisis
+algoitma dynamic programming dalam
+multistage graph
+1. Tugas
+2. Studi
+Kasus
+2 x 50
+menit
+1, 2
+16 4 Refleksi Analisis Algoritma
+1. Ceramah
+2. Diskusi
+Mahasiswa dapat menganalisis
+algoritma Travelling Salesperson
+Problem
+Studi Kasus
+2 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 0
+c. Tugas 50 25.0 25.0
+d. UTS 0
+e. UAS 0
+2. Partisipatif
+a. Studi Kasus 50 50.0
+b. Team Based Project 0
+TOTAL 100 0 25 0 75
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60263-Analisis Algoritma (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 14 1400
+7 Diskusi 14 8400
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 9800 menit
+Total dalam Jam 163.33 jam
+Keterangan: Beban kerja mahasiswa berlebih.
+F. REFERENSI
+Panneerselvam, R. (2016). Design and Analysis of Algorithms. PHI Learning Pvt. Ltd.
+1.
+Levitin, Anany. (2011). Introduction to the Design and Analysis of Algorithms . Pearson, London.
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Zaenal Mustofa M.Kom.
+NIP: 199101232023211010
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60263-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

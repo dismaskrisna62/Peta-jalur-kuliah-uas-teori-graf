@@ -1,0 +1,391 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Jaringan Terdistribusi/INF60259
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Rangga Bayu Rinawan S.Pd., M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Jaringan Terdistribusi, berbobot 2 sks, Mata kuliah ini bertujuan untuk memberikan konsep komunikasi Jaringan Client-Server, Protokol Standar untuk
+Open Systems, Interkoneksi Jaringan baik lokal, Internet, maupun wireless dan bergerak, Pengenalan Jaringan Terdistribusi, Komputasi Terdistribusi dan
+Bahayanya, Middleware standar yang sering digunakan dalam membangun aplikasi sistem terdistribusi seperti Common Object Request Broker Architecture
+(CORBA), Remote Method Invocations (RMI), Remote Procedure Call (RPC), dan Distributed Common Object Model (DCOM), Pengenalan Basis Data
+Terdistribusi, Strategi Pengolahan Data Terdistribusi dan Pengaruh Pengolahan Terdistribusi pada Organisasi, Manajemen QoS, dan Keamanan Jaringan.
+Tujuannya mahasiswa dapat memahami konsep komunikasi teknis Jaringan Client-Server.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu mendeskripsikan arsitektur perangkat lunak yang
+digunakan serta protokol standar yang digunakan dalam jaringan
+terdistribusi
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+2
+Mahasiswa mampu mendeskripsikan konsep keamanan jaringan
+beserta aplikasinya dalam jaringan terdistribusi
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+3
+Mahasiswa mampu menerapkan konsep manajemen QoS untuk
+mendukung aplikasi sistem terdistribusi
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+4
+Mahasiswa mampu memperjelas Transactions and Concurrency
+Control untuk mendukung aplikasi sistem terdistribusi
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Kontrak perkuliahan, pendahuluan, ruang
+lingkup jaringan terdistribusi, capaian
+pembelajaran, sistem penilaian, dan
+gambaran umum sistem terdistribusi
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1, 3
+2 1
+Pengenalan sistem terdistribusi, definisi
+sistem terdistribusi, karakteristik sistem
+terdistribusi, tujuan sistem terdistribusi,
+contoh penerapan sistem terdistribusi,
+serta kelebihan dan tantangan sistem
+terdistribusi.
+1. Ceramah
+2. Diskusi
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 3
+3 1
+Arsitektur jaringan terdistribusi, model
+arsitektur sistem terdistribusi, client-
+server, peer-to-peer, multi-tier
+architecture, middleware, serta peran
+komponen perangkat lunak dalam
+komunikasi sistem terdistribusi.
+Ceramah
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+4 1
+Rangkaian sistem terdistribusi, komponen
+penyusun sistem terdistribusi, hubungan
+antar node, komunikasi antar proses,
+layanan sistem terdistribusi, serta pola
+interaksi antar komponen dalam jaringan
+terdistribusi.
+1. Ceramah
+2. Membaca
+Referensi
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+5 1
+Infrastruktur jaringan dan internetworking,
+konsep Internet dan Web, arsitektur
+protokol jaringan, model komunikasi
+jaringan, standardisasi protokol, serta
+peran protokol standar dalam mendukung
+komunikasi pada jaringan terdistribusi.
+1. Ceramah
+2. Demonstrasi
+1.
+Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 3
+6 1
+Penamaan entitas dalam sistem
+terdistribusi, konsep pengalamatan,
+identifikasi node, layanan penamaan,
+name service, directory service, DNS,
+serta mekanisme pencarian dan
+pemetaan nama ke alamat dalam jaringan
+terdistribusi.
+1. Ceramah
+2. Demonstrasi
+3.
+Eksperimen/Praktek
+1.
+Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 3
+7 1
+Ujian Tengah Semester mengenai
+pengantar sistem terdistribusi, arsitektur
+jaringan terdistribusi, komponen sistem
+terdistribusi, infrastruktur jaringan dan
+internetworking, Internet/Web, arsitektur
+protokol, standardisasi protokol,
+penamaan entitas, dan pengalamatan.
+Kuis/Evaluasi UTS
+2 x 50
+menit
+1, 2, 3
+8 1, 3
+Socket programming, konsep komunikasi
+client-server, TCP socket, UDP socket,
+mekanisme pengiriman dan penerimaan
+data, koneksi antar proses pada sistem
+terdistribusi, serta analisis sederhana
+terhadap performa komunikasi jaringan.
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+9 4
+Sinkronisasi waktu pada sistem
+terdistribusi, konsep physical clock dan
+logical clock, global state, konsistensi
+keadaan sistem, snapshot pada sistem
+terdistribusi, serta Snapshot Algorithm
+Chandy-Lamport.
+Ceramah
+Mahasiswa mampu
+Mendeskripsikan
+konsep keamanan
+jaringan beserta
+aplikasinya dalam
+jaringan terdistribusi.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+10 4
+Koordinasi pada sistem terdistribusi,
+mekanisme koordinasi antar proses,
+kegagalan koordinasi, pendeteksian
+kegagalan, konsep mutual exclusion,
+critical section, serta algoritma mutual
+exclusion pada sistem terdistribusi.
+Ceramah
+Mahasiswa mampu
+Mendeskripsikan
+konsep keamanan
+jaringan beserta
+aplikasinya dalam
+jaringan terdistribusi
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+11 1, 3
+Model pemrograman pada sistem
+terdistribusi, komunikasi antar proses,
+remote procedure call, remote method
+invocation, message passing, middleware,
+serta hubungan model pemrograman
+dengan performa dan kualitas layanan
+aplikasi terdistribusi.
+1. Ceramah
+2. Demonstrasi
+Mahasiswa mampu
+Mendeskripsikan
+konsep keamanan
+jaringan beserta
+aplikasinya dalam
+jaringan terdistribusi
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+12 2
+Mekanisme dan teknik keamanan
+jaringan, jenis-jenis keamanan jaringan,
+autentikasi, otorisasi, enkripsi, integritas
+data, keamanan komunikasi pada sistem
+terdistribusi, serta konsep keamanan pada
+Andrew File System/AFS.
+Ceramah
+Mahasiswa mampu
+Mendeskripsikan
+konsep keamanan
+jaringan beserta
+aplikasinya dalam
+jaringan terdistribusi
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2, 3
+13 1, 4
+Pengertian Distributed File System/DFS,
+spesifikasi DFS, karakteristik DFS,
+arsitektur DFS, mekanisme akses file
+terdistribusi, transparansi lokasi, replikasi
+data, konsistensi data, serta ide-ide
+perancangan DFS.
+Ceramah
+Mahasiswa mampu
+Menerapkan konsep
+manajemen QoS
+untuk mendukung
+aplikasi sistem
+terdistribusi.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2
+14 1, 2, 4
+Sun Network File System/NFS, konsep
+dasar NFS, arsitektur NFS, mekanisme
+client-server pada NFS, protokol
+komunikasi NFS, mounting file system,
+akses file jarak jauh, keamanan akses
+pada NFS, konsistensi data, serta
+pengendalian akses bersama pada sistem
+file terdistribusi.
+Ceramah
+Mahasiswa mampu
+Menerapkan konsep
+manajemen QoS
+untuk mendukung
+aplikasi sistem
+terdistribusi.
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2
+15 1, 3
+Mekanisme komputasi terdistribusi,
+konsep komputasi bergerak, arsitektur
+komputasi terdistribusi dan bergerak,
+komunikasi pada lingkungan mobile
+distributed system, tantangan mobilitas,
+skalabilitas, ketersediaan layanan, serta
+manajemen QoS pada aplikasi sistem
+terdistribusi.
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+3. Kuis/Evaluasi
+Mahasiswa mampu
+Menerapkan konsep
+manajemen QoS
+untuk mendukung
+aplikasi sistem
+terdistribusi
+1.
+Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 2, 3
+16 2, 3, 4
+Ujian Akhir Semester mengenai
+keamanan jaringan pada sistem
+terdistribusi, Andrew File System/AFS,
+Distributed File System/DFS, Sun Network
+File System/NFS, sinkronisasi waktu,
+global state, snapshot algorithm,
+koordinasi proses, mutual exclusion,
+concurrency control, komputasi
+terdistribusi dan bergerak, serta
+manajemen QoS pada aplikasi sistem
+terdistribusi.
+Kuis/Evaluasi
+Mahasiswa mampu
+Menerapkan konsep
+manajemen QoS
+untuk mendukung
+aplikasi sistem
+terdistribusi
+UAS
+2 x 50
+menit
+1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 1.0 1.0 1.0 2.0
+b. Kuis 10 2.0 3.0 2.0 3.0
+c. Tugas 10 3.0 2.0 3.0 2.0
+d. UTS 10 3.0 3.0 2.0 2.0
+e. UAS 15 2.0 2.0 5.0 6.0
+2. Partisipatif
+a. Studi Kasus 50 10.0 10.0 15.0 15.0
+b. Team Based Project 0
+TOTAL 100 21 21 28 30
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60259-Jaringan Terdistribusi (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 1 170
+2 Tugas/Kerja Mandiri 1 600
+3 Demonstrasi 4 1440
+4 Membaca Referensi 1 120
+5 Term Paper 0 0
+6 Ceramah 14 1400
+7 Diskusi 2 1200
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 3 540
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5470 menit
+Total dalam Jam 91.17 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Andrews, G. R., (2000), Foundations of multithread, parallel, and distributed programming. USA: Addison Wesley.
+1.
+Hariri, S., Parasher, M., (2004). Tools and Environments for Parallel and Distributed Computing. New Jersey: John Wiley & Sons.
+2.
+Coulouris, D., Dollimore, J., and Kindberg, T., (2001), Distributed Systems: Concept and Design, 3rd ed. Harlow, England: Addison-Wesley.
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Rangga Bayu Rinawan S.Pd., M.Pd.
+NIP: 1199210232023091074
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60259-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peta Jalur Kuliah — Presentasi + Simulasi (UAS Teori Graf, Kelompok 7)</title>
+<link rel="stylesheet" href="deck.css?v=8">
+</head>
+<body>
+<div id="progress"></div>
+<div id="stage"><div id="deck">
+
+<!-- ================================================================ 1. Judul -->
+<section class="slide dark" data-title="Judul" data-amb="dark">
+  <img class="deco" src="assets/img/molekul-a.svg" data-box="15.59 -0.71 6.48 7.78" alt="">
+  <img class="deco" src="assets/img/jaringan-orang.svg" data-box="11.54 2.09 6.32 6.32" alt="">
+  <img class="deco" src="assets/img/molekul-b.svg" data-box="-1.81 5.01 7.85 6.57" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="1.42 0.64 1.99 1.09" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="3.55 0.64 1.99 1.09" alt="">
+  <p class="eyebrow" data-box="1.27 1.95 9 0.5">UAS Teori Graf · Kelompok 7</p>
+  <h1 class="h" data-box="1.27 2.5 9.6 1.6" data-pt="80">Peta Jalur Kuliah</h1>
+  <p data-box="1.27 4.15 9.4 1.3" data-pt="24" style="line-height:1.1">Analisis jaringan prasyarat Kurikulum 2025<br>S1 Teknologi Informasi FT UNY dengan teori graf</p>
+  <div data-box="1.27 6.25 10.1 2.65" style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+    <div class="card navy2"><p class="b" data-pt="20">Lutfi Dwi Agustian</p><p class="t-sky" data-pt="16">NIM 25051130038</p></div>
+    <div class="card navy2"><p class="b" data-pt="20">Dismas Krisna Brata</p><p class="t-sky" data-pt="16">NIM 25051130037</p></div>
+    <div class="card navy2"><p class="b" data-pt="20">Muhammad Cena</p><p class="t-sky" data-pt="16">NIM 25051130032</p></div>
+    <div class="card navy2"><p class="b" data-pt="20">Serafin Adhilang Abimanyu</p><p class="t-sky" data-pt="16">NIM 25051130025</p></div>
+  </div>
+  <p class="hint" data-box="1.27 10.3 12 0.4">← → atau klik untuk berpindah slide · O ringkasan · F layar penuh</p>
+</section>
+
+<!-- ================================================================ 2. Permasalahan -->
+<section class="slide light" data-title="Permasalahan & tujuan">
+  <img class="deco molc" src="assets/img/molekul-c.svg" data-box="15.79 -0.82 5.62 6.75" alt="">
+  <div data-box="0 0 8.43 11.25" style="background:var(--navy)"></div>
+  <div class="dg" data-dg="s2" data-box="0 0 8.43 11.25"></div>
+  <button class="try" data-sim="tab=cek&sem=1&gagal=INF60202" data-label="Cek mata kuliahku · gagal Pemrograman 1" data-box="0.9 10.25 5 0.6">Coba di simulasi</button>
+  <p class="eyebrow" data-box="10.0 1.3 9 0.5">Permasalahan</p>
+  <h2 class="h" data-box="10.0 1.85 8.4 2.7" data-pt="50">Gagal satu mata kuliah, lulusnya mundur?</h2>
+  <div data-box="10.0 4.75 7.2 1.3" style="display:flex;gap:60px">
+    <div><p class="big t-blue" data-pt="44">103</p><p class="t-muted" data-pt="16">mata kuliah</p></div>
+    <div><p class="big t-blue" data-pt="44">150</p><p class="t-muted" data-pt="16">SKS</p></div>
+    <div><p class="big t-blue" data-pt="44">8</p><p class="t-muted" data-pt="16">semester</p></div>
+  </div>
+  <div class="card navy stack" data-box="10.0 6.35 9.0 4.05">
+    <p class="b t-cyan" data-pt="18">TUJUAN ANALISIS</p>
+    <div class="row"><span class="badge" style="width:53px;height:53px">1</span><p data-pt="18">Menemukan mata kuliah paling kritis dan rantai prasyarat terpanjang</p></div>
+    <div class="row"><span class="badge" style="width:53px;height:53px">2</span><p data-pt="18">Mensimulasikan dampak gagal mata kuliah terhadap waktu lulus</p></div>
+    <div class="row"><span class="badge" style="width:53px;height:53px">3</span><p data-pt="18">Menyajikannya sebagai simulasi web untuk mahasiswa</p></div>
+  </div>
+</section>
+
+<!-- ================================================================ 3. Sumber data -->
+<section class="slide light" data-title="Sumber data">
+  <img class="deco molc" src="assets/img/molekul-c.svg" data-box="9.46 5.24 8.99 10.79" alt="">
+  <img class="deco molc" src="assets/img/molekul-c.svg" data-box="15.78 -1.67 6.18 7.42" alt="">
+  <p class="eyebrow" data-box="1.96 1.55 9 0.5">Sumber data</p>
+  <h2 class="h" data-box="1.96 2.1 7.4 2.2" data-pt="60">Data resmi, prasyarat kosong</h2>
+  <div class="card navy" data-box="1.96 4.75 7.0 5.3" style="padding:40px 46px">
+    <p class="b t-cyan" data-pt="22">Struktur kurikulum</p>
+    <p data-pt="17">ti.ft.uny.ac.id/id/kurikulum</p><p class="t-sky" data-pt="17">Web scraping · 103 MK · 150 SKS</p>
+    <p class="b t-cyan" data-pt="22" style="margin-top:110px">94 RPS (PDF)</p>
+    <p data-pt="17">Google Drive, ditautkan di halaman yang sama</p><p class="t-sky" data-pt="17">Unduh otomatis + ekstraksi teks</p>
+  </div>
+  <p class="t-muted" data-box="10.1 1.3 9.3 0.4" data-pt="15">Kutipan RPS Pemrograman 2 (INF60209)</p>
+  <img class="float" src="assets/img/rps-pemrograman2.png" data-box="10.1 1.85 9.3 1.69" style="border:1px solid #D5E6EE" alt="Kutipan RPS Pemrograman 2: baris Mata Kuliah Prasyarat berisi tanda strip">
+  <div class="card navy" data-box="10.1 4.0 4.5 3.75" style="padding:30px 38px">
+    <p class="big t-cyan" data-pt="54">94 / 94</p><p data-pt="17" style="margin-top:40px">RPS menulis “Mata Kuliah Prasyarat: –”</p>
+  </div>
+  <div class="card pale" data-box="14.9 4.0 4.5 3.75" style="padding:30px 38px">
+    <p class="big t-navy" data-pt="54">100%</p><p data-pt="17" style="margin-top:40px">kode, SKS, dan semester RPS cocok dengan tabel kurikulum</p>
+  </div>
+  <div class="card pale emph" data-box="10.1 8.1 9.3 1.5" style="display:flex;align-items:center;padding:0 38px">
+    <p data-pt="16"><b class="t-navy">Contoh:</b> Pemrograman 2 jelas lanjutan Pemrograman 1, tetapi prasyaratnya tetap “–”. Sisi harus kami modelkan sendiri (slide 7).</p>
+  </div>
+</section>
+
+<!-- ================================================================ 4. Pemodelan graf -->
+<section class="slide light" data-title="Pemodelan graf">
+  <img class="deco molc" src="assets/img/molekul-c.svg" data-box="8.4 7.88 3.75 4.5" alt="">
+  <img class="deco molc" src="assets/img/molekul-c.svg" data-box="-0.96 -1.53 3.75 4.5" alt="">
+  <div data-box="10.77 0 9.23 11.25" style="background:var(--navy)"></div>
+  <div class="dg" data-dg="s4" data-box="10.77 0 9.23 11.25"></div>
+  <button class="try" data-sim="tab=graf&view=wajib" data-label="Peta mata kuliah wajib" data-box="14.6 10.35 5 0.6">Buka peta lengkap</button>
+  <p class="eyebrow" data-box="2.15 1.45 9 0.5">Pemodelan graf</p>
+  <h2 class="h" data-box="2.15 2.0 8.2 1.7" data-pt="60">Kurikulum sebagai graf</h2>
+  <div data-box="2.15 3.95 7.95 0.7" style="display:flex;gap:19px">
+    <span class="pill" style="background:var(--cyan);color:var(--navy);width:235px;height:67px;font-size:23px">Berarah</span>
+    <span class="pill" style="background:var(--cyan);color:var(--navy);width:235px;height:67px;font-size:23px">Asiklik (DAG)</span>
+    <span class="pill" style="background:var(--cyan);color:var(--navy);width:235px;height:67px;font-size:23px">Berbobot</span>
+  </div>
+  <div class="card navy" data-box="2.15 5.0 7.75 5.4" style="padding:34px 44px">
+    <div style="display:grid;grid-template-columns:220px 1fr 90px;row-gap:34px;align-items:start">
+      <p class="b t-cyan" data-pt="18">Simpul</p><p data-pt="17">Mata kuliah</p><p class="big" data-pt="30" style="text-align:right">103</p>
+      <p class="b t-cyan" data-pt="18">Sisi</p><p data-pt="17">A → B: A sebaiknya lulus sebelum B</p><p class="big" data-pt="30" style="text-align:right">89</p>
+      <p class="b t-cyan" data-pt="18">Bobot simpul</p><p data-pt="17">SKS mata kuliah</p><span></span>
+      <p class="b t-cyan" data-pt="18">Bobot sisi</p><p data-pt="17">Kemiripan isi RPS (0–1)</p><span></span>
+    </div>
+    <p class="t-sky" data-pt="15" style="margin-top:30px">30 pasangan teori–praktik = ko-requisit, bukan prasyarat<br>32 simpul terisolasi (mis. MKU)</p>
+  </div>
+</section>
+
+<!-- ================================================================ 5. Tipe MK -->
+<section class="slide dark" data-title="Tipe mata kuliah">
+  <img class="deco" src="assets/img/molekul-b.svg" data-box="-3.23 -1.96 7.85 6.57" alt="">
+  <p class="eyebrow" data-box="2.64 1.3 9 0.5">Jenis simpul</p>
+  <h2 class="h" data-box="2.64 1.85 8.5 1.8" data-pt="60">Enam tipe mata kuliah</h2>
+  <p data-box="11.62 2.0 6.9 1.6" data-pt="19" style="line-height:1.1">Setiap tipe punya bentuk dan warna sendiri di peta web, sehingga langsung terbedakan.</p>
+  <div data-box="1.8 4.45 16.5 5.85" id="tipe-cards" style="--rvk:rv-scale;display:grid;grid-template-columns:repeat(3,1fr);gap:29px 29px"></div>
+  <p class="t-sky" data-box="1.8 10.6 16.5 0.4" data-pt="13">Warna konsentrasi: hijau = Software · kuning = Jaringan · merah muda = Multimedia. MKU Pilihan (**) tidak ada di tabel kurikulum.</p>
+</section>
+
+<!-- ================================================================ 6. Perbedaan mencolok -->
+<section class="slide light" data-title="Perbedaan mencolok">
+  <div data-box="-0.22 0 8.56 11.25" style="background:var(--navy)"></div>
+  <img class="deco" src="assets/img/titik.svg" data-box="1.12 9.21 1.99 1.09" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="3.21 9.21 1.99 1.09" alt="">
+  <p class="eyebrow t-white" data-box="1.6 1.7 6 0.5">Perbandingan</p>
+  <h2 class="h t-cyan" data-box="1.6 2.25 6.4 2.6" data-pt="60">Perbedaan mencolok</h2>
+  <div class="row" data-from="left" data-box="1.6 5.4 6 1.3"><span class="badge" style="width:58px;height:58px">1</span><p class="t-white" data-pt="19"><b class="t-cyan">Wajib prodi</b> telat karena rantai prasyarat</p></div>
+  <div class="row" data-from="left" data-box="1.6 7.0 6 1.3"><span class="badge" style="width:58px;height:58px">2</span><p class="t-white" data-pt="19"><b class="t-cyan">MK lapangan</b> telat karena hanya dibuka di semester gasal</p></div>
+  <div data-box="9.0 1.25 10.6 8.2" id="cmp" data-from="right"></div>
+</section>
+
+<!-- ================================================================ 7. Membangun sisi -->
+<section class="slide light" data-title="Membangun sisi">
+  <div data-box="-0.22 0 9.06 11.25" style="background:var(--navy)"></div>
+  <img class="deco molc" src="assets/img/molekul-c.svg" data-box="16.2 -3.61 5.35 6.42" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="0.31 9.58 1.99 1.09" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="2.4 9.58 1.99 1.09" alt="">
+  <p class="eyebrow t-white" data-box="1.5 1.6 7 0.5">Data buatan, dijelaskan jujur</p>
+  <h2 class="h t-cyan" data-box="1.5 2.15 6.9 2.6" data-pt="54">Sisi dibangun dari isi RPS</h2>
+  <p class="t-white" data-box="1.5 5.05 6.6 2" data-pt="18" style="line-height:1.12">RPS tidak memuat prasyarat, jadi setiap sisi A → B kami turunkan dari tiga sumber yang bisa ditelusuri.</p>
+  <ul class="t-sky" data-box="1.5 7.0 6.6 2.1" data-pt="16" style="margin:0;padding-left:28px;line-height:2.05">
+    <li>MKU tidak diberi sisi</li><li>MK wajib tidak berprasyarat MK pilihan</li><li>Praktik mewarisi prasyarat teori</li>
+  </ul>
+  <div data-box="9.65 3.05 9.5 4.2" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+    <div class="card pale"><div class="row" style="justify-content:space-between;align-items:center"><p class="big t-blue" data-pt="64">6</p><svg class="mini mini-a" viewBox="0 0 120 72" aria-hidden="true"><circle cx="16" cy="36" r="13" fill="#033C73"/><text x="16" y="36">P1</text><line class="ln" x1="31" y1="36" x2="88" y2="36" pathLength="1"/><path class="hd" d="M86,29 L99,36 L86,43 z"/><circle class="n2" cx="106" cy="36" r="13" fill="#02A2D7"/><text class="n2" x="106" y="36">P2</text></svg></div><p class="b t-navy" data-pt="17" style="margin-top:14px">A · Nama MK</p><p data-pt="14">Pemrograman 1 → 2, Kalkulus Diferensial → Integral</p></div>
+    <div class="card pale"><div class="row" style="justify-content:space-between;align-items:center"><p class="big t-blue" data-pt="64">72</p><svg class="mini mini-b" viewBox="0 0 120 72" aria-hidden="true"><g class="tx"><rect x="2" y="16" width="44" height="5" rx="2.5"/><rect x="2" y="28" width="36" height="5" rx="2.5"/><rect x="2" y="40" width="42" height="5" rx="2.5"/></g><rect class="vb" style="--i:0" x="8" y="22" width="5" height="30" rx="1.5" fill="#033C73"/><rect class="vb" style="--i:1" x="15" y="40" width="5" height="12" rx="1.5" fill="#033C73"/><rect class="vb" style="--i:2" x="22" y="30" width="5" height="22" rx="1.5" fill="#033C73"/><rect class="vb" style="--i:3" x="29" y="44" width="5" height="8" rx="1.5" fill="#033C73"/><rect class="vb" style="--i:4" x="36" y="26" width="5" height="26" rx="1.5" fill="#033C73"/><rect class="vb" style="--i:0" x="64" y="26" width="5" height="26" rx="1.5" fill="#02A2D7"/><rect class="vb" style="--i:1" x="71" y="44" width="5" height="8" rx="1.5" fill="#02A2D7"/><rect class="vb" style="--i:2" x="78" y="28" width="5" height="24" rx="1.5" fill="#02A2D7"/><rect class="vb" style="--i:3" x="85" y="38" width="5" height="14" rx="1.5" fill="#02A2D7"/><rect class="vb" style="--i:4" x="92" y="22" width="5" height="30" rx="1.5" fill="#02A2D7"/><text class="cos cnt" x="60" y="66">cos 0,28</text></svg></div><p class="b t-navy" data-pt="17" style="margin-top:14px">B · Kemiripan RPS</p><p data-pt="14">TF-IDF + cosine similarity, ≤ 2 sisi per MK, ambang 0,12</p></div>
+    <div class="card pale"><div class="row" style="justify-content:space-between;align-items:center"><p class="big t-blue" data-pt="64">11</p><svg class="mini mini-c" viewBox="0 0 120 72" aria-hidden="true"><line class="cand" x1="20" y1="36" x2="98" y2="12"/><line class="cand" x1="20" y1="36" x2="98" y2="36"/><line class="cand bad" x1="20" y1="36" x2="98" y2="60"/><line class="ok" x1="20" y1="36" x2="98" y2="12" pathLength="1"/><line class="ok o2" x1="20" y1="36" x2="98" y2="36" pathLength="1"/><text class="x" x="66" y="52">×</text><circle cx="16" cy="36" r="10" fill="#033C73"/><circle cx="104" cy="12" r="8" fill="#02A2D7"/><circle cx="104" cy="36" r="8" fill="#02A2D7"/><circle class="bn" cx="104" cy="60" r="8" fill="#9FB7CC"/></svg></div><p class="b t-navy" data-pt="17" style="margin-top:14px">C · Kurasi manual</p><p data-pt="14">Hapus yang mirip karena kata umum, tambah bila ada bukti RPS</p></div>
+  </div>
+  <p class="b t-navy" data-box="9.65 7.65 9.5 0.5" data-pt="17">Tingkat keyakinan 89 sisi</p>
+  <div id="conf" data-nostagger data-box="9.65 8.25 9.5 0.75" style="display:flex;font:700 21px Poppins">
+    <div class="seg" style="--o:0;flex:6;background:var(--navy);color:#fff;padding:18px 12px">6</div>
+    <div class="seg" style="--o:1;flex:22;background:var(--blue);color:#fff;padding:18px 12px">22</div>
+    <div class="seg" style="--o:2;flex:61;background:var(--sky);color:var(--navy);padding:18px 12px">61</div>
+  </div>
+  <p class="t-muted" data-box="9.65 9.1 9.5 0.4" data-pt="14"><span style="color:var(--navy)">■</span> tinggi &nbsp; <span style="color:var(--blue)">■</span> sedang &nbsp; <span style="color:var(--sky)">■</span> rendah</p>
+  <div class="pill" data-box="9.65 9.75 9.5 0.75" style="background:#FFE7A6;color:#7A5300;font-size:21px">Sisi = pemodelan kelompok, bukan prasyarat resmi kampus</div>
+</section>
+
+<!-- ================================================================ 8. Metode & rumus -->
+<section class="slide dark" data-title="Metode & rumus">
+  <img class="deco" src="assets/img/titik.svg" data-box="17.29 1.04 1.99 1.09" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="-0.17 9.12 1.99 1.09" alt="">
+  <div data-box="1.71 1.66 7.44 7.93" style="background:var(--ice);border-radius:22px"></div>
+  <div class="dg" data-dg="s8" data-box="1.71 1.66 7.44 7.93"></div>
+  <p class="t-sky" data-box="1.71 9.85 7.44 0.5" data-pt="15">Klik: main path (SPC) menyala, bernomor urut topologis</p>
+  <button class="try" data-sim="tab=graf&view=wajib&jalur=main_path" data-label="Peta · rantai utama (main path)" data-box="1.71 10.4 5 0.6">Lihat main path di peta</button>
+  <p class="eyebrow" data-box="10.15 1.45 9 0.5">Konsep &amp; metode</p>
+  <h2 class="h" data-box="10.15 1.95 9.2 1.2" data-pt="60">Metode &amp; rumus</h2>
+  <div id="rumus" data-box="10.15 3.45 9.2 7.2" style="display:grid;grid-template-columns:1fr 1fr;gap:19px 19px"></div>
+</section>
+
+<!-- ================================================================ 9. Langkah -->
+<section class="slide dark" data-title="Langkah penyelesaian">
+  <img class="deco" src="assets/img/molekul-b.svg" data-box="15.6 8.2 7.85 6.57" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="1.42 0.64 1.99 1.09" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="3.55 0.64 1.99 1.09" alt="">
+  <p class="eyebrow" data-box="1.27 1.95 9 0.5">Langkah penyelesaian</p>
+  <h2 class="h" data-box="1.27 2.5 14 1.4" data-pt="60">Dari halaman web ke simulasi</h2>
+  <div id="langkah" data-box="1.0 4.4 18 3.7" style="display:flex;gap:29px"></div>
+  <p class="b t-cyan" data-box="1.0 8.75 6 0.45" data-pt="16">PERANGKAT LUNAK</p>
+  <div data-box="1.0 9.3 17 0.7" style="display:flex;gap:24px">
+    <span class="pill" style="background:#fff;color:var(--navy);height:65px;font-size:20px">Python · pandas</span>
+    <span class="pill" style="background:#fff;color:var(--navy);height:65px;font-size:20px">scikit-learn</span>
+    <span class="pill" style="background:#fff;color:var(--navy);height:65px;font-size:20px">NetworkX</span>
+    <span class="pill" style="background:#fff;color:var(--navy);height:65px;font-size:20px">HTML / CSS / JS</span>
+    <span class="pill" style="background:#fff;color:var(--navy);height:65px;font-size:20px">Gephi (.gexf)</span>
+  </div>
+</section>
+
+<!-- ================================================================ 10. Aturan simulasi -->
+<section class="slide light" data-title="Aturan simulasi">
+  <img class="deco molc" src="assets/img/molekul-c.svg" data-box="-1.36 5.19 8.22 9.87" alt="">
+  <img class="deco molc" src="assets/img/molekul-c.svg" data-box="16.45 -1.23 4.38 5.26" alt="">
+  <div data-box="1.69 0 6.61 5.18" style="background:var(--ice);border-radius:0 0 22px 22px"></div>
+  <div class="dg" data-dg="s10" data-box="1.69 0 6.61 5.18"></div>
+  <div class="card navy" data-box="1.69 6.22 6.51 3.91" style="padding:36px 44px">
+    <p class="big t-cyan" data-pt="72">209</p>
+    <p data-pt="18" style="margin-top:26px;line-height:1.1">skenario: setiap MK digagalkan satu per satu, untuk 3 konsentrasi</p>
+  </div>
+  <button class="try" data-sim="tab=sim&mode=adv" data-label="Rencana & simulasi (mode lanjutan)" data-box="1.69 10.4 5.5 0.6">Jalankan simulasi</button>
+  <p class="eyebrow" data-box="10.2 1.45 9 0.5">Simulasi kelulusan</p>
+  <h2 class="h" data-box="10.2 2.0 6.0 1.4" data-pt="60">Aturan simulasi</h2>
+  <div class="stack" data-box="10.2 4.15 9.2 4.6" id="aturan"></div>
+  <div class="card pale" data-box="10.2 8.95 9.1 1.35" style="display:flex;align-items:center">
+    <p data-pt="16"><b class="t-navy">Rencana studi:</b> wajib + pilihan konsentrasi (min. 4 / 6 / 8 SKS di semester 4 / 5 / 6) = 151–152 SKS</p>
+  </div>
+</section>
+
+<!-- ================================================================ 11. Simulasi web (LANGSUNG) -->
+<section class="slide dark" data-title="Simulasi web interaktif (langsung)">
+  <img class="deco" src="assets/img/molekul-b.svg" data-box="-3.23 -1.96 7.85 6.57" alt="">
+  <img class="deco" src="assets/img/molekul-a.svg" data-box="16.06 3.38 5.62 6.75" alt="">
+  <p class="eyebrow" data-box="0.45 0.32 9 0.45">Visualisasi jaringan · langsung</p>
+  <h2 class="h" data-box="0.45 0.66 9.5 0.8" data-pt="40">Simulasi web interaktif</h2>
+  <p class="t-sky" id="live-desc" data-box="10.2 0.45 9.35 0.95" data-pt="15" style="line-height:1.25;display:flex;align-items:center;justify-content:flex-end;text-align:right"></p>
+  <div class="live" id="live" data-box="0.45 1.55 19.1 9.45">
+    <div class="bar"><i style="background:var(--red)"></i><i style="background:var(--amber)"></i><i style="background:var(--green)"></i>
+      <div class="tabs" id="live-tabs"></div><span class="url">sim/index.html</span><button id="live-max" title="Buka layar penuh">⛶ Layar penuh</button></div>
+    <iframe id="live-frame" title="Simulasi Peta Jalur Kuliah"></iframe>
+  </div>
+</section>
+
+<!-- ================================================================ 12. Hasil 1 -->
+<section class="slide light" data-title="Hasil 1 · MK kritis">
+  <div data-box="0 0 8.43 11.25" style="background:var(--navy)"></div>
+  <div class="dg" data-dg="s12" data-box="0 0 8.43 11.25"></div>
+  <button class="try" data-sim="tab=graf&view=wajib&pin=INF60202" data-label="Peta · Pemrograman 1 dipilih" data-box="5.0 0.45 3.1 0.55">Lihat di peta</button>
+  <p class="eyebrow" data-box="10.0 1.3 9 0.5">Hasil 1 · mata kuliah kritis</p>
+  <h2 class="h" data-box="10.0 1.85 9.2 1.9" data-pt="54">Pemrograman 1 paling kritis</h2>
+  <div id="bar-krit" data-box="10.0 4.1 9.3 4.4"></div>
+  <p class="t-muted" data-box="10.0 8.7 9.3 0.5" data-pt="14">Skor kompleksitas = SKS tertahan + panjang rantai (Heileman, 2018)</p>
+  <div class="card navy" data-box="10.0 9.35 9.3 1.1" style="display:flex;align-items:center;padding:0 38px">
+    <p data-pt="17"><b class="t-cyan">Fondasi ada di semester 1–3.</b> Gagal Pemrograman 1 menahan 12 MK (22 SKS).</p>
+  </div>
+</section>
+
+<!-- ================================================================ 13. Hasil 2 -->
+<section class="slide light" data-title="Hasil 2 · rantai">
+  <div data-box="-0.22 0 8.56 11.25" style="background:var(--navy)"></div>
+  <img class="deco" src="assets/img/titik.svg" data-box="1.12 9.21 1.99 1.09" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="3.21 9.21 1.99 1.09" alt="">
+  <p class="eyebrow t-white" data-box="1.6 1.7 6 0.5">Hasil 2 · rantai</p>
+  <h2 class="h t-cyan" data-box="1.6 2.25 6.4 2.6" data-pt="60">Rantai prasyarat pendek</h2>
+  <p class="t-white" data-box="1.6 5.3 6.3 2.2" data-pt="20" style="line-height:1.12"><b class="t-cyan">Maksimal 4 mata kuliah.</b> Mahasiswa yang tertinggal masih punya ruang untuk mengejar.</p>
+  <div id="rantai" data-box="9.3 1.6 10.4 9"></div>
+  <button class="try" data-sim="tab=graf&view=wajib&jalur=longest_path_sks" data-label="Peta · rantai terberat (SKS)" data-box="1.6 10.0 5 0.6">Sorot di peta</button>
+</section>
+
+<!-- ================================================================ 14. Hasil 3 -->
+<section class="slide dark" data-title="Hasil 3 · simulasi">
+  <img class="deco" src="assets/img/titik.svg" data-box="16.35 1.56 2.59 1.41" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="1.12 9.21 1.99 1.09" alt="">
+  <div data-box="1.12 0 6.17 7.96" style="background:var(--ice);border-radius:0 0 22px 22px"></div>
+  <div class="dg" data-dg="s14" data-box="1.12 0 6.17 7.96"></div>
+  <button class="try" data-sim="tab=cek&sem=6&gagal=INF60371" data-label="Cek mata kuliahku · gagal Capstone Project" data-box="1.12 8.3 5.5 0.6">Coba gagalkan sendiri</button>
+  <p class="eyebrow" data-box="8.4 1.3 9 0.5">Hasil 3 · simulasi</p>
+  <h2 class="h" data-box="8.4 1.85 8.0 2.0" data-pt="54"><span class="cnt">94</span>% tetap lulus tepat waktu</h2>
+  <p class="t-sky" data-box="8.4 3.95 10.5 0.5" data-pt="17">Gagal satu MK, tetap lulus semester 8 (<span class="cnt">197</span> dari 209 skenario)</p>
+  <div class="prog" data-box="8.4 4.47 10.75 0.08" aria-hidden="true"><i style="--p:94.26%"></i></div>
+  <div data-box="8.4 4.65 10.75 2.15" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+    <div class="card navy2"><p class="big t-white" data-pt="40">66/70</p><p class="b t-cyan" data-pt="14">Software Development</p><p class="t-sky" data-pt="14">152 SKS dalam rencana</p></div>
+    <div class="card navy2"><p class="big t-white" data-pt="40">65/69</p><p class="b t-cyan" data-pt="14">Jaringan</p><p class="t-sky" data-pt="14">151 SKS dalam rencana</p></div>
+    <div class="card navy2"><p class="big t-white" data-pt="40">66/70</p><p class="b t-cyan" data-pt="14">Multimedia</p><p class="t-sky" data-pt="14">152 SKS dalam rencana</p></div>
+  </div>
+  <p class="b t-cyan" data-box="8.4 7.2 10 0.5" data-pt="16">PASTI TELAT JIKA GAGAL</p>
+  <div data-box="8.4 7.75 11 0.8" style="display:flex;gap:19px">
+    <span class="pill hl" style="background:var(--red);color:#fff;height:77px;font-size:20px">Capstone Project &nbsp;<b style="font-family:Agrandir">+2</b></span>
+    <span class="pill hl" style="background:var(--red);color:#fff;height:77px;font-size:20px">Tugas Akhir &nbsp;<b style="font-family:Agrandir">+2</b></span>
+    <span class="pill hl" style="background:var(--red);color:#fff;height:77px;font-size:20px">Praktik Industri &nbsp;<b style="font-family:Agrandir">+1</b></span>
+    <span class="pill hl" style="background:var(--red);color:#fff;height:77px;font-size:20px">KKN &nbsp;<b style="font-family:Agrandir">+1</b></span>
+  </div>
+  <p class="t-white" data-box="8.4 9.0 10.6 1.1" data-pt="17"><b class="t-cyan">Gagal Pemrograman 1</b> menggeser 10–11 MK lain, tetapi tetap lulus semester 8.</p>
+</section>
+
+<!-- ================================================================ 15. Keterbatasan -->
+<section class="slide light" data-title="Keterbatasan">
+  <div data-box="-0.22 0 9.06 11.25" style="background:var(--navy)"></div>
+  <img class="deco molc" src="assets/img/molekul-c.svg" data-box="16.2 -3.61 5.35 6.42" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="0.31 9.58 1.99 1.09" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="2.4 9.58 1.99 1.09" alt="">
+  <p class="eyebrow t-white" data-box="1.5 1.97 7 0.5">Keterbatasan</p>
+  <h2 class="h t-cyan" data-box="1.5 2.55 7.0 2.6" data-pt="54">Perkiraan, bukan aturan resmi</h2>
+  <p class="t-white" data-box="1.5 5.45 6.7 2.5" data-pt="18" style="line-height:1.12">Hasil cocok untuk gambaran umum dan peringatan dini, bukan pengganti arahan dosen pembimbing akademik.</p>
+  <div id="batas" data-box="9.65 3.0 9.45 7.0" style="display:grid;grid-template-columns:1fr 1fr;gap:24px 24px"></div>
+</section>
+
+<!-- ================================================================ 16. Kesimpulan -->
+<section class="slide light" data-title="Makna &amp; kesimpulan" data-amb="light">
+  <img class="deco molc" src="assets/img/molekul-c.svg" data-box="8.4 7.88 3.75 4.5" alt="">
+  <img class="deco molc" src="assets/img/molekul-c.svg" data-box="-0.96 -1.53 3.75 4.5" alt="">
+  <div data-box="10.77 0 9.23 11.25" style="background:var(--navy)"></div>
+  <div class="dg" data-dg="s16" data-box="10.77 0 9.23 11.25"></div>
+  <p class="eyebrow" data-box="1.5 1.2 9 0.5">Makna &amp; kesimpulan</p>
+  <h2 class="h" data-box="1.5 1.75 8.6 1.6" data-pt="60">Yang perlu dijaga</h2>
+  <div class="card navy" id="simpul" data-stagger data-box="1.5 3.65 8.6 6.95" style="padding:32px 38px"></div>
+</section>
+
+<!-- ================================================================ 17. Referensi -->
+<section class="slide dark" data-title="Referensi & lampiran">
+  <img class="deco" src="assets/img/titik.svg" data-box="17.29 3.13 1.99 1.09" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="-0.17 9.12 1.99 1.09" alt="">
+  <div class="card pale" data-stagger data-box="1.71 1.66 7.44 7.93" style="padding:40px 48px">
+    <p class="b t-blue" data-pt="18">LAMPIRAN</p>
+    <h2 class="h t-navy" data-pt="48" style="margin:14px 0 30px">Berkas</h2>
+    <div class="stack" id="berkas"></div>
+  </div>
+  <p class="eyebrow" data-box="10.15 1.45 9 0.5">Referensi</p>
+  <h2 class="h" data-box="10.15 2.0 8.5 1.4" data-pt="60">Pustaka</h2>
+  <div id="pustaka" class="stack" data-box="10.15 3.65 8.9 7"></div>
+</section>
+
+<!-- ================================================================ 18. Terima kasih -->
+<section class="slide dark" data-title="Terima kasih" data-amb="dark">
+  <img class="deco" src="assets/img/molekul-a.svg" data-box="15.59 -0.71 6.48 7.78" alt="">
+  <img class="deco" src="assets/img/jaringan-orang.svg" data-box="11.54 2.09 6.32 6.32" alt="">
+  <img class="deco" src="assets/img/molekul-b.svg" data-box="-1.81 5.01 7.85 6.57" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="1.42 0.64 1.99 1.09" alt="">
+  <img class="deco" src="assets/img/titik.svg" data-box="3.55 0.64 1.99 1.09" alt="">
+  <p class="eyebrow" data-box="1.27 1.95 9 0.5">UAS Teori Graf · Kelompok 7</p>
+  <h1 class="h" data-box="1.27 2.6 10 2.0" data-pt="88">Terima kasih</h1>
+  <p class="qa" data-box="1.27 4.55 9.2 0.8" data-pt="28">Sesi tanya jawab</p>
+  <button class="try" data-sim="tab=home" data-label="Simulasi lengkap" data-box="1.27 5.7 4.6 0.6">Buka simulasi lengkap</button>
+</section>
+
+</div></div>
+
+<div id="hud">
+  <button id="b-prev" aria-label="Slide sebelumnya">←</button>
+  <button id="b-next" aria-label="Slide berikutnya">→</button>
+  <span id="count"></span>
+  <span class="sp"></span>
+  <button id="b-grid">Ringkasan (O)</button>
+  <button id="b-full">Layar penuh (F)</button>
+</div>
+
+<div id="overlay" role="dialog" aria-modal="true" aria-label="Simulasi">
+  <div class="win">
+    <div class="head"><span>Simulasi · <small id="ov-label"></small></span><button id="ov-close">Kembali ke slide (Esc)</button></div>
+    <iframe id="ov-frame" title="Simulasi"></iframe>
+  </div>
+</div>
+
+<div id="grid"><h2>Semua slide</h2><div class="thumbs"></div></div>
+
+<script src="sim/data.js?v=1"></script>
+<script src="deck.js?v=7"></script>
+</body>
+</html>

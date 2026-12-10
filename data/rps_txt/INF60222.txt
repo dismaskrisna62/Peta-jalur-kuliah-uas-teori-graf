@@ -1,0 +1,261 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Kalkulus Diferensial/INF60222
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dzul Fadli Rahman S.Kom., M.Sc.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Kalkulus Diferensial membahas konsep dasar fungsi, limit, dan turunan beserta penerapannya. Materi meliputi bilangan real, pertaksamaan, sistem
+koordinat dan grafik fungsi, operasi pada fungsi dan fungsi khusus, limit dan kekontinuan, serta teorema-teorema limit termasuk pada fungsi trigonometri.
+Pembelajaran didukung visualisasi dan komputasi sederhana menggunakan Python, sehingga mahasiswa mampu menganalisis perilaku fungsi dan menerapkan
+kalkulus diferensial dalam berbagai konteks.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu memahami dan menjelaskan konsep dasar kalkulus
+diferensial, termasuk fungsi, limit, turunan, dan deret.
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang
+konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menyelesaikan masalah terkait kalkulus diferensial dalam
+konteks teknologi informasi.
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang
+konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu mengembangkan proyek sederhana berbasis kalkulus
+diferensial dengan bantuan perangkat lunak seperti GeoGebra atau Maple.
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang
+konsep dasar sains dan rekayasa.
+4
+Mahasiswa mampu menyajikan hasil analisis dan proyek secara tertulis dan lisan
+dengan tepat waktu.
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang
+konsep dasar sains dan rekayasa.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengenalan kalkulus diferensial, ruang lingkup,
+sejarah singkat, aplikasi dalam teknologi
+informasi, serta hubungan antara fungsi, limit,
+dan turunan.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3
+2 1
+Struktur bilangan real, sifat-sifat dasar,
+pertaksamaan, nilai mutlak, serta
+penggunaannya dalam analisis fungsi.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+3 1
+Sistem koordinat Cartesian, representasi grafik,
+konsep fungsi, domain-range, dan interpretasi
+grafik.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3
+4 1
+Pendalaman grafik fungsi, transformasi grafik,
+dan analisis perilaku fungsi dasar.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+5 1, 2
+Penerapan konsep grafik fungsi, latihan
+analisis fungsi, serta pendekatan pemecahan
+masalah.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3
+6 1, 2
+Penjumlahan, pengurangan, perkalian,
+pembagian, komposisi fungsi, fungsi
+eksponensial, logaritma, dan fungsi
+trigonometri.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3
+7 1, 2
+Pendalaman fungsi khusus dan aplikasinya
+dalam permasalahan diferensial.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3
+8 1, 2 Tidak ada bahan kajian. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. UTS
+2 x 50
+menit
+1, 3
+9 1, 3
+Konsep limit, pendekatan numerik, representasi
+grafik limit, penggunaan software (GeoGebra
+atau Python) untuk visualisasi.
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+10 1, 2
+Definisi limit, limit satu sisi, limit tak hingga,
+kekontinuan fungsi, sifat-sifat limit.
+Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3
+11 2, 3
+Visualisasi limit, grafik fungsi dengan library
+Python (Matplotlib), penerapan komputasi
+sederhana untuk analisis limit.
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+12 1, 2
+Teorema limit dasar, limit fungsi trigonometri,
+pendekatan analitis pada limit-limit istimewa.
+Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+13 1, 2, 3
+Analisis bilangan real dengan pendekatan
+komputasi, grafik fungsi secara dinamis
+menggunakan Python.
+1. Diskusi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2
+14 3, 4
+Penjelasan proyek berbasis kalkulus diferensial
+menggunakan software (GeoGebra, Python),
+penentuan topik dan metode analisis.
+Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+15 3, 4
+Pengolahan data grafik fungsi, analisis limit dan
+turunan sederhana, penyusunan laporan
+komputasi.
+Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 3
+16 4
+Presentasi hasil proyek kalkulus diferensial,
+analisis visual, dan pemaparan argumentasi
+matematis.
+1. Diskusi
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 0
+c. Tugas 15
+d. UTS 10
+e. UAS 20
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60222-Kalkulus Diferensial (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 3 510
+2 Tugas/Kerja Mandiri 1 600
+3 Demonstrasi 1 360
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 7 700
+7 Diskusi 5 3000
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5350 menit
+Total dalam Jam 89.17 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Antoniadis, A., Filbir, F., & Prestin, J. (2023). The big book of real analysis: From numbers to measures. Springer.
+1.
+Salas, S. L., Hille, E., & Etgen, G. J. (2022). The real numbers and real analysis. Springer.
+2.
+Stewart, J. (2020). Calculus: Early transcendentals (9th ed.). Cengage Learning.
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dzul Fadli Rahman S.Kom., M.Sc.
+NIP: 199505112024061001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60222-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

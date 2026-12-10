@@ -1,0 +1,215 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Algoritma Pemrograman/INF60213
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Drs. Totok Sukardiyono M.T.,
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membahas dasar-dasar algoritma dan logika pemrograman sebagai fondasi dalam membangun solusi perangkat lunak. Mahasiswa akan
+mempelajari konsep algoritma, tipe data, struktur kendali, fungsi, rekursi, dan teknik pemecahan masalah menggunakan pendekatan algoritmik. Melalui
+pemahaman teori ini, mahasiswa dipersiapkan untuk berpikir logis, sistematis, dan terstruktur dalam merancang solusi algoritmik. Di akhir perkuliahan, mahasiswa
+diwajibkan menyusun dan mempresentasikan proyek akhir sebagai bentuk penerapan pemahaman algoritmik dalam konteks nyata.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Menjelaskan konsep dasar algoritma dan pemrograman secara logis dan
+sistematis.
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang konsep
+dasar sains dan rekayasa.
+2
+Menganalisis permasalahan komputasional dan menerjemahkannya ke
+dalam bentuk algoritma dan representasi visual seperti flowchart atau
+pseudocode.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+3
+Mendesain algoritma pemecahan masalah menggunakan struktur kendali,
+array, string, fungsi, dan rekursi.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+4
+Mengimplementasikan solusi algoritmik dalam bentuk struktur dan prosedur
+logis yang siap dikembangkan dalam program.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia, atau
+jaringan komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Definisi algoritma, flowchart,
+pseudocode
+1. Ceramah
+2. Kuis/Evaluasi
+Kehadiran/Keaktifan 2 x 50 menit 1, 2
+2 1
+Bilangan, karakter, array, konversi tipe
+data
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 3
+3 1, 2 if, if-else, nested if, switch-case
+1. Ceramah
+2. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 3
+4 1, 2 for, while, do-while
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 3
+5 1, 2
+Parameter, return value, scope,
+modularisasi
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 3
+6 1, 2
+Parameter, return value, scope,
+modularisasi (lanjutan)
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 3
+7 1, 2
+Rekursi sederhana dan kompleks,
+perbandingan dengan iterasi
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 3
+8 1, 2 UTS Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. UTS
+2 x 50 menit 1, 3
+9 1, 2, 3 Linear Search, Binary Search
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+10 1, 2, 3
+Bubble Sort, Selection Sort, Insertion
+Sort, Quick Sort
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+11 3, 4 Abstract Data Types
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1
+12 3, 4 Pendampingan proposal proyek akhir
+1. Diskusi
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 2, 3
+13 3, 4 Desain dan implementasi algoritma
+1. Diskusi
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 2, 3
+14 3, 4 Optimalisasi dan evaluasi algoritma
+1. Diskusi
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 2, 3
+15 3, 4
+Penyampaian hasil dan refleksi
+pembelajaran (Tahap 1)
+1. Diskusi
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 2, 3
+16 3, 4
+Penyampaian hasil dan refleksi
+pembelajaran (Tahap 1)
+1. Diskusi
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 0
+c. Tugas 15
+d. UTS 10
+e. UAS 20
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60213-Algoritma Pemrograman (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 13 3720
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 10 1000
+7 Diskusi 5 500
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 3 160
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5380 menit
+Total dalam Jam 89.67 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Jeff Edmonds, 2008, How to Think About Algorithms, Cambridge University Press
+1.
+Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein, 2009, Introduction to Algorithms, Massachusetts Institute of Technology
+2.
+Kishori Sharan, Adam L., 2022, Davis, Beginning Java 17 Fundamentals: Object-Oriented Programming in Java 17, Third Edition, Apress
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Drs. Totok Sukardiyono M.T.,
+NIP: 196709301993031005
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60213-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

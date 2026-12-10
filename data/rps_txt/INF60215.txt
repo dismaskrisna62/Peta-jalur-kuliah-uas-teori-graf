@@ -1,0 +1,146 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Jaringan Komputer/INF60215
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr.Phil Rahmatul Irfan S.T., M.T.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata Kuliah Praktik Jaringan Komputer, berbobot 2 sks, Mata kuliah ini berisikan materi tentang simulais jaringan menggunakan Cisco packet tracert, konfigurasi
+dasar jaringan, pembagian jaringan menggunakan Classless Addressing CIDR dan VLSM, membangun VLAN, Implementasi Static Routing dan algoritma
+Dynamic Routing Matakuliah bertujuan mberikan pemahaman praktis pada mahasiswa tentang bagaimana sebuah jaringan komputer dapat dibangun dan
+diterapkan pada suatu tempat yang ada
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu mengidentifikasi jenis, fungsi, dan cara kerja perangkat keras (switch,
+router, kabel, NIC) serta perangkat lunak jaringan (Wireshark, Packet Tracer, dsb.).
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+2
+Mahasiswa mampu melakukan instalasi jaringan lokal (LAN), termasuk pemasangan kabel
+UTP, konektor RJ-45, dan konfigurasi IP statis maupun DHCP.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+3
+Mahasiswa mampu mengkonfigurasi switch dan router menggunakan antarmuka CLI
+(misal: Cisco IOS) dan GUI (misal: TP-Link, Mikrotik).
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+4
+Mahasiswa mampu merancang dan mengimplementasikan simulasi jaringan komputer
+menggunakan tools seperti Cisco Packet Tracer atau GNS3 sesuai skenario tertentu.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+5
+Mahasiswa mampu mendeteksi, mengatasi, dan menguji konektivitas jaringan dengan
+tools seperti ping, tracert, ipconfig, netstat, dan analisis paket dengan Wireshark.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Pengantar Praktik Jaringan Komputer Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2
+2 1 Instalasi Sistem Operasi & Tools Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2
+3 1, 2 Konfigurasi Dasar IP Address Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2
+4 1, 2 Subnetting & VLSM Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2
+5 1, 2 Switch & VLAN Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2
+6 1, 2 Spanning Tree Protocol (STP) Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2
+7 1, 2 Dasar Router & Static Routing Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2
+8 1, 2 UTS
+1. Tugas/Kerja Mandiri
+2. Kuis/Evaluasi
+UTS 2 x 50 menit 1, 2
+9 1, 2, 3 Routing Dinamis RIP Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2
+10 2, 3 Routing Dinamis OSPF Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2
+11 4 DHCP Server
+1. Ceramah
+2. Diskusi
+Kehadiran/Keaktifan 2 x 50 menit 1, 2
+12 3, 4 DNS Server
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+Kehadiran/Keaktifan 2 x 50 menit 1, 2
+13 4 Firewall & NAT
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50 menit 1, 2
+14 4 Monitoring Trafik Jaringan Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 2
+15 5 Troubleshooting Jaringan Ceramah Kehadiran/Keaktifan 2 x 50 menit 1, 2
+16 5 UAS
+1. Ceramah
+2. Diskusi
+Kehadiran/Keaktifan 2 x 50 menit 1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 10
+c. Tugas 10
+d. UTS 10
+e. UAS 10
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60215-Praktik Jaringan Komputer (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 1 600
+3 Demonstrasi 2 720
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 15 1500
+7 Diskusi 4 2400
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5400 menit
+Total dalam Jam 90 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Lawrence E Hughes, (2010), The Second Internet, InfoWeapons
+1.
+Olivier Bonaventure, (2011), Computer Networking : Principles, Protocols and Practice, Release 0,25,
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr.Phil Rahmatul Irfan S.T., M.T.
+NIP: 197905172006041002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60215-2025-1-K1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

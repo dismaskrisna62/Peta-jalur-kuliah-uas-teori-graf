@@ -1,0 +1,365 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Sistem Pakar/INF60278
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Muhammad Resa Arif Yudianto M.Kom.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini memberikan pengalaman belajar kepada mahasiswa tentang perancangan suatu sistem pakar, yang meliputi 1) Definisi konsep sistem pakar, 2)
+ruang lingkup, karakteristik, dan perkembangan sistem pakar, 3) Metode Inferensi , 4) Faktor Kepastian 5) perancangan sistem pakar, 6) metodologi
+pengembangan sistem pakar.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar sistem pakar, termasuk
+komponen, karakteristik, dan peranannya dalam pengambilan keputusan.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+2
+Mahasiswa mampu menganalisis metode representasi pengetahuan dan teknik
+inferensi yang digunakan dalam sistem pakar.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+3
+Mahasiswa mampu merancang model sistem pakar sederhana berdasarkan
+domain masalah tertentu.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+4
+Mahasiswa mampu mengevaluasi efektivitas dan keterbatasan sistem pakar
+dalam menyelesaikan masalah nyata di bidang teknologi informasi.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Menjelaskan konsep dasar
+sistem pakar, termasuk
+komponen, karakteristik,
+dan peranannya dalam
+pengambilan keputusan
+Ceramah
+Mahasiswa mendiskusikan
+perbedaan antara program
+konvensional dan sistem
+pakar, serta mengidentifikasi
+komponen utama seperti
+knowledge base, inference
+engine, dan user interface.
+Kehadiran/Keaktifan
+2 x 50
+menit
+1
+2 2
+Menganalisis metode
+representasi pengetahuan
+menggunakan aturan logis
+(Rule-Based)
+1. Ceramah
+2. Diskusi
+Tugas
+2 x 50
+menit
+1
+3 2
+Menganalisis teknik
+representasi pengetahuan
+berbasis Jaringan Semantik
+(Semantic Networks).
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+Tugas
+2 x 50
+menit
+2
+4 2
+Menganalisis teknik
+representasi pengetahuan
+berbasis Bingkai (Frames)
+dan Script.
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+Tugas
+2 x 50
+menit
+1
+5 2
+Menjelaskan konsep dan
+jenis-jenis ketidakpastian
+dalam ekstraksi
+pengetahuan sistem pakar
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+Tugas
+2 x 50
+menit
+1
+6 2, 3
+Menerapkan metode
+Certainty Factor (CF) untuk
+merancang inferensi
+ketidakpastian.
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+Tugas
+2 x 50
+menit
+1
+7 2, 3
+Menerapkan model
+probabilitas berbasis
+Teorema Bayes dalam
+sistem pakar.
+Kuis/Evaluasi Kuis
+2 x 50
+menit
+1
+8 1, 2 Ujian Tengah Semester Kuis/Evaluasi UTS
+2 x 50
+menit
+1
+9 2, 3
+Menganalisis penalaran
+Evidential Reasoning
+menggunakan Teori
+Dempster-Shafer.
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+Mahasiswa berlatih
+menggabungkan bukti-bukti
+independen (kalkulasi mass
+function / belief) pada Frame
+of Discernment untuk kasus
+diagnosis atau klasifikasi.
+Mampu mengkalkulasi
+aturan kombinasi bukti
+Dempster secara
+matematis pada tabel
+studi kasus
+Tugas
+2 x 50
+menit
+1, 2
+10 2, 3
+Menjelaskan konsep
+himpunan logika Fuzzy dan
+fungsi keanggotaan.
+1. Ceramah
+2. Diskusi
+Mengkaji teori himpunan
+derajat kebenaran abu-abu
+(Fuzzy Sets) berbanding
+himpunan tegas (Crisp Sets),
+serta mendesain
+representasi fungsi
+keanggotaan linier dan kurva
+Mampu mendiagramkan
+dan menghitung derajat
+keanggotaan variabel
+linguistik.
+Kehadiran/Keaktifan
+2 x 50
+menit
+1
+11 2, 3
+Menganalisis tahapan
+Fuzzification dan
+pembentukan sistem
+inferensi dasar.
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+Mahasiswa merancang
+matriks aturan (Fuzzy Rule
+Base) menggunakan
+operator logika (AND, OR)
+dan aplikasi implikasi (seperti
+metode Mamdani).
+Mampu merancang
+kumpulan rule base fuzzy
+yang relevan dengan
+domain masalah
+Tugas
+2 x 50
+menit
+2
+12 2, 3
+Menerapkan metode
+Defuzzification untuk
+menghasilkan luaran
+keputusan sistem.
+1. Ceramah
+2. Diskusi
+Berlatih secara
+analitis/manual menghitung
+Center of Area (Centroid)
+untuk mengubah hasil
+agregasi fuzzy menjadi nilai
+keputusan tegas
+Mampu mengkalkulasi
+dan membuktikan hasil
+akhir defuzzification
+dengan presisi.
+1.
+Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+2
+13 3
+Merancang model arsitektur
+sistem pakar sederhana
+berdasarkan domain
+masalah riil (Fase Desain
+Pengetahuan).
+Tugas/Kerja
+Mandiri
+Mahasiswa berdiskusi
+secara berkelompok
+merumuskan pohon
+keputusan (decision tree)
+atau rule base pada kasus
+tertentu (misal: diagnosis
+penyakit pertanian, seleksi
+rekrutmen karyawan)
+Mampu
+mendokumentasikan hasil
+knowledge acquisition
+menjadi tabel keputusan
+atau graf logis yang
+komprehensif
+Studi Kasus
+2 x 50
+menit
+1, 2
+14 3, 4
+Merancang model
+penanganan ketidakpastian
+sistem pakar sederhana
+berdasarkan domain
+masalah tertentu (Fase
+Inferensi)
+Tugas/Kerja
+Mandiri
+Menerapkan metode
+probabilitas (CF / Bayes /
+Dempster / Fuzzy) ke dalam
+model yang didesain di
+minggu ke-13 dan
+melakukan simulasi desk
+checking (kalkulasi manual
+berbasis skenario).
+Mampu merancang dan
+membuktikan alur
+kalkulasi inferensi sistem
+mencapai kesimpulan
+yang logis berdasarkan
+skenario masukan uji.
+Studi Kasus
+2 x 50
+menit
+2
+15 4
+Mengevaluasi efektivitas
+dan keterbatasan sistem
+pakar dalam menyelesaikan
+masalah nyata di bidang
+teknologi informasi
+Tugas/Kerja
+Mandiri
+Presentasi panel hasil
+perancangan sistem pakar.
+Mahasiswa membedah
+kelemahan rancangan
+(knowledge bottleneck, bias
+aturan) dan menyimpulkan
+kelayakan sistem jika
+diimplementasikan ke dalam
+software nyata
+Mampu menilai,
+mengkritik, dan
+merekomendasikan
+perbaikan strategis atas
+model perancangan
+sistem pakar
+Studi Kasus
+2 x 50
+menit
+2
+16
+1, 2, 3,
+4
+Ujian Akhir Semester Kuis/Evaluasi UAS
+2 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 10 5.0 5.0
+c. Tugas 20 5.0 10.0 5.0
+d. UTS 10 4.0 6.0
+e. UAS 10 5.0 5.0
+2. Partisipatif
+a. Studi Kasus 50 25.0 25.0
+b. Team Based Project 0
+TOTAL 100 14 21 35 30
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60278-Sistem Pakar (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 9 3494
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 10 1000
+7 Diskusi 3 244
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 3 540
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5278 menit
+Total dalam Jam 87.97 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Buchanan, B. B. & Shortliffe, E. H. Building Expert Systems with Production Rules: The Mycin Experiments. Addison-Wesley Publishing Company, Inc.,
+1.
+1983, Reading, MA.
+Coombs, M. J. Developments in Expert Systems. Academic Press, 1984, NY
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Muhammad Resa Arif Yudianto M.Kom.
+NIP: 199603022024061001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60278-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

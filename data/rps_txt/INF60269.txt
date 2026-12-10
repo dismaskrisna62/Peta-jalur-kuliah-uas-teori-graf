@@ -1,0 +1,295 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Artificial Inteligence/INF60269
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Ir. Fatchul Arifin M.T.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini bertujuan untuk memberikan pemahaman mendalam mengenai prinsip dasar, metode, dan penerapan Kecerdasan Buatan (Artificial Intelligence/AI)
+dalam pengembangan sistem cerdas. Sistem tersebut mampu melakukan berbagai tugas seperti pengambilan keputusan, klasifikasi, prediksi, dan pembelajaran
+adaptif. Mahasiswa akan mempelajari beragam teknik dalam AI, termasuk sistem logika fuzzy, regresi (linear, logistik, polinomial), serta berbagai algoritma seperti
+naïve Bayes, K-Nearest Neighbor (K-NN), pohon keputusan (decision tree), random forest, dan support vector machine (SVM). Proses pembelajaran
+menggabungkan teori dengan praktik, di mana mahasiswa akan mengimplementasikan algoritma menggunakan bahasa pemrograman Python serta
+memanfaatkan platform AI open-source. Selain itu, mahasiswa akan didorong untuk merancang dan menerapkan solusi berbasis AI dalam konteks yang relevan,
+seperti dalam bidang teknik elektronika danTeknologi Informasi, sistem pendidikan, otomasi industri, serta aplikasi teknologi berbasis data.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep, sejarah, pendekatan, serta ruang lingkup
+kecerdasan buatan, termasuk peranannya dalam pengembangan sistem cerdas.
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+2
+Mahasiswa mampu merancang representasi pengetahuan dan melakukan
+penalaran logis sederhana dalam sistem berbasis aturan.
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+3
+Mahasiswa mampu mengimplementasikan model pembelajaran mesin (machine
+learning) dasar dengan pendekatan supervised dan unsupervised learning.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+4
+Mahasiswa mampu membangun sistem aplikasi sederhana berbasis AI yang
+memanfaatkan algoritma dan teknik yang telah dipelajari.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian Bentuk/ Metode Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Pengantar AI
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+4. Kuis/Evaluasi
+5. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 8, 9, 10, 11
+2 2
+Himpunan Fuzzy dan
+Operasi Fuzzy
+1. Ceramah
+2. Diskusi
+3. Resitasi
+4. Kuis/Evaluasi
+5. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 8, 11
+3 2
+Fuzzy Rule dan Fuzzy
+Reasoning
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 8, 11
+4 2
+Defuzzyfikasi dan
+Implemtation of Fuzzy Logic
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Resitasi
+5. Kuis/Evaluasi
+6. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+2 x 50 menit 6, 8, 11
+5 3
+Regresi Liner dan Regresi
+Log dalam Machine Learning
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Kuis/Evaluasi
+5. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 8, 12, 13
+6 3
+Decision Three, Random
+Forest
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Kuis/Evaluasi
+5. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 8, 9, 10, 12, 13
+7 3 K-Nearest Neighbors
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 8, 9, 10, 12, 13
+8 1, 2, 3
+UTS - Ujian Tengah
+Semester
+1. Kuis/Evaluasi
+2. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UTS
+2 x 50 menit
+8, 9, 10, 11, 12,
+13
+9 3 Naive Bayers
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Resitasi
+5. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+2 x 50 menit 8, 9, 10, 12
+10 3 SVM- Super Vector Machine
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 8, 12, 13
+11 3 Algoritma - Clustering
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Resitasi
+5. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 8, 12, 13
+12 3
+ANN- JST Jaringan Syaraf
+Tiruan
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Kuis/Evaluasi
+5. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 1, 5, 8, 14
+13 3 CNN
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50 menit 3, 4, 5, 8
+14 4 Project Akhir semester
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+3. Membaca Referensi
+4. Term Paper
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+4. Proyek
+2 x 50 menit 1, 2, 8, 10, 11
+15 4
+Penyelesaian Project dan
+Laporan
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+3. Membaca Referensi
+4. Term Paper
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50 menit 1, 2, 8, 9, 10, 11
+16 4 Presentasi hasil Project
+1. Demonstrasi
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+4. Membaca Referensi
+5. Term Paper
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Proyek
+2 x 50 menit 4, 5, 8, 11
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 5.0
+b. Kuis 5 2.5 2.5
+c. Tugas 13 13.0
+d. UTS 12 6.0 6.0
+e. UAS 15 5.0 5.0 5.0
+2. Partisipatif
+a. Studi Kasus 50 15.0 15.0 20.0
+b. Team Based Project 0
+TOTAL 100 10 28.5 41.5 20
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60269-Artificial Inteligence (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 10 1300
+2 Tugas/Kerja Mandiri 4 310
+3 Demonstrasi 1 30
+4 Membaca Referensi 10 510
+5 Term Paper 3 180
+6 Ceramah 12 800
+7 Diskusi 12 330
+8 Resitasi 4 1440
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 13 360
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5260 menit
+Total dalam Jam 87.67 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., ... & Polosukhin, I. (2017). Attention is all you need. In Advances in Neural
+1.
+Information Processing Systems (Vol. 30). Red Hook, NY: Curran Associates, Inc.
+Jurafsky, D., & Martin, J. H. (2023). Speech and language processing (3rd ed., draft). Upper Saddle River, NJ: Prentice Hall.
+2.
+https://web.stanford.edu/~jurafsky/slp3/
+Brownlee, J. (2022). Deep learning for natural language processing. Victoria, Australia: Machine Learning Mastery.
+3.
+Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep learning. Cambridge, MA: MIT Press.
+4.
+Goldberg, Y. (2017). Neural network methods for natural language processing. San Rafael, CA: Morgan & Claypool Publishers.
+5.
+Wibowo, A. (2023). Natural language processing: Teori dan implementasi menggunakan Python. Yogyakarta: Deepublish.
+6.
+Maulana, D. (2022). Pemrograman deep learning dengan TensorFlow dan Keras. Bandung: Informatika.
+7.
+Arifin, F., Sagala, R. S., & Winursito, A. (2025). Membangun kecerdasan buatan (AI) dengan pemrograman visual. Yogyakarta: UNY Press.
+8.
+Hidayatullah, A. (2023). Deep learning: Teori dan penerapan untuk pemula. Jakarta: Elex Media Komputindo.
+9.
+Ramdhani, M. A. (2021). Machine learning dan deep learning untuk pemula. Bandung: Media Sains Indonesia.
+10.
+A. Jang, J. S. R., & Sun, C.T. (1997), Neuro Fuzzy and Soft Computing, New Jersey, Prentice Hall
+11.
+T. Hastie, R. Tibshirani, and J. Friedman, The Elements of Statistical Learning: Data Mining, Inference, and Prediction, 2nd ed. New York, NY, USA:
+12.
+Springer, 2009.
+A. Géron, Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow: Concepts, Tools, and Techniques to Build Intelligent Systems, 2nd ed.
+13.
+Sebastopol, CA, USA: O'Reilly Media, 2019.
+F Arifin, H Robbani, T Annisa, NNMI Ma'Arof. (2019), Variations in the number of layers and the number of neurons in artificial neural networks: Case study
+14.
+of pattern recognition, Journal of Physics: Conference Series, IOP Publishing
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Ir. Fatchul Arifin M.T.
+NIP: 197205081998021002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60269-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

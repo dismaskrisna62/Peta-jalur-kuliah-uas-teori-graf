@@ -1,0 +1,219 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Basis Data/INF60224
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Rangga Bayu Rinawan S.Pd., M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah praktikum ini dirancang untuk memberikan pengalaman langsung kepada mahasiswa dalam menggunakan sistem manajemen basis data (DBMS)
+berbasis MySQL. Mahasiswa akan belajar membuat, memodifikasi, dan mengelola basis data melalui perintah SQL, menerapkan ERD ke dalam skema relasional,
+serta mengembangkan proyek basis data sederhana. Praktikum ini mendukung pencapaian kompetensi teori dan ditutup dengan proyek akhir berbasis kasus
+nyata.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menggunakan perangkat lunak DBMS
+(MySQL) untuk membuat dan mengelola basis data.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang dimiliki untuk
+mengambil keputusan yang tepat dalam menyelesaikan suatu permasalahan pekerjaan.
+2
+Mahasiswa mampu menerapkan perintah SQL untuk
+manipulasi dan pengelolaan data.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang dimiliki untuk
+mengambil keputusan yang tepat dalam menyelesaikan suatu permasalahan pekerjaan.
+3
+Mahasiswa mampu menerjemahkan diagram ER ke dalam
+implementasi basis data relasional.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+4
+Mahasiswa mampu membangun aplikasi basis data sederhana
+berdasarkan kebutuhan pengguna melalui proyek akhir.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan komputer di
+bidang teknologi informasi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian Bentuk/ Metode Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengenalan Basis Data dan
+Instalasi XAMPP/MySQL
+1. Ceramah
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+2 1, 3
+Konsep relasional (membuat
+tabel yang berelasi)
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+3 1, 2
+Manipulasi dan mengolah data
+(1 tabel)
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+4 1, 2 Filtering Retrieving Record
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1, 2
+5 1, 2, 3
+Manipulasi dan pengolahan
+data (banyak tabel)
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1, 2
+6 1, 2, 3
+Calculate Fields dan Fungsi
+Agregasi
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1, 2
+7 1, 2, 3 Grouping data
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50 menit 1, 2
+8 1, 2, 3 Studi Kasus Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. UTS
+2 x 50 menit 1, 2
+9 1, 2, 3
+Struktur kondisi dalam SQL (if
+dan case)
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50 menit 1, 2
+10 1, 2, 3 View
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+11 1, 2, 3, 4 Function, dan Procedure
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50 menit 1, 2
+12 1, 2, 3, 4 Studi Kasus
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50 menit 1, 2
+13 1, 2, 3, 4 Project
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50 menit 1, 2
+14 1, 2, 3, 4 Monitoring Project
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50 menit 1, 2
+15 1, 2, 3, 4 Monitoring Project
+1. Ceramah
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50 menit 1, 2
+16 1, 2, 3, 4 Project Presentation
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Proyek
+2 x 50 menit 1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 0
+c. Tugas 15
+d. UTS 10
+e. UAS 15
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60224-Praktik Basis Data (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 13 1750
+2 Tugas/Kerja Mandiri 14 2500
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 11 1050
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5480 menit
+Total dalam Jam 91.33 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Theophilus Edet, 2023, SQL Database Management & Query Language
+1.
+Sohail Mohammed, 2024, SQL SUCCESS A Beginner's and High Schooler's Guide to Professional Database Management
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Rangga Bayu Rinawan S.Pd., M.Pd.
+NIP: 1199210232023091074
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60224-2025-1-I.1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

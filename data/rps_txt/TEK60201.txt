@@ -1,0 +1,332 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Kesehatan, Keselamatan Kerja, dan Lingkungan Hidup/TEK60201
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Sigit Pambudi S.Pd., M.Eng.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini memberikan pemahaman dasar mengenai prinsip-prinsip kesehatan, keselamatan kerja (K3), dan pengelolaan lingkungan yang relevan dalam
+dunia kerja dan rekayasa teknologi. Mahasiswa akan mempelajari aspek regulasi, sistem manajemen K3, identifikasi bahaya dan penilaian risiko, ergonomi kerja,
+serta konsep pengelolaan lingkungan dan keberlanjutan. Sifat mata kuliah ini interdisipliner dan aplikatif, dengan pendekatan pembelajaran berbasis studi kasus,
+observasi lapangan, dan proyek kelompok yang menekankan pada kepedulian terhadap keselamatan individu, tim, dan lingkungan.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar Kesehatan, Keselamatan Kerja, dan
+Lingkungan (K3L) serta regulasi nasional dan internasional yang relevan dengan bidang
+teknik informatika.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menganalisis potensi bahaya (hazard) dan risiko (risk) di lingkungan
+kerja dan laboratorium teknik informatika serta menyusun langkah pengendaliannya.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu menerapkan prosedur kerja yang aman, ergonomis, dan ramah
+lingkungan dalam aktivitas di laboratorium dan praktik kerja lapangan.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+4
+Mahasiswa mampu menyusun dokumen laporan K3L, seperti Job Safety Analysis (JSA) atau
+Laporan Inspeksi Keselamatan, berdasarkan hasil observasi atau studi kasus di lingkungan
+kerja teknik.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Pengantar K3LH
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Mahasiswa mengikuti
+penjelasan dan bertanya
+jawab
+Mampu menjelaskan
+definisi dan tujuan K3LH
+Kehadiran/Keaktifan
+2 x 50
+menit
+4
+2 1
+Sejarah &
+Perkembangan K3LH
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Mahasiswa menganalisis
+perkembangan K3LH
+Menyebutkan tonggak
+sejarah K3LH
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+3 1
+Regulasi & Standar
+K3LH
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Mahasiswa mempelajari
+dokumen regulasi
+Menjelaskan regulasi
+K3LH yang berlaku
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3
+4 1
+Sistem Manajemen
+K3LH
+1. Ceramah
+2. Diskusi
+Mahasiswa menganalisis
+contoh penerapan sistem
+K3LH
+Mampu menguraikan
+komponen SMK3LH
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+5 2 Identifikasi Bahaya
+1. Ceramah
+2. Diskusi
+Mahasiswa mengidentifikasi
+hazard dari studi kasus
+Mampu mengklasifikasi
+hazard
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+4
+6 2 Penilaian Risiko
+1. Ceramah
+2. Diskusi
+Mahasiswa membuat tabel
+penilaian risiko
+Mampu membuat risk
+assessment
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3
+7 2, 3
+Pengendalian Risiko &
+Pencegahan
+1. Ceramah
+2. Diskusi
+Mahasiswa memilih strategi
+pengendalian risiko
+Mampu memilih metode
+pengendalian sesuai
+hazard
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+4
+8 1, 2, 3
+Ujian Tengah
+Semester
+Kuis/Evaluasi
+Mahasiswa mengerjakan
+soal ujian
+Skor minimal sesuai
+standar kelulusan
+UTS
+2 x 50
+menit
+1, 3, 4
+9 3 Ergonomi Kerja
+1. Ceramah
+2. Diskusi
+Mahasiswa mengidentifikasi
+postur kerja aman
+Mampu mendesain
+workstation ergonomis
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+4
+10 3
+Prosedur keselamatan
+peralatan listrik &
+komputer
+1. Ceramah
+2. Diskusi
+Mahasiswa mempraktikkan
+prosedur aman
+Mampu menerapkan
+SOP keselamatan lab
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2
+11 3 Pengelolaan B3
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Mahasiswa membuat
+rencana pengelolaan limbah
+B3
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3
+12 3
+Kesehatan Kerja &
+PAK
+1. Ceramah
+2. Diskusi
+Mahasiswa mengidentifikasi
+PAK di bidang TI
+Mampu membuat strategi
+pencegahan
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+4
+13 1, 3
+Pengelolaan
+Lingkungan &
+Keberlanjutan
+1. Ceramah
+2. Diskusi
+Mahasiswa merancang
+inisiatif ramah lingkungan
+Mampu menyusun
+proposal kegiatan ramah
+lingkungan
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+5
+14 4
+Investigasi
+Kecelakaan &
+Laporan K3LH
+1. Ceramah
+2. Diskusi
+Mahasiswa membuat JSA
+dari studi kasus
+Mampu menyusun
+laporan K3LH lengkap
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+1
+15 2, 3, 4
+Studi Kasus &
+Observasi Lapangan
+1. Diskusi
+2. Kerja Lapangan
+Mahasiswa menganalisis
+hasil observasi
+Mampu menyajikan hasil
+analisis observasi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+2
+16
+1, 2, 3,
+4
+Ujian Akhir Semester Kuis/Evaluasi
+Mahasiswa mengerjakan
+soal ujian
+Skor minimal sesuai
+standar kelulusan
+UAS
+2 x 50
+menit
+1, 2, 3, 4,
+5
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 0
+c. Tugas 20
+d. UTS 10
+e. UAS 10
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK TEK60201-Kesehatan, Keselamatan Kerja, dan Lingkungan Hidup (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 0 0
+4 Membaca Referensi 4 544
+5 Term Paper 0 0
+6 Ceramah 13 2008
+7 Diskusi 14 1952
+8 Resitasi 0 0
+9 Kerja Lapangan 1 200
+10 Kuis/Evaluasi 2 672
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5376 menit
+Total dalam Jam 89.6 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Goetsch, D. L. (2014). Occupational Safety and Health for Technologists, Engineers, and Managers (8th ed.). Pearson.
+1.
+Ridley, J., & Channing, J. (2008). Safety at Work (7th ed.). Routledge.
+2.
+Reese, C. D. (2018). Occupational Health and Safety Management: A Practical Approach (3rd ed.). CRC Press.
+3.
+Hughes, P., & Ferrett, E. (2016). Introduction to Health and Safety at Work (6th ed.). Routledge.
+4.
+Miller, G. T., & Spoolman, S. E. (2015). Environmental Science (15th ed.). Cengage Learning.
+5.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Sigit Pambudi S.Pd., M.Eng.
+NIP: 198902152023211011
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-TEK60201-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

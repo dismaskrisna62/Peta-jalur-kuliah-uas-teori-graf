@@ -1,0 +1,323 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Proyek Mandiri/INF60355
+Jumlah SKS : 3
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Yuniar Indrihapsari S.T., M.Eng.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Proyek mandiri merupakan salah satu mata kuliah dalam kurikulum Prodi Teknologi Informasi yang wajib ditempuh mahasiswa. Mata kuliah ini memberikan
+arahan kepada mahasiswa untuk menciptakan suatu proyek secara individual sesuai dengan bidang keahliannya secara terbimbing. Tujuan mata kuliah Proyek
+Mandiri adalah untuk mengoptimalkan kemampuan dalam penerapan ilmu pengetahuan dan ketrampilan yang sesuai dengan bidang keahliannya. Hasil dari
+proyek mandiri ini diharapkan dapat menjadi salah satu embrio untuk tugas akhir skripsi.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu merancang dan merumuskan solusi berbasis teknologi informasi
+dalam bentuk proyek mandiri yang kontekstual dan relevan dengan kebutuhan industri
+atau masyarakat.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+2
+Mahasiswa mampu menerapkan prinsip analisis kebutuhan, perancangan solusi, dan
+pemanfaatan tools pemrograman atau data science yang tepat dalam proyek teknologi
+informasi.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+3
+Mahasiswa mampu mendokumentasikan proses dan hasil proyek dalam bentuk laporan
+teknis dan dokumentasi digital sesuai standar akademik dan profesional.
+Lulusan mampu menerapkan pengetahuan dan keterampilan
+yang dimiliki untuk mengambil keputusan yang tepat dalam
+menyelesaikan suatu permasalahan pekerjaan.
+4
+Mahasiswa mampu mempresentasikan hasil proyek secara efektif kepada audiens
+akademik dan non-akademik serta melakukan evaluasi mandiri terhadap performa dan
+potensi pengembangan proyek lebih lanjut.
+Lulusan mampu menganalisis isu dan permasalahan terkini
+untuk menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengenalan mata
+kuliah Proyek
+Mandiri
+Ceramah
+Mahasiswa
+memperhatikan dan
+berdiskusi
+Mahasiswa mampu memahami
+Capaian Pembelajaran Proyek
+Mandiri
+Kehadiran/Keaktifan
+3 x 50
+menit
+5
+2 1, 2
+Penyusunan
+rencana judul serta
+lingkup
+permasalahan yang
+diambil dalam PM
+Ceramah
+Mahasiswa menentukan
+topik proyek mandiri
+Mahasiswa mampu menyusun
+judul dari topik yang ditetapkan
+1.
+Kehadiran/Keaktifan
+2. Proyek
+3 x 50
+menit
+5
+3 1, 2
+Penyusunan
+rencana judul serta
+lingkup
+permasalahan yang
+diambil dalam PM
+Ceramah
+Mahasiswa
+mengidentifikasi
+permasalahan
+Mahasiswa mampu
+mengidentifikasi permasalahan
+untuk PM
+Proyek
+3 x 50
+menit
+5
+4 1, 2
+Penyusunan
+rencana judul serta
+lingkup
+permasalahan yang
+diambil dalam PM
+Tugas/Kerja
+Mandiri
+Mahasiswa menentukan
+tujuan PM
+Mamhasiswa mampu
+menentukan tujuan PM
+Proyek
+3 x 50
+menit
+5
+5 4 Pembuatan PM Diskusi
+Mahasiswa mengerjakan
+PM secara mandiri
+Mahasiswa mampu
+mendokumentasikan dan
+melaporkan hasil PM
+Proyek
+3 x 50
+menit
+5
+6 3, 4 Pembuatan PM Diskusi
+Mahasiswa membuat PM
+secara mandiri
+Mahasiswa mampu
+mengembangkan PM
+Proyek
+3 x 50
+menit
+5
+7 3, 4 Pembuatan PM
+Tugas/Kerja
+Mandiri
+Mahasiswa membuat PM
+Mahasiswa mampu
+mengembangkan PM
+Proyek
+3 x 50
+menit
+5
+8 3, 4 Pembuatan PM
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+Mahasiswa membuat PM
+Mahasiswa mampu
+mengembangkan PM
+Proyek
+3 x 50
+menit
+5
+9 3, 4 Pembuatan PM
+Tugas/Kerja
+Mandiri
+Mahasiswa mengerjakan
+PM
+Mahasiswa mampu
+mengembangkan PM
+Proyek
+3 x 50
+menit
+5
+10 3, 4 Pembuatan PM
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+Mahasiswa mengerjakan
+PM secara mandiri
+Mahasiswa mampu
+mengembangkan PM
+Proyek
+3 x 50
+menit
+5
+11 3, 4 Pembuatan PM
+Tugas/Kerja
+Mandiri
+Mahasiswa mengerjakan
+PM secara mandiri
+Mahasiswa mampu
+mengembangkan PM
+Proyek
+3 x 50
+menit
+5
+12 3, 4
+Pembuatan laporan
+PM
+Tugas/Kerja
+Mandiri
+Mahasiswa membuat
+laporan PM
+Mahasiswa mampu
+mendokumentasikan dan
+melaporkan hasil PM
+Tugas
+3 x 50
+menit
+5
+13 3, 4
+Pebuatan laporan
+PM
+Tugas/Kerja
+Mandiri
+Mahasiswa membuat
+laporan PM
+Mahasiswa mampu
+mendokumentasikan dan
+melaporkan hasil PM
+Proyek
+3 x 50
+menit
+5
+14
+1, 2, 3,
+4
+Presentasi PM Kuis/Evaluasi
+Mahasiswa
+mempresentasikan hasil
+PM
+Mahasiswa mampu
+mengkomunikasikan hasil PM
+1. Presentasi
+2. UAS
+3 x 50
+menit
+5
+15
+1, 2, 3,
+4
+Presentasi PM Kuis/Evaluasi
+Mahasiswa
+mempresentasikan hasil
+PM
+Mamahsiswa mampu
+mengkomunikasikan hasil PM
+1. Presentasi
+2. UAS
+3 x 50
+menit
+5
+16
+1, 2, 3,
+4
+Presentasi PM Kuis/Evaluasi
+Mahasiswa
+mempresentasikan hasil
+PM
+Mamhasiswa mampu
+mengkomunikasikan hasil PM
+1. Presentasi
+2. UAS
+3 x 50
+menit
+5
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 20 4.0 5.0 4.0 7.0
+b. Kuis 0
+c. Tugas 0
+d. UTS 0
+e. UAS 30 5.0 5.0 10.0 10.0
+2. Partisipatif
+a. Studi Kasus 50 15.0 20.0 10.0 5.0
+b. Team Based Project 0
+TOTAL 100 24 30 24 22
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60355-Proyek Mandiri (3 sks) = 134.4 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 8 4800
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 3 300
+7 Diskusi 4 2400
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 3 540
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 8040 menit
+Total dalam Jam 134 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Hevner, A. R., March, S. T., Park, J., & Ram, S. (2004). Design Science in Information Systems Research. MIS Quarterly, 28(1), 75-105.
+1.
+Pahl, G., Beitz, W., Feldhusen, J., & Grote, K. H. (2007). Engineering Design: A Systematic Approach. London: Springer.
+2.
+Rojewski, J. W. (2009). A Conceptual Framework for Technical and Vocational Education and Training. International Handbook of Education for the
+3.
+Changing World of Work.
+Wysocki, R. K. (2019). Effective Project Management: Traditional, Agile, Extreme (8th ed.). Hoboken: Wiley.
+4.
+Pedoman Proyek Mandiri
+5.
+Pressman, R. S., & Maxim, B. R. (2020). Software Engineering: A Practitioner's Approach (9th ed.). New York: McGraw-Hill.
+6.
+Sommerville, I. (2016). Software Engineering (10th ed.). Boston: Pearson Education.
+7.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Yuniar Indrihapsari S.T., M.Eng.
+NIP: 198206212010122002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60355-2025-2-I.1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

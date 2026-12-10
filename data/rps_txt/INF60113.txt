@@ -1,0 +1,560 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Algoritma Pemrograman/INF60113
+Jumlah SKS : 1
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Muhammad Resa Arif Yudianto M.Kom.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini memberikan pengalaman praktik kepada mahasiswa dalam mengimplementasikan algoritma dasar menggunakan bahasa pemrograman
+terstruktur. Mahasiswa akan berlatih menggunakan struktur kontrol seperti percabangan, perulangan, fungsi, dan manipulasi array untuk menyelesaikan masalah
+komputasi sederhana. Pembelajaran difokuskan pada praktik mingguan dan proyek akhir untuk mengasah keterampilan logika dan debugging.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Menggunakan sintaks pemrograman untuk membangun program
+sederhana berdasarkan algoritma yang telah dirancang.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+2
+Mengimplementasikan struktur kontrol, tipe data dasar, dan array dalam
+program yang modular dan efisien.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+3
+Menyusun solusi algoritmik secara prosedural maupun rekursif dalam
+bentuk program yang dapat dijalankan.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+4
+Menganalisis dan membandingkan pendekatan algoritmik melalui
+implementasi dalam bahasa pemrograman yang berbeda.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengenalan
+Algoritma, Kriteria
+algoritma, Tipe data
+dan jenis operator
+Eksperimen/Praktek
+1. Mahasiswa
+memperhatikan penjelasan
+dari dosen. 2. Mahasiswa
+belajar dari buku referensi
+dan internet serta
+memanfaatkan informasi
+tersebut untuk berdiskusi di
+kelas.
+1. Mahasiswa dapat
+menjelaskan pengertian
+algoritma. 2. Mahasiswa
+dapat membedakan
+beberapa tipe data sesuai
+jenisnya. 3. Mahasiswa
+dapat mengidentifikasi
+penggunaan operator
+sesuai dengan situasi.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+1 x 50
+menit
+1, 2, 3
+2 1
+1. Notasi-notasi
+algoritma; 2. Simbol-
+simbol Flowchart; 3.
+Penulisan
+Pseudocode
+Eksperimen/Praktek
+1. Mahasiswa
+memperhatikan penjelasan
+dari dosen. 2. Mahasiswa
+merespon sajian materi. 3.
+Mahasiswa secara
+berkelompok berdiskusi
+mengenai contoh penulisan
+notasi-notasi algoritma. 4.
+Mahasiswa
+mempresentasikan hasil
+diskusi.
+1. Mahasiswa dapat
+menyebutkan tiga macam
+notasi algoritma 2.
+Mahasiswa dapat
+menjelaskan cara
+penulisan masing-masing
+notasi. 3. Mahasiswa dapat
+menggunakan notasi
+sesuai kebutuhan.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+1 x 50
+menit
+1, 2, 3
+3 1
+1. Struktur dasar
+algoritma; 2. Contoh
+penggunaan setiap
+struktur
+Eksperimen/Praktek
+1. Mahasiswa
+memperhatikan presentasi
+dari dosen. 2. Mahasiswa
+merespon sajian materi 3.
+Mahasiswa secara
+bergantian mengerjakan soal
+latihan
+1.
+Kehadiran/Keaktifan
+2. Tugas
+1 x 50
+menit
+1, 2, 3
+4 2
+1. Konsep struktur
+selection
+(percabangan); 2.
+Tipe-tipe
+percabangan; 3.
+Struktur percabangan
+dalam notasi
+algoritma
+Eksperimen/Praktek
+1. Mahasiswa secara
+berkelompok berdiskusi
+mengenai tipe-tipe
+percabangan dan
+mengerjakan jobsheet. 2.
+Mahasiswa
+mempresentasikan hasil
+pengerjaan tugas. 3.
+Mahasiswa merespon
+presentasi kelompok lain.
+1. Mahasiswa dapat
+menjelaskan konsep
+struktur percabangan 2.
+Mahasiswa dapat
+membedakan tipe-tipe
+percabangan 3. Mahasiswa
+dapat menggunakan
+struktur percabangan untuk
+menyelesaikan kasus yang
+diberikan.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+1 x 50
+menit
+1, 2, 3
+5 2
+1. Konsep struktur
+repetion (perulangan);
+2. Tipe-tipe
+perulangan; 3.
+Struktur perulangan
+dalam notasi
+algoritma
+Eksperimen/Praktek
+1. Mahasiswa secara
+berkelompok berdiskusi
+mengenai tipe-tipe
+perulangan dan mengerjakan
+jobsheet. 2. Mahasiswa
+mempresentasikan hasil
+pengerjaan jobsheet. 3.
+Mahasiswa merespon
+presentasi kelompok lain.
+1. Mahasiswa dapat
+menjelaskan konsep
+perulangan. 2. Mahasiswa
+dapat membedakan
+counted dan uncounted
+looping. 3. Mahasiswa
+dapat menggunakan
+struktur perulangan untuk
+menyelesaikan kasus yang
+diberikan.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+1 x 50
+menit
+1, 2, 3
+6 3
+1. Pengertian
+procedure; 2. General
+Procedure; 3. Event
+procedure; 4.
+Function
+Eksperimen/Praktek
+Mahasiswa belajar dari buku
+referensi dan internet serta
+memanfaatkan informasi
+tersebut untuk memecahkan
+soal yang ada pada jobsheet.
+1. Mahasiswa dapat
+mendeskripskan
+procedure/ function. 2.
+Mahasiswa dapat
+menggunakan procedure/
+function untuk
+menyelesaikan masalah.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+1 x 50
+menit
+1, 2, 3
+7 3
+1. Definisi Fungsi
+Rekursif; 2. Sifat
+Fungsi Rekursif; 3.
+Format Fungsi
+rekursif; 4. Analisis
+Efisiensi Algoritma
+Rekursif
+Eksperimen/Praktek
+1. Mahasiswa
+memperhatikan penjelasan
+dari dosen. 2. Mahasiswa
+merespon sajian materi. 3.
+Mahasiswa secara
+berkelompok berdiskusi dan
+mengerjakan josbheet
+mengenai konsep dan
+penggunaan fungsi rekursif
+1. Mahasiswa dapat
+menjelaskan definisi fungsi
+rekursif. 2. Mahasiswa
+dapat menguraikan sifat
+fungsi rekursif. 3.
+Mahasisiswa dapat
+menguraikan format fungsi
+rekursif. 4. Menganalisis
+efisiensi algoritma rekursif.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+1 x 50
+menit
+1, 2, 3
+8 1, 2, 3
+Struktur Dasar
+Algoritma, Procedure,
+Rekursif, Array
+Eksperimen/Praktek
+Mahasiswa mengerjakan soal
+UTS
+Kesesuaian dengan Kunci
+Jawaban
+1.
+Kehadiran/Keaktifan
+2. UTS
+1 x 50
+menit
+1, 2, 3
+9 4
+1. Algoritma Bubble
+dan Exchange sort; 2.
+Notasi Algoritme
+Bubble dan Exchange
+sort; 3. Contoh kasus
+bubble dan exchange
+sort
+Eksperimen/Praktek
+1. Mahasiswa
+memperhatikan presentasi
+dari dosen. 2. Mahasiswa
+merespon sajian materi 3.
+Mahasiswa secara
+berkelompok mengerjakan
+jobsheet
+1. Mahasiswa dapat
+menjelaskan struktur
+bubble dan exchange sort
+2. Mahasiswa dapat
+membedakan kedua
+struktur sorting
+1.
+Kehadiran/Keaktifan
+2. Tugas
+1 x 50
+menit
+1, 2, 3
+10 4
+1. Algoritma selection
+dan insertion sort; 2.
+Notasi Algoritme
+selection dan insertion
+sort; 3. Contoh kasus
+selection dan insertion
+sort
+Eksperimen/Praktek
+1. Mahasiswa secara
+berkelompok berdiskusi
+mengenai selection dan
+insertion sort dan
+mengerjakan jobsheet. 2.
+Mahasiswa
+mempresentasikan hasil
+pengerjaan tugas 3.
+Mahasiswa merespon
+presentasi kelompok lain.
+1. Mahasiswa dapat
+menjelaskan struktur
+selection dan insertion. 2.
+Mahasiswa dapat
+membedakan selection dan
+insertion sort. 3.
+Mahasiswa dapat
+menggunakan struktur
+perulangan untuk
+menyelesaikan kasus yang
+diberikan.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+1 x 50
+menit
+1, 2, 3
+11 4
+1. Konsep dan
+Flowchart diagram
+shell sort; 2. Konsep
+dan Penulisan quick
+sort dalam notasi
+pseudocode
+Eksperimen/Praktek
+1. Mahasiswa
+memperhatikan penjelasan
+dari dosen. 2. Mahasiswa
+merespon sajian materi. 3.
+Mahasiswa secara
+berkelompok berdiskusi
+mengenai contoh
+penggunaan shell sort dan
+quick sort
+1. Mahasiswa dapat
+menjelaskan algoritma
+shell sort dan quick sort. 2.
+Mahasiswa dapat
+menuliskan algoritma shell
+sort dan quick sort dalam
+bentuk flowchart
+1.
+Kehadiran/Keaktifan
+2. Tugas
+1 x 50
+menit
+1, 2, 3
+12 4
+1. Konsep dan
+Implementasi linear
+search; 2. Konsep
+dan Implementasi
+binnary search
+Eksperimen/Praktek
+Mahasiswa belajar dari buku
+referensi dan internet serta
+memanfaatkan informasi
+tersebut untuk memecahkan
+soal dan studi kasus yang
+ada
+1. Mahasiswa dapat
+menerapkan algoritma
+kinear dan binnary search
+2. Mahasiswa dapat
+menganalisis contoh
+penggunaan linear dan
+binnary search
+1.
+Kehadiran/Keaktifan
+2. Tugas
+1 x 50
+menit
+1, 2, 3
+13
+1, 2, 3,
+4
+1. Metode sorting
+(bubble, exchange,
+selection, insertion,
+shell, dan quick sort)
+2. Metode Searching
+(linear dan binnary
+search)
+Eksperimen/Praktek
+Mahasiswa menggunakan
+materi yang telah dipelajari
+untuk menyusun proyek akhir
+secara berkelompok.
+1. Mahasiswa dapat
+membedakan berbagai
+metode sorting dan
+searching 2. Mahasisawa
+dapat menggunakan
+algoritma yang sesuai
+untuk menyelesaikan
+permasalahan
+1.
+Kehadiran/Keaktifan
+2. Proyek
+1 x 50
+menit
+1, 2, 3
+14
+1, 2, 3,
+4
+1. Metode sorting
+(bubble, exchange,
+selection, insertion,
+shell, dan quick sort)
+2. Metode Searching
+(linear dan binnary
+search)
+Eksperimen/Praktek
+Mahasiswa menggunakan
+materi yang telah dipelajari
+untuk menyusun proyek akhir
+secara berkelompok.
+1. Mahasiswa dapat
+membedakan berbagai
+metode sorting dan
+searching 2. Mahasisawa
+dapat menggunakan
+algoritma yang sesuai
+untuk menyelesaikan
+permasalahan
+1.
+Kehadiran/Keaktifan
+2. Proyek
+1 x 50
+menit
+1, 2, 3
+15
+1, 2, 3,
+4
+1. Metode sorting
+(bubble, exchange,
+selection, insertion,
+shell, dan quick sort)
+2. Metode Searching
+(linear dan binnary
+search)
+Eksperimen/Praktek
+Mahasiswa menggunakan
+materi yang telah dipelajari
+untuk menyusun proyek akhir
+secara berkelompok.
+1. Mahasiswa dapat
+membedakan berbagai
+metode sorting dan
+searching 2. Mahasisawa
+dapat menggunakan
+algoritma yang sesuai
+untuk menyelesaikan
+permasalahan
+1.
+Kehadiran/Keaktifan
+2. Proyek
+1 x 50
+menit
+1, 2, 3
+16
+1, 2, 3,
+4
+1. Metode sorting
+(bubble, exchange,
+selection, insertion,
+shell, dan quick sort)
+2. Metode Searching
+(linear dan binnary
+search)
+Eksperimen/Praktek
+Mahasiswa menggunakan
+materi yang telah dipelajari
+untuk menyusun proyek akhir
+secara berkelompok.
+1. Mahasiswa dapat
+membedakan berbagai
+metode sorting dan
+searching 2. Mahasisawa
+dapat menggunakan
+algoritma yang sesuai
+untuk menyelesaikan
+permasalahan
+1.
+Kehadiran/Keaktifan
+2. Proyek
+1 x 50
+menit
+1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 0
+c. Tugas 20
+d. UTS 10
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60113-Praktik Algoritma Pemrograman (1 sks) = 44.8 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 16 2720
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 0 0
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 2720 menit
+Total dalam Jam 45.33 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Behrouz A. Forouzan, Foundations of Computer Science, 5th ed., Cengage Learning, 2023
+1.
+Mulyadi Rusli & Ezrifal Sany, Algoritma dan Pemrograman I: Jilid 1, P4I, 2023.
+2.
+Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein, Introduction to Algorithms, 4th ed., MIT Press, 2022
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Muhammad Resa Arif Yudianto M.Kom.
+NIP: 199603022024061001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60113-2025-1-I.1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

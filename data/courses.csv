@@ -1,0 +1,107 @@
+kode,nama,nama_en,penanda,status,semester,T,P,L,sks,rps_drive_id
+MWK60201-MWK60206,Pendidikan Agama (sesuai agama mahasiswa),Religious Education,,Wajib,1,2,0,0,2,1kRkt0u01jg0kKUyZAf9F_tP2C99jV-Nr
+MWU60201,Bahasa Inggris Tujuan Khusus,English for Specific Purposes,,Wajib,1,2,0,0,2,1A4557kKhQ5lSG_M27IsZYf86nr0qypKF
+INF60222,Kalkulus Diferensial,Differential Calculus,,Wajib,1,2,0,0,2,12pBCEEeRAvrl3EfuzGK2YaRtkXFQ1Tga
+TEK60201,"Kesehatan, Keselamatan Kerja, dan Lingkungan","Health, Work Safety, and Environment",,Wajib,1,2,0,0,2,1ORIOERsqx6wlC9aWL_fHrPIbWxTQx1xX
+INF60202,Pemrograman 1,Programming 1,,Wajib,1,2,0,0,2,1IgnGeeSs4yBKjGqRSQrt7MJxUW2agmvR
+INF60203,Praktik Pemrograman 1,Programming 1 Laboratory Work,,Wajib,1,0,2,0,2,1jEjRffFFL7nW77_6osF9iUS41feHJjjE
+INF60204,Elektronika Digital,Digital Electronics,,Wajib,1,2,0,0,2,14wznM-hGt5YTF4pSe2WKCXPqM7ImSKnH
+INF60205,Praktik Elektronika Digital,Digital Electronics Laboratory Work,,Wajib,1,0,2,0,2,1KmhAuPk2yfy3uQqE2TlFdKtgoHg6gD_0
+INF60206,Logika,Logic,,Wajib,1,2,0,0,2,1eYn6esOPqM4FJhO3xi97avim3FkQmxX7
+INF60214,Fisika,Physics,,Wajib,1,2,0,0,2,1ZYWA8cDA7aX1ACV0pTT6EOWFZ2rvTXjJ
+INF60208,Organisasi dan Arsitektur Komputer,Computer Organization and Architecture,,Wajib,2,2,0,0,2,1MsBQM_1ndMPVDqDq2UNmAdYfm0goRkhc
+INF60275,Struktur Diskret,Discrete Structures,,Wajib,2,2,0,0,2,1x2Isknm-cYdP4hq1GREVLiE21-48J0tx
+INF60211,Kalkulus Integral,Integral Calculus,,Wajib,2,2,0,0,2,16tni9GU0gNUymLCCYGE6asT_BoTPuekA
+INF60112,Praktik Struktur Data,Data Structures Laboratory Work,,Wajib,2,0,1,0,1,1CYYxnjTd0S8vryqZ_jpAz9GWx6rdDrl-
+INF60307,Aljabar Linear dan Persamaan Diferensial,Linear Algebra and Differential Equations,,Wajib,2,3,0,0,3,1wHDNTebph5FliZwYnst4TjrnbPfCppUC
+INF60209,Pemrograman 2,Programming 2,,Wajib,2,2,0,0,2,11pr-1iiCeuP75kX0gYA76yU-M2D3VC-t
+INF60210,Praktik Pemrograman 2,Programming Laboratory Work 2,,Wajib,2,0,2,0,2,1-jIo0sXy0x2OlMNDsotbe_xNc7SVALlG
+INF60296,Sistem Operasi,Operating Systems,,Wajib,2,2,0,0,2,1oily1zah2wZifFw8S0frFhQZH-j2EIG4
+INF60212,Struktur Data,Data Structures,,Wajib,2,2,0,0,2,1gEo2Mnx6OEHHrzC4lJpjkYYE2lEoGujf
+INF60225,Media Digital,Digital Media,,Wajib,2,2,0,0,2,1kb18EAVHs4wZTszM_E7knNaG8TJy0HBk
+INF60217,Teori Graf dan Aplikasinya,Graph Theory and Its Applications,,Wajib,3,2,0,0,2,1142SiPJNVZ67_LkktQE2977dM7ZhpVl2
+INF60221,Jaringan Komputer,Computer Networks,,Wajib,3,2,0,0,2,1am0anz1bmfRSjFeCF077tTn3q1b8DVTS
+INF60215,Praktik Jaringan Komputer,Computer Networks Laboratory Work,,Wajib,3,0,2,0,2,1-p6AoWWLrHzRydqS7T0ntTiag9iYbcc4
+INF60239,Teknologi Multimedia,Multimedia Technology,,Wajib,3,0,2,0,2,1t3l33vzZYMCvY30kUGjUM8empVwmvivc
+INF60113,Praktik Algoritma Pemrograman,Programming Algorithms Laboratory Work,,Wajib,3,0,1,0,1,1Qg7RKVpYG1bcgUMwTd3gMuASLacsN3Bt
+INF60213,Algoritma Pemrograman,Programming Algorithms,,Wajib,3,2,0,0,2,1Fx39iMSDTAMLNhrSmzBBngTqKG2lQtOD
+INF60218,Komunikasi Data,Data Communications,,Wajib,3,2,0,0,2,1Auim-ghbC8tK2yEeANT-hJNx5orVu_Sw
+INF60219,Praktik Komunikasi Data,Data Communications Laboratory Work,,Wajib,3,0,2,0,2,1zsCjptgYoQOXbiB28MtcF-A_sAg6xoHk
+INF60220,Pemrograman Visual,Visual Programming,,Wajib,3,0,2,0,2,1v3NUvNl4DullBp-5akuuOafJ-Xbg7WoD
+INF60223,Basis Data,Databases,,Wajib,3,2,0,0,2,1teroCHhBMZ09ZD7YR1QnD9GVykzHvwVe
+INF60224,Praktik Basis Data,Databases Laboratory Work,,Wajib,3,0,2,0,2,1GI6nlK6RPsAlOuYt2CaKU3Q0nUuxBaTc
+INF60226,Rekayasa Perangkat Lunak,Software Engineering,,Wajib,3,2,0,0,2,1261xOdVH6-H5wwIGO1OdvXDNA43DeF4j
+INF60234,Arsitektur Perangkat Lunak,Software Architecture,,Wajib,4,2,0,0,2,1d9o5rZKYfnd2oxnmK2l2WIoMlsh9l_cM
+INF60216,Pemrograman Web,Web Programming,,Wajib,4,0,2,0,2,1hBaSbN4ng3tlaSfUHL8eP06Dwr3zxFYp
+INF60201,Teori Peluang dan Statistika,Probability and Statistics,,Wajib,4,2,0,0,2,1BbJhYmXihG7mFvw1gGHArBbGQLtZ02zP
+MWK60208,Pancasila,Pancasila,,Wajib,4,2,0,0,2,1fQwE_jN5lGfUK97OLtaN2GeXjnansbKq
+MWK60209,Bahasa Indonesia,Indonesian Language,,Wajib,4,2,0,0,2,1zF3FgRIT6cBtSU8i0IjP5S_EVEAqIOT8
+INF60228,Manajemen Proyek,Project Management,,Wajib,4,2,0,0,2,16hxdh5jI1GI3hiDqNnKGl1gWKSgxVlh5
+INF60238,Keamanan Siber,Cybersecurity,,Wajib,4,2,0,0,2,1ztT4J5CMaQR7rRBIprmRay5x1iRy6wuR
+INF60263,Analisis Algoritma,Algorithm Analysis,,Wajib,4,2,0,0,2,1EEeDhtMDF9eCI41CYhjAmqUJqvim1GbH
+MKK60301,Metodologi Penelitian,Research Methods,,Wajib,4,3,0,0,3,17q05D7cfJ_mWfm6q0k4cVRoWUFf_Hu8f
+—,Pilihan Semester 4,(Lihat list MK Pilihan Sem. 4),,Paket Pilihan,4,4,0,0,4,
+MWK60207,Pendidikan Kewarganegaraan,Civic Education,*,Wajib,5,2,0,0,2,1RLoAfFOEIlRfU8lveXj4NWrH2UsgUW-i
+TEK60202,Proyek Kewirausahaan,Entrepreneurship Projects,,Wajib,5,0,2,0,2,1k1UQA9p17tE3ZYdSQpdh8QmisDpmRrD2
+TEK60203,Teknologi Hijau,Green Technology,,Wajib,5,2,0,0,2,1Z_q_Fb8Prx0dFQLpeNcgQ2RWKRxi95a0
+INF60242,Interaksi Manusia Komputer,Human Computer Interactions,,Wajib,5,2,0,0,2,1o5RyB8DNwdLxdL9OA9GVTunCs2cCn1xx
+MWU60203,Pendidikan dan Pembangunan Berkelanjutan,Sustainable Education and Development,,Wajib,5,2,0,0,2,1hRrg_dnUJA9eIoS7-b0gh9s5xrXsZm5x
+INF60285,Aplikasi Web,Web Applications,,Wajib,5,2,0,0,2,1CyrQpTDM1WPL94ZFbl7TD-wCmVG8ORmQ
+INF60295,Praktik Aplikasi Web,Web Applications Laboratory Work,,Wajib,5,0,2,0,2,1lmy_qBiMtUk_00efZayAAuWqoFVeBime
+—,Pilihan Semester 5,(Lihat list MK Pilihan Sem. 5),,Paket Pilihan,5,6,0,0,6,
+INF60270,Data Mining,Data Mining,,Wajib,6,2,0,0,2,1jOZnNB6zAAriOJPCJ-fI1cd_37k9gpjS
+INF60170,Praktik Data Mining,Data Mining Laboratory Work,,Wajib,6,0,1,0,1,1bMl8JSau5W4DDR18g9EvhM1kSIaOiNpM
+INF60280,Etika Profesi dan Hak Kekayaan Intelektual,Professional ethics and Intellectual Property Rights,,Wajib,6,2,0,0,2,1-QpT4TnBGsZaPdSoAQji15CyPXt_0rOn
+INF60355,Proyek Mandiri,Independent Project,,Wajib,6,0,3,0,3,1vLEgRo17FdMc6si1LTalpAIqNlJA23uv
+INF60256,Perancangan dan Pengembangan Service API,Service API Design and Development,,Wajib,6,2,0,0,2,1oF2ehQuGBhdq0wGcolH0EfnTmA-ssJTt
+INF60156,Praktik Pengembangan Service API,Service API Development Laboratory Work,,Wajib,6,0,1,0,1,1rJUqQCG70QQlS3cKm75Btm9QjgfhO9ds
+MWU60202,Olahraga dan Kebugaran Jasmani,Sports and Physical Fitness,,Wajib,6,0,2,0,2,13XMhW0USduch5J70CAx7bXB7j_xRV2AR
+INF60371,Capstone Project,Capstone Design,,Wajib,6,0,3,0,3,17H2LZV3XayF_FKHxFoKMsPYc0pwnS8T0
+—,Pilihan Semester 6,(Lihat list MK Pilihan Sem. 6),,Paket Pilihan,6,8,0,0,8,
+MLK60603,Praktik Industri,Industrial Internship,,Wajib,7,0,0,6,6,1Oow8iCr9aK-T9S-dvd5o2G_QF3fA8if6
+MLK60605,Kuliah Kerja Nyata,Student Community Services,*,Wajib,7,0,0,6,6,
+MKK60801,Tugas Akhir Sarjana,Undergraduate Final Project,,Wajib,8,0,0,8,8,1ox3UIwS5Q1bZWp9OHS0bdyqBskVJW7Yb
+INF60227,Bisnis Era Transformasi Digital,Businesses in Digital Tranformation Era,,Mata Kuliah Pilihan,4,2,0,0,2,1VKnDTliu3SIPi5_KQbpeg6IUQiVFpVFD
+INF60130,Sistem Pendukung Keputusan,Decision Support Systems,*1),Mata Kuliah Pilihan,4,1,0,0,1,112gL8vbgNNtYRxY2c3BLQ0jhHuI8Ie-r
+INF60136,Cloud Computing,Cloud Computing,,Mata Kuliah Pilihan,4,1,0,0,1,1NHDjnrC9pIzsryM4c1e6FOzJ1HGK0CP1
+INF60143,Desain Komunikasi Visual,Visual Communication Design*3),*3),Mata Kuliah Pilihan,4,1,0,0,1,12a8ZpMOGHtlIlJIsL0HlEizDOBCaiNUV
+INF60231,Praktik Sistem Pendukung Keputusan,Decision Support Systems Laboratory Work *1),*1),Mata Kuliah Pilihan,4,0,2,0,2,1YaJyYhPTQIgzfKOEeGHmWdUupcvnyr95
+INF60237,Praktik Cloud Computing,Cloud Computing Laboratory Work,,Mata Kuliah Pilihan,4,0,2,0,2,11zvhRrmbU5IYQKDbJvxMlTsQN0gr9DPG
+INF60244,Praktik Desain Komunikasi Visual,Visual Communication Design Laboratory Work *3),*3),Mata Kuliah Pilihan,4,0,2,0,2,1oJ8wSznLFdLm4tPcwrHFa1ASdK6_izg_
+INF60289,Metode Numerik,Numerical Methods,,Mata Kuliah Pilihan,4,2,0,0,2,1TSrGlHywz3IGx7H8o5Mn8Uh5MsaMvy5b
+INF60145,Pengembangan Aplikasi Mobile,Mobile Application Development *1),*1),Mata Kuliah Pilihan,5,1,0,0,1,1W9Jj8AcmygPpD4eGvvCyAWJ07fAvzHvT
+INF60147,Komunikasi Nirkabel,Wireless Communications *2),*2),Mata Kuliah Pilihan,5,1,0,0,1,1e9AQKGvc0E2IP3aoTZsYAOLXLU4rCNL5
+INF60177,Praktik Pengolahan Citra Digital,Digital Image Processing Laboratory Work *3),*3),Mata Kuliah Pilihan,5,0,1,0,1,
+INF60246,Praktik Pengembangan Aplikasi Mobile,Mobile Application Development Laboratory Work*1),*1),Mata Kuliah Pilihan,5,0,2,0,2,1MHtSXgUyLRj8-n3u3u9sdHuvWc-Ce-8i
+INF60248,Praktik Komunikasi Nirkabel,Wireless Communications Laboratory Work *2),*2),Mata Kuliah Pilihan,5,0,2,0,2,1BNp7m6YMs5PvKcXQRBZNvmlh6XXx_1Au
+INF60249,Manajemen Sistem Informasi,Information Systems Management***,***,Mata Kuliah Pilihan,5,2,0,0,2,1XKlO0xgNX1yVAi6vjbbX5XNkLbesn28o
+INF60250,Praktik Manajemen Sistem Informasi,Information Systems Management Laboratory Work ***,***,Mata Kuliah Pilihan,5,0,2,0,2,1W2mYehhTdA-qsvSoYvjbVUCLGJS99G2G
+INF60251,Administrasi Jaringan,Network Administration****,****,Mata Kuliah Pilihan,5,2,0,0,2,1fCKZeYZdaXmi99G8Ow3zVwcTJhDCpYwt
+INF60252,Praktik Administrasi Jaringan,Network Administration Laboratory Work****,****,Mata Kuliah Pilihan,5,0,2,0,2,17rKqNV2yiKpKmwMnNWNkYJJtrzB98lCy
+INF60253,Multimedia Interaktif,Interractive Multimedia*****,*****,Mata Kuliah Pilihan,5,2,0,0,2,
+INF60254,Praktik Multimedia Interaktif,Interractive Multimedia Laboratory Work*****,*****,Mata Kuliah Pilihan,5,0,2,0,2,
+INF60264,Praktik Scripting Languages,Scripting Languages Laboratory Work***,***,Mata Kuliah Pilihan,5,0,2,0,2,1LXMFdajOAjmCxfhzHJLvVk54drWLU8oP
+INF60265,Voice dan Video Network,Voice and Video Networks****,****,Mata Kuliah Pilihan,5,2,0,0,2,1EYbzW2MvAShzZaePayVVXVpijmxUsilI
+INF60266,Praktik Voice dan Video Network,Voice and Video Networks Laboratory Work****,****,Mata Kuliah Pilihan,5,0,2,0,2,1ZY1W77a1EqjhOHLr-Ja-l4PY3nWOGyjo
+INF60267,Disain Web,Web Design*****,*****,Mata Kuliah Pilihan,5,2,0,0,2,1AnQAhDiAMN_I4lfTTOCRNt8fX4HCNLqe
+INF60268,Praktik Disain Web,Web Design Laboratory Work*****,*****,Mata Kuliah Pilihan,5,0,2,0,2,1T32qPzqABpy72mgne9sveUVtCFaWx2ZD
+INF60273,Scripting Languages,Scripting Languages***,***,Mata Kuliah Pilihan,5,2,0,0,2,1eOzlwn2nlW9frj7tkTuK5kz8rxqZkJo-
+INF60276,Pengolahan Citra Digital,Digital Image Processing*3),*3),Mata Kuliah Pilihan,5,2,0,0,2,
+INF60232,Game Edukasi,Educational Games*****,*****,Mata Kuliah Pilihan,6,2,0,0,2,
+INF60233,Praktik Game Edukasi,Educational Games Laboratory Work *****,*****,Mata Kuliah Pilihan,6,0,2,0,2,
+INF60257,Pengembangan Sistem Berorientasi Objek,Object-oriented System Development***,***,Mata Kuliah Pilihan,6,2,0,0,2,1X35bBy41w42fJn_nHOCRRsTvqlmwSxnI
+INF60258,Praktik Pengembangan Sistem Berorientasi Objek,Object-oriented System Development Laboratory Work***,***,Mata Kuliah Pilihan,6,0,2,0,2,1TQGU0ky36CLfQnfiAlAF3EZ_rqnH2tbL
+INF60259,Jaringan Terdistribusi,Distributed Networks****,****,Mata Kuliah Pilihan,6,2,0,0,2,1ysuCtxhPy_dK4I5tKjM38vlGqKIMnj7X
+INF60260,Praktik Jaringan Terdistribusi,Distributed Networks Laboratory Work****,****,Mata Kuliah Pilihan,6,0,2,0,2,1wOBoXOSh_3JRLpyTA2wQWJKGLtb2KXRu
+INF60269,Artificial Inteligence,Artificial Inteligence***,***,Mata Kuliah Pilihan,6,2,0,0,2,1I_VASULkCNiWKLfSCTAlNDZ2CdwNftGn
+INF60282,Praktik Artificial Inteligence,Artificial Inteligence Laboratory Work***,***,Mata Kuliah Pilihan,6,0,2,0,2,15TRx7ot_gL2ExXG8IALUWXKFAlZwWKHR
+INF60271,Internet of Things,Internet of Things****,****,Mata Kuliah Pilihan,6,2,0,0,2,1qdWkH190_Q-v3OTNzed4wnkyNjJWnUu6
+INF60272,Praktik Internet of Things,Internet of Things Laboratory Work****,****,Mata Kuliah Pilihan,6,0,2,0,2,1SzMHSqrukO4P9H00Wn4dIx3TfMGKbRno
+INF60281,Broadcasting,Broadcasting*****,*****,Mata Kuliah Pilihan,6,2,0,0,2,1S0JgQ2GaGOzRh38ajC5ZuYz1pjNRogKv
+INF60274,Praktik Broadcasting,Broadcasting Laboratory Work*****,*****,Mata Kuliah Pilihan,6,0,2,0,2,1PCnKR4zY9Bd7soJPyo3NUrp3Z6OvEKHC
+INF60278,Sistem Pakar,Expert Systems,,Mata Kuliah Pilihan,6,2,0,0,2,1FV2bOyPFjE4CYBZD_XwalBAvJuuu41kn
+INF60279,Riset Operasi,Operations Research,,Mata Kuliah Pilihan,6,2,0,0,2,
+INF60286,Sistem Komunikasi Optik,Optical Communication Systems,,Mata Kuliah Pilihan,6,2,0,0,2,1xnzJyu2nDWveSKciMctYZpMaOjoA-m4l
+INF60187,Praktik Sistem Komunikasi Optik,Optical Communication Systems Laboratory,,Mata Kuliah Pilihan,6,0,1,0,1,
+INF60288,Semantic Web,Semantic Web,,Mata Kuliah Pilihan,6,2,0,0,2,1SE-Gel9RmmU6fT9Shxj2yTP2LHAf4BJs
+INF60290,Machine Learning,Machine Learning,,Mata Kuliah Pilihan,6,2,0,0,2,14ergt5Ovsd2HA3Ywd1niy9nCos1K-ELM

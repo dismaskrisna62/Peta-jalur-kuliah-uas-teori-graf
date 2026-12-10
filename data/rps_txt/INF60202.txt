@@ -1,0 +1,296 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Pemrograman 1/INF60202
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Nurkhamid S.Si., M.Kom., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membekali mahasiswa dengan fondasi pemrograman prosedural menggunakan bahasa Java. Mahasiswa akan mempelajari sintaks dasar, tipe
+data primitif, dan ekspresi aritmatika, serta menerapkan struktur kontrol logika (kondisional if/else) dan perulangan (for, while) untuk penyelesaian masalah
+terstruktur. Fokus pembahasan meliputi perancangan program modular menggunakan method statis, pemanfaatan pustaka standar (seperti Scanner dan String),
+serta teknik pemrosesan data sekuensial baik dari input pengguna maupun file teks, termasuk pengelolaan koleksi data menggunakan Array.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menerapkan konsep dasar pemrograman prosedural, meliputi sintaks dasar
+Java, tipe data primitif, variabel, dan ekspresi aritmatika untuk membuat program sederhana.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+2
+Mahasiswa mampu menganalisis dan mengimplementasikan struktur kontrol program, meliputi
+logika kondisional (if/else) dan perulangan pasti/tidak pasti (for, while) untuk menyelesaikan
+masalah terstruktur.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+3
+Mahasiswa mampu merancang program modular dengan menciptakan method statis
+berparameter dan memanfaatkan objek dasar dari library Java (seperti Scanner dan String).
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+4
+Mahasiswa mampu mengimplementasikan pemrosesan data sekuensial, baik dari input
+pengguna maupun dari file teks, serta mengelola koleksi data homogen menggunakan struktur
+data Array.
+Lulusan menguasai pengetahuan secara luas dan
+mendalam tentang konsep dasar sains dan rekayasa.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengenalan Java & Lingkungan Pemrograman (1)
+Konsep dasar komputasi, hardware/software,
+System.out.println, identifier, dan penanganan error
+dasar.
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1
+2 3
+Dekomposisi Prosedural (3) Static methods, alur
+kontrol program, pemanggilan metode, dan studi
+kasus dekomposisi masalah.
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+3 1
+Tipe Data Primitif & Variabel (1) Tipe data (int,
+double, dll), ekspresi aritmatika, presedensi, casting,
+deklarasi variabel, dan operator increment.
+1. Ceramah
+2. Demonstrasi
+3. Membaca
+Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+4 2
+Perulangan Terbatas (Definite Loops) (2) Struktur for
+loop, nested loops (loop bersarang), scope variabel,
+dan penggunaan konstanta kelas.
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca
+Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+5 3
+Parameter & Return Value (3) Mekanisme passing
+parameter, limitasi, overloading method, dan metode
+yang mengembalikan nilai (return).
+1. Ceramah
+2. Diskusi
+3. Resitasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+6 3
+Penggunaan Objek & Grafik Dasar (3) Objek String,
+input interaktif dengan Scanner, serta pengenalan
+dasar grafik (DrawingPanel, warna, bentuk).
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+7 2
+Eksekusi Kondisional (2) Struktur if/else, operator
+relasional, nested if, dan penanganan kondisi
+majemuk.
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+8 1, 2, 3 Midterm
+Tugas/Kerja
+Mandiri
+UTS
+2 x 50
+menit
+1
+9 1, 2
+Pemrosesan Teks & Algoritma Kumulatif (1), (2) Tipe
+data char, format output (printf), algoritma
+penjumlahan kumulatif, serta pre/postconditions.
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+10 2
+Perulangan Tak Tentu (Indefinite Loops) (2) Struktur
+while dan do/while, penggunaan Random, dan
+simulasi sederhana.
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+11 2
+Logika Boolean & Algoritma Sentinel (2) Tipe
+boolean, operator logika, short-circuit evaluation,
+fencepost algorithms, dan penanganan user error.
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+12 4
+Dasar Pemrosesan File (4) Membaca file eksternal,
+penggunaan Scanner untuk file, path direktori, dan
+token-based processing.
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+13 4
+Pemrosesan File Lanjut (4) Line-based processing
+(memproses per baris), menulis output ke file
+(PrintStream), dan studi kasus data.
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Studi Kasus
+5. Proyek
+2 x 50
+menit
+1
+14 4
+Dasar Array (4) Konstruksi array, traversal (akses
+elemen), for-each loop, dan algoritma dasar array
+(searching/replacing).
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Studi Kasus
+5. Proyek
+2 x 50
+menit
+1
+15 4
+Teknik Array Lanjut & Multidimensi (4) Reference
+semantics, array objek, array multidimensi
+(2D/Jagged), dan manipulasi data kompleks.
+1. Diskusi
+2. Resitasi
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Studi Kasus
+4. Proyek
+2 x 50
+menit
+1
+16
+1, 2, 3,
+4
+UAS Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. UAS
+2 x 50
+menit
+1
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 10
+c. Tugas 10
+d. UTS 10
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60202-Pemrograman 1 (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 1 336
+3 Demonstrasi 1 136
+4 Membaca Referensi 2 200
+5 Term Paper 0 0
+6 Ceramah 13 1436
+7 Diskusi 12 2560
+8 Resitasi 2 236
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 2 472
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5376 menit
+Total dalam Jam 89.6 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Reges, S., & Stepp, M. (2019). Building Java programs: A back to basics approach (5th ed.). Pearson.
+1.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Nurkhamid S.Si., M.Kom., Ph.D.
+NIP: 196807071997021001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60202-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

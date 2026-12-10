@@ -1,0 +1,364 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Bahasa Inggris Tujuan Khusus/MWU60201
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Yuniar Indrihapsari S.T., M.Eng.
+Bahasa Pengantar : Bahasa Inggris
+A. DESKRIPSI MATA KULIAH
+This course is designed to equip first-semester Information Technology students with essential English language skills tailored for academic and professional
+contexts within the IT field. The course emphasizes the development of technical vocabulary, reading comprehension of IT-related texts, structured academic
+writing (including formal proposals), and effective oral presentation skills. Through task-based activities, students will engage in practical language use such as
+describing IT concepts, writing technical documentation, and delivering individual presentations. The final outcomes include the submission of a formal written
+proposal and an individual oral presentation using appropriate English for specific purposes (ESP) in the domain of Information Technology.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu memahami dan menggunakan kosakata serta ungkapan bahasa Inggris
+yang relevan dalam konteks Teknologi Informasi (ESP for IT) baik secara lisan maupun tulisan.
+Lulusan mampu menunjukkan kinerja yang independen,
+berkualitas, dan dapat terukur.
+2
+Mahasiswa mampu membaca dan memahami teks akademik serta populer di bidang Teknologi
+Informasi dengan menggunakan teknik membaca yang sesuai (skimming, scanning, identifying
+main ideas).
+Lulusan mampu menunjukkan kinerja yang independen,
+berkualitas, dan dapat terukur.
+3
+Mahasiswa mampu menulis dokumen akademik dan profesional seperti paragraf teknis dan
+proposal proyek TI menggunakan struktur dan tata bahasa yang tepat.
+Lulusan mampu menunjukkan kinerja yang independen,
+berkualitas, dan dapat terukur.
+4
+Mahasiswa mampu menyampaikan presentasi lisan secara individual dengan percaya diri dan
+menggunakan bahasa Inggris formal dalam konteks topik Teknologi Informasi.
+Lulusan mampu menunjukkan keterampilan komunikasi
+yang efektif dengan pemangku kepentingan.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 2
+Introduction to
+English for
+Spesial Purpose
+for IT
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+5. Kuis/Evaluasi
+6. Membaca Referensi
+Mahasiswa mengikuti diskusi pengantar
+tentang ESP, perbedaan antara General
+English dan English for IT, dan mendiskusikan
+pentingnya bahasa Inggris dalam konteks
+dunia profesional TI. Mahasiswa juga
+mengikuti pre-test untuk mengukur
+kemampuan awal.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+3, 6
+2 1
+Basic IT
+Vocabulary &
+Parts of Speech
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Tugas/Kerja Mandiri
+Mahasiswa mempelajari dan mengidentifikasi
+kosakata dasar dalam bidang TI serta
+mengklasifikasikan kosakata tersebut ke
+dalam parts of speech melalui latihan
+individual dan kelompok.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+4, 5, 7
+3 2
+Reading Skills for
+IT Texts
+1. Ceramah
+2. Eksperimen/Praktek
+Mahasiswa membaca teks akademik dan
+populer tentang topik TI menggunakan
+strategi skimming dan scanning, kemudian
+mendiskusikan ide pokok dan informasi
+penting bersama kelompok.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2
+4 3
+Writing Basics for
+IT Context
+1. Ceramah
+2. Eksperimen/Praktek
+Mahasiswa berlatih menyusun paragraf teknis
+menggunakan struktur SVO dan grammar
+yang tepat dengan topik terkait dunia TI.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2, 6
+5 4
+Describing IT
+Concepts
+1. Ceramah
+2. Eksperimen/Praktek
+3. Tugas/Kerja Mandiri
+Mahasiswa mempersiapkan dan
+mempresentasikan penjelasan lisan tentang
+konsep TI dasar menggunakan kosakata
+teknis dalam kalimat efektif.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Presentasi
+2 x 50
+menit
+4, 7
+6 2
+Listening Skills
+for IT
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+Mahasiswa mendengarkan video atau
+presentasi terkait teknologi dan mengerjakan
+latihan pemahaman untuk menangkap ide
+utama serta informasi detail.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+6
+7 4
+Writing Technical
+Descriptions
+1. Ceramah
+2. Tugas/Kerja Mandiri
+Mahasiswa menyusun petunjuk teknis (how-
+to/instruction) menggunakan kalimat imperatif
+dan kosakata TI sesuai konteks.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+8 4
+Mid Project
+Preparation
+Ceramah
+Mahasiswa bekerja dalam kelompok untuk
+menyusun outline proposal proyek teknologi
+informasi, termasuk riset kosakata, referensi,
+dan struktur penulisan.
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Proyek
+2 x 50
+menit
+2, 6
+9 4
+Mid Project
+Presentation
+1. Eksperimen/Praktek
+2. Kuis/Evaluasi
+Mahasiswa mempresentasikan hasil proyek
+kelompok secara lisan dengan struktur
+presentasi yang sesuai dan mendapatkan
+umpan balik dari dosen dan teman.
+Presentasi
+2 x 50
+menit
+6
+10 3
+Proposal Writing
+Skills
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+4. Kuis/Evaluasi
+Mahasiswa menganalisis contoh proposal
+formal dalam bidang teknologi dan
+mengidentifikasi struktur umum serta elemen
+pentingnya
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+11 3
+Writing
+Background &
+Objectives
+1. Ceramah
+2. Tugas/Kerja Mandiri
+Mahasiswa menyusun bagian latar belakang
+dan tujuan proposal secara terstruktur dengan
+kalimat yang efektif dan kohesif.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+2
+12 3
+Writing Proposed
+Solution &
+Benefits
+1. Ceramah
+2. Tugas/Kerja Mandiri
+Mahasiswa menulis bagian solusi dan
+manfaat dari proposal dengan memperhatikan
+kejelasan gagasan dan penggunaan istilah
+teknis.
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+13 4
+Final Project
+Preparation
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+Mahasiswa melakukan revisi draf proposal
+akhir berdasarkan umpan balik dosen dan
+menyiapkan isi presentasi akhir.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2
+14 4
+Final Project
+Submission &
+Rehearsal
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Tugas/Kerja Mandiri
+5. Membaca Referensi
+6. Term Paper
+Mahasiswa menyerahkan proposal lengkap
+dan melakukan latihan presentasi dengan
+fokus pada pengucapan, kejelasan, dan
+struktur presentasi.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Proyek
+2 x 50
+menit
+6
+15 4
+Final Project
+Presentation
+1. Demonstrasi
+2. Tugas/Kerja Mandiri
+3. Term Paper
+Mahasiswa mempresentasikan proposal
+secara individu dengan bahasa Inggris formal
+di hadapan dosen dan/atau teman sekelas.
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. Proyek
+2 x 50
+menit
+6
+16 4
+Reflection &
+Feedback
+1. Diskusi
+2. Tugas/Kerja Mandiri
+Mahasiswa mengikuti sesi refleksi bersama
+untuk mengevaluasi pembelajaran,
+membagikan pengalaman, dan menerima
+umpan balik akhir dari dosen dan teman.
+Proyek
+2 x 50
+menit
+3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 0
+c. Tugas 5
+d. UTS 20
+e. UAS 20
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK MWU60201-Bahasa Inggris Tujuan Khusus (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 9 830
+2 Tugas/Kerja Mandiri 9 1190
+3 Demonstrasi 4 510
+4 Membaca Referensi 2 240
+5 Term Paper 2 1200
+6 Ceramah 13 420
+7 Diskusi 5 920
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 3 50
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5360 menit
+Total dalam Jam 89.33 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Adamson, D. D. (2003). Nucleus: English for Science and Technology. Longman.
+1.
+Jamilah, J., Suwarsih, M., & Priyana, J. (2018). English for Study Skills Development. Universitas Negeri Yogyakarta.
+2.
+Jamilah, J., et al. (2016). Modul Perkuliahan Bahasa Inggris untuk Kepentingan Akademik. Universitas Negeri Yogyakarta.
+3.
+Thornbury, S. (2002). How to Teach Vocabulary. Longman.
+4.
+McCarthy, M., & O'Dell, F. (2017). English Vocabulary in Use: Upper-Intermediate (4th ed.). Cambridge University Press.
+5.
+Nunan, D. (2003). Practical English Language Teaching. McGraw-Hill.
+6.
+Kirkpatrick, B. (2004). Thematic Vocabulary: A Resource Book. Longman.
+7.
+Hornby, A. S. (2020). Oxford Advanced Learner's Dictionary (10th ed.). Oxford University Press.
+8.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Yuniar Indrihapsari S.T., M.Eng.
+NIP: 198206212010122002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-MWU60201-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

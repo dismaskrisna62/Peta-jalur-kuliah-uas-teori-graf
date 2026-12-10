@@ -1,0 +1,104 @@
+kode,nama,semester,sks,status,in_degree,out_degree,level,slack,blocking,blocking_sks,delay,level_sks,delay_sks,betweenness,pagerank_rev,pagerank_rev_w,kompleksitas,kompleksitas_sks
+INF60202,Pemrograman 1,1,2,Wajib,0,6,1,0,12,22,4,2,8,0.0,0.04414,0.04553,16,30
+INF60226,Rekayasa Perangkat Lunak,3,2,Wajib,0,9,1,2,12,23,3,2,6,0.0,0.0523,0.052,15,29
+INF60221,Jaringan Komputer,3,2,Wajib,0,9,1,2,11,21,3,2,6,0.0,0.03659,0.03672,14,27
+INF60204,Elektronika Digital,1,2,Wajib,0,2,1,0,9,18,4,2,8,0.0,0.02235,0.02016,13,26
+INF60206,Logika,1,2,Wajib,0,1,1,0,8,16,4,2,8,0.0,0.01731,0.01964,12,24
+INF60275,Struktur Diskret,2,2,Wajib,2,6,2,0,7,14,4,4,8,0.00136,0.02678,0.02692,11,22
+INF60223,Basis Data,3,2,Wajib,0,1,1,2,7,13,4,2,8,0.0,0.03175,0.03008,11,21
+INF60222,Kalkulus Diferensial,1,2,Wajib,0,2,1,0,5,11,4,2,9,0.0,0.02549,0.02583,9,20
+INF60218,Komunikasi Data,3,2,Wajib,0,6,1,2,8,14,3,2,5,0.0,0.02319,0.02415,11,19
+INF60209,Pemrograman 2,2,2,Wajib,1,2,2,0,6,11,4,4,8,0.00058,0.0242,0.02436,10,19
+INF60216,Pemrograman Web,4,2,Wajib,1,4,2,2,6,11,4,4,8,0.00058,0.03037,0.02841,10,19
+MKK60301,Metodologi Penelitian,4,3,Wajib,0,1,1,3,1,8,2,3,11,0.0,0.00845,0.0093,3,19
+INF60371,Capstone Project,6,3,Wajib,0,1,1,5,1,8,2,3,11,0.0,0.00845,0.00761,3,19
+INF60214,Fisika,1,2,Wajib,0,4,1,0,6,10,3,2,5,0.0,0.01815,0.01888,9,15
+INF60225,Media Digital,2,2,Wajib,0,5,1,1,5,9,3,2,6,0.0,0.03037,0.03034,8,15
+INF60307,Aljabar Linear dan Persamaan Diferensial,2,3,Wajib,1,3,2,0,3,6,4,5,9,0.00024,0.01456,0.01485,7,15
+INF60238,Keamanan Siber,4,2,Wajib,1,4,2,2,4,7,3,4,6,0.00019,0.01433,0.01671,7,13
+INF60296,Sistem Operasi,2,2,Wajib,0,4,1,1,4,8,2,2,4,0.0,0.01433,0.01426,6,12
+INF60234,Arsitektur Perangkat Lunak,4,2,Wajib,2,2,3,1,2,4,4,6,8,0.00039,0.01097,0.00954,6,12
+INF60220,Pemrograman Visual,3,2,Wajib,1,2,3,0,2,3,4,6,8,0.00039,0.01601,0.01602,6,11
+INF60285,Aplikasi Web,5,2,Wajib,1,2,3,2,2,3,4,6,8,0.00039,0.01097,0.00864,6,11
+INF60130,Sistem Pendukung Keputusan,4,1,Mata Kuliah Pilihan,1,3,2,2,3,6,3,3,5,0.00029,0.01349,0.01302,6,11
+INF60201,Teori Peluang dan Statistika,4,2,Wajib,2,1,3,1,1,2,4,7,9,0.00029,0.00845,0.00754,5,11
+MKK60801,Tugas Akhir Sarjana,8,8,Wajib,2,0,2,6,0,0,2,11,11,0.0,0.00593,0.00593,2,11
+INF60217,Teori Graf dan Aplikasinya,3,2,Wajib,1,1,3,0,1,2,4,6,8,0.0,0.00845,0.00926,5,10
+INF60239,Teknologi Multimedia,3,2,Wajib,1,2,2,1,2,4,3,4,6,0.0,0.01097,0.01138,5,10
+INF60147,Komunikasi Nirkabel,5,1,Mata Kuliah Pilihan,2,2,2,3,2,4,3,3,5,0.00039,0.01097,0.01296,5,9
+INF60290,Machine Learning,6,2,Mata Kuliah Pilihan,2,0,4,2,0,0,4,9,9,0.0,0.00593,0.00593,4,9
+INF60211,Kalkulus Integral,2,2,Wajib,1,1,2,0,1,2,3,4,6,5e-05,0.00845,0.00856,4,8
+INF60263,Analisis Algoritma,4,2,Wajib,2,0,4,0,0,0,4,8,8,0.0,0.00593,0.00593,4,8
+INF60256,Perancangan dan Pengembangan Service API,6,2,Wajib,2,0,4,2,0,0,4,8,8,0.0,0.00593,0.00593,4,8
+INF60246,Praktik Pengembangan Aplikasi Mobile,5,2,Mata Kuliah Pilihan,1,0,4,1,0,0,4,8,8,0.0,0.00593,0.00593,4,8
+INF60257,Pengembangan Sistem Berorientasi Objek,6,2,Mata Kuliah Pilihan,2,0,4,2,0,0,4,8,8,0.0,0.00593,0.00593,4,8
+INF60258,Praktik Pengembangan Sistem Berorientasi Objek,6,2,Mata Kuliah Pilihan,2,0,4,2,0,0,4,8,8,0.0,0.00593,0.00593,4,8
+INF60212,Struktur Data,2,2,Wajib,0,2,1,1,2,3,2,2,4,0.0,0.01097,0.00975,4,7
+INF60156,Praktik Pengembangan Service API,6,1,Wajib,2,0,4,2,0,0,4,7,7,0.0,0.00593,0.00593,4,7
+INF60145,Pengembangan Aplikasi Mobile,5,1,Mata Kuliah Pilihan,1,0,4,1,0,0,4,7,7,0.0,0.00593,0.00593,4,7
+INF60289,Metode Numerik,4,2,Mata Kuliah Pilihan,2,0,3,1,0,0,3,7,7,0.0,0.00593,0.00593,3,7
+INF60203,Praktik Pemrograman 1,1,2,Wajib,0,1,1,0,1,2,2,2,4,0.0,0.00845,0.00846,3,6
+INF60295,Praktik Aplikasi Web,5,2,Wajib,1,0,3,2,0,0,3,6,6,0.0,0.00593,0.00593,3,6
+INF60267,Disain Web,5,2,Mata Kuliah Pilihan,1,0,3,2,0,0,3,6,6,0.0,0.00593,0.00593,3,6
+INF60268,Praktik Disain Web,5,2,Mata Kuliah Pilihan,1,0,3,2,0,0,3,6,6,0.0,0.00593,0.00593,3,6
+INF60259,Jaringan Terdistribusi,6,2,Mata Kuliah Pilihan,3,0,3,3,0,0,3,6,6,0.0,0.00593,0.00593,3,6
+INF60260,Praktik Jaringan Terdistribusi,6,2,Mata Kuliah Pilihan,3,0,3,3,0,0,3,6,6,0.0,0.00593,0.00593,3,6
+INF60269,Artificial Inteligence,6,2,Mata Kuliah Pilihan,2,0,3,3,0,0,3,6,6,0.0,0.00593,0.00593,3,6
+INF60282,Praktik Artificial Inteligence,6,2,Mata Kuliah Pilihan,2,0,3,3,0,0,3,6,6,0.0,0.00593,0.00593,3,6
+INF60281,Broadcasting,6,2,Mata Kuliah Pilihan,2,0,3,3,0,0,3,6,6,0.0,0.00593,0.00593,3,6
+INF60274,Praktik Broadcasting,6,2,Mata Kuliah Pilihan,2,0,3,3,0,0,3,6,6,0.0,0.00593,0.00593,3,6
+INF60278,Sistem Pakar,6,2,Mata Kuliah Pilihan,2,0,3,3,0,0,3,6,6,0.0,0.00593,0.00593,3,6
+MLK60603,Praktik Industri,7,6,Wajib,0,0,1,6,0,0,1,6,6,0.0,0.00593,0.00593,1,6
+MLK60605,Kuliah Kerja Nyata,7,6,Wajib,0,0,1,6,0,0,1,6,6,0.0,0.00593,0.00593,1,6
+INF60271,Internet of Things,6,2,Mata Kuliah Pilihan,2,0,3,3,0,0,3,5,5,0.0,0.00593,0.00593,3,5
+INF60272,Praktik Internet of Things,6,2,Mata Kuliah Pilihan,2,0,3,3,0,0,3,5,5,0.0,0.00593,0.00593,3,5
+INF60208,Organisasi dan Arsitektur Komputer,2,2,Wajib,1,0,2,0,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60210,Praktik Pemrograman 2,2,2,Wajib,2,0,2,0,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60213,Algoritma Pemrograman,3,2,Wajib,2,0,2,1,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60228,Manajemen Proyek,4,2,Wajib,1,0,2,2,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60242,Interaksi Manusia Komputer,5,2,Wajib,1,0,2,3,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60231,Praktik Sistem Pendukung Keputusan,4,2,Mata Kuliah Pilihan,1,0,2,2,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60244,Praktik Desain Komunikasi Visual,4,2,Mata Kuliah Pilihan,1,0,2,2,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60248,Praktik Komunikasi Nirkabel,5,2,Mata Kuliah Pilihan,2,0,2,3,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60249,Manajemen Sistem Informasi,5,2,Mata Kuliah Pilihan,1,0,2,3,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60250,Praktik Manajemen Sistem Informasi,5,2,Mata Kuliah Pilihan,1,0,2,3,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60251,Administrasi Jaringan,5,2,Mata Kuliah Pilihan,2,0,2,3,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60252,Praktik Administrasi Jaringan,5,2,Mata Kuliah Pilihan,2,0,2,3,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60264,Praktik Scripting Languages,5,2,Mata Kuliah Pilihan,1,0,2,3,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60265,Voice dan Video Network,5,2,Mata Kuliah Pilihan,2,0,2,3,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60266,Praktik Voice dan Video Network,5,2,Mata Kuliah Pilihan,2,0,2,3,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60273,Scripting Languages,5,2,Mata Kuliah Pilihan,1,0,2,3,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60286,Sistem Komunikasi Optik,6,2,Mata Kuliah Pilihan,2,0,2,4,0,0,2,4,4,0.0,0.00593,0.00593,2,4
+INF60113,Praktik Algoritma Pemrograman,3,1,Wajib,2,0,2,1,0,0,2,3,3,0.0,0.00593,0.00593,2,3
+INF60143,Desain Komunikasi Visual,4,1,Mata Kuliah Pilihan,1,0,2,2,0,0,2,3,3,0.0,0.00593,0.00593,2,3
+INF60187,Praktik Sistem Komunikasi Optik,6,1,Mata Kuliah Pilihan,2,0,2,4,0,0,2,3,3,0.0,0.00593,0.00593,2,3
+INF60355,Proyek Mandiri,6,3,Wajib,0,0,1,5,0,0,1,3,3,0.0,0.00593,0.00593,1,3
+MWK60201-MWK60206,Pendidikan Agama (sesuai agama mahasiswa),1,2,Wajib,0,0,1,0,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+MWU60201,Bahasa Inggris Tujuan Khusus,1,2,Wajib,0,0,1,0,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+TEK60201,"Kesehatan, Keselamatan Kerja, dan Lingkungan",1,2,Wajib,0,0,1,0,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60205,Praktik Elektronika Digital,1,2,Wajib,0,0,1,0,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60215,Praktik Jaringan Komputer,3,2,Wajib,0,0,1,2,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60219,Praktik Komunikasi Data,3,2,Wajib,0,0,1,2,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60224,Praktik Basis Data,3,2,Wajib,0,0,1,2,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+MWK60208,Pancasila,4,2,Wajib,0,0,1,3,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+MWK60209,Bahasa Indonesia,4,2,Wajib,0,0,1,3,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+MWK60207,Pendidikan Kewarganegaraan,5,2,Wajib,0,0,1,4,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+TEK60202,Proyek Kewirausahaan,5,2,Wajib,0,0,1,4,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+TEK60203,Teknologi Hijau,5,2,Wajib,0,0,1,4,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+MWU60203,Pendidikan dan Pembangunan Berkelanjutan,5,2,Wajib,0,0,1,4,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60270,Data Mining,6,2,Wajib,0,0,1,5,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60280,Etika Profesi dan Hak Kekayaan Intelektual,6,2,Wajib,0,0,1,5,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+MWU60202,Olahraga dan Kebugaran Jasmani,6,2,Wajib,0,0,1,5,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60227,Bisnis Era Transformasi Digital,4,2,Mata Kuliah Pilihan,0,0,1,3,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60237,Praktik Cloud Computing,4,2,Mata Kuliah Pilihan,0,0,1,3,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60253,Multimedia Interaktif,5,2,Mata Kuliah Pilihan,0,0,1,4,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60254,Praktik Multimedia Interaktif,5,2,Mata Kuliah Pilihan,0,0,1,4,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60276,Pengolahan Citra Digital,5,2,Mata Kuliah Pilihan,0,0,1,4,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60232,Game Edukasi,6,2,Mata Kuliah Pilihan,0,0,1,5,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60233,Praktik Game Edukasi,6,2,Mata Kuliah Pilihan,0,0,1,5,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60279,Riset Operasi,6,2,Mata Kuliah Pilihan,0,0,1,5,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60288,Semantic Web,6,2,Mata Kuliah Pilihan,0,0,1,5,0,0,1,2,2,0.0,0.00593,0.00593,1,2
+INF60112,Praktik Struktur Data,2,1,Wajib,0,0,1,1,0,0,1,1,1,0.0,0.00593,0.00593,1,1
+INF60170,Praktik Data Mining,6,1,Wajib,0,0,1,5,0,0,1,1,1,0.0,0.00593,0.00593,1,1
+INF60136,Cloud Computing,4,1,Mata Kuliah Pilihan,0,0,1,3,0,0,1,1,1,0.0,0.00593,0.00593,1,1
+INF60177,Praktik Pengolahan Citra Digital,5,1,Mata Kuliah Pilihan,0,0,1,4,0,0,1,1,1,0.0,0.00593,0.00593,1,1

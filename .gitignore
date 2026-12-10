@@ -1,0 +1,19 @@
+# Sistem & alat lokal
+.vercel/
+.claude/
+.taste-skill/
+graphify-out/
+~$*
+*.tmp
+.env*
+node_modules/
+__pycache__/
+
+# Di luar lingkup UAS
+Simulasi khusus prodi pti/
+
+# Prototipe lama (diganti oleh "WEB PPT + simulasi graf/" dan web/)
+/index.html
+/js/
+/css/
+/assets/

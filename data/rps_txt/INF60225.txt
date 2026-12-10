@@ -1,0 +1,270 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Media Digital/INF60225
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr. Ir. Priyanto M.Kom.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Sistem Multimedia dan Media Digital membekali mahasiswa dengan pemahaman konseptual dan keterampilan praktis dalam merancang,
+memproduksi, serta mengevaluasi media digital secara efektif, estetis, dan bertanggung jawab. Perkuliahan diawali dengan konsep komunikasi efektif sebagai
+dasar penyampaian pesan multimedia. Materi mencakup desain multimedia, visual communication, interface design, usability, produksi media statis dan berbasis
+waktu mengacu pada cognitive theory of multimedia learning (CTML). Mahasiswa juga mempelajari model pengembangan proyek multimedia, evaluasi kualitas
+produk, implikasi sosial dan etika media digital, serta perkembangan platform digital dan AI generatif. Pembelajaran dilakukan melalui presentasi, diskusi, kajian
+ilmiah, analisis produk multimedia, dan pengembangan proyek media digital.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep, karakteristik, dan ekosistem
+media digital
+Lulusan menguasai pengetahuan secara luas dan mendalam tentang konsep
+dasar sains dan rekayasa.
+2
+Mahasiswa mampu menerapkan prinsip desain multimedia dalam
+pembuatan media digital
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan komputer
+di bidang teknologi informasi.
+3
+Mahasiswa mampu mengembangkan (merencanakan, membuat,
+menguji, dan mempresentasikan) konten multimedia
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+4
+Mahasiswa mampu mengevaluasi media digital dan transformasi dari
+aspek teknis, social, estetika, dan etika
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan
+solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengantar media digital: definisi &
+ruang lingkup
+1. Ceramah
+2. Diskusi
+3. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+3. UTS
+4. UAS
+2 x 50 menit 1, 2, 3
+2 1
+Komunikasi Efektif, Media, dan
+Multimedia
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Studi Kasus
+4. UTS
+2 x 50 menit 1
+3 1, 2
+Prinsip Visual dan Komunikasi
+Visual
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Studi Kasus
+4. UTS
+5. UAS
+2 x 50 menit 1
+4 2 User Scan Pattern
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Studi Kasus
+4. UTS
+2 x 50 menit 1
+5 2 Static Media
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Studi Kasus
+4. UTS
+5. UAS
+2 x 50 menit 1
+6 1, 2 Media berbasis waktu: audio & video
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Studi Kasus
+4. UTS
+5. UAS
+2 x 50 menit 1
+7 1, 2 Multimedia Principles (01)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+1. Kuis
+2. Studi Kasus
+3. UTS
+4. UAS
+2 x 50 menit 1, 2
+8 1, 2 Ujian Tengah Semester Kuis/Evaluasi UTS 2 x 50 menit 1, 2
+9 1, 2 Multimedia Principles (02)
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Studi Kasus
+4. UTS
+5. UAS
+2 x 50 menit 2
+10 2, 4
+Meningkatkan Penyampaian Pesan
+dengan Video
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Studi Kasus
+4. UTS
+5. UAS
+2 x 50 menit 1, 2
+11 2, 3
+Tahapan Pengembangan Produk
+Multimedia
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Studi Kasus
+4. UTS
+5. UAS
+2 x 50 menit 1
+12 3, 4
+Digital Media and Social
+Transformation in the Information
+Society
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Studi Kasus
+4. UTS
+5. UAS
+2 x 50 menit 3
+13 1, 2, 3, 4 Tugas Proyek Media
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Studi Kasus
+5. UTS
+6. UAS
+2 x 50 menit 2, 3, 4
+14 3, 4 Presentasi Proyek Media
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+1. Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50 menit 1, 2, 3, 4
+15 2, 3, 4 Presentasi Proyek Media
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+1. Kuis
+2. Studi Kasus
+3. UTS
+4. UAS
+2 x 50 menit 1, 2, 3, 4
+16 1, 2, 3, 4 Ujian Akhir Semester Tugas/Kerja Mandiri UAS 2 x 50 menit 1, 2, 3, 4
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 1.0 2.0 1.0 1.0
+b. Kuis 10 2.0 3.0 3.0 2.0
+c. Tugas 10 3.0 3.0 2.0 2.0
+d. UTS 10 3.0 2.0 3.0 2.0
+e. UAS 15 3.0 4.0 3.0 5.0
+2. Partisipatif
+a. Studi Kasus 50 10.0 10.0 10.0 20.0
+b. Team Based Project 0
+TOTAL 100 22 24 22 32
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60225-Media Digital (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 2 840
+3 Demonstrasi 12 1200
+4 Membaca Referensi 13 1540
+5 Term Paper 0 0
+6 Ceramah 14 1400
+7 Diskusi 14 1400
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 6560 menit
+Total dalam Jam 109.33 jam
+Keterangan: Beban kerja mahasiswa berlebih.
+F. REFERENSI
+Costello, V. (2024). Multimedia Foundations: Core Concepts for Digital Design (3rd ed.). Routledge.
+1.
+Mayer, R. E. (Ed.). (2014). The Cambridge handbook of multimedia learning (2nd ed.). Cambridge University Press.
+2.
+Delfanti, A., & Arvidsson, A. (2019). Introduction to Digital Media. Wiley.
+3.
+Pate, A., & Posey, S. (2016). Effects of applying multimedia design principles in PowerPoint lecture redesign. Currents in Pharmacy Teaching and Learning,
+4.
+*8*(2), 235-239. https://doi.org/10.1016/j.cptl.2015.12.014
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr. Ir. Priyanto M.Kom.
+NIP: 196206251985031002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60225-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

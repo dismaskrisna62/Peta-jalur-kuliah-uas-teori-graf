@@ -1,0 +1,368 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Artificial Intelligence/INF60282
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Pipit Utami S.Pd.T., M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Praktik Artificial Intelligence membekali mahasiswa dengan kemampuan merancang, mengembangkan, mengimplementasikan, dan mengevaluasi
+solusi berbasis kecerdasan artifisial untuk menyelesaikan permasalahan nyata di berbagai bidang. Melalui pendekatan project-based learning, mahasiswa
+mempraktikkan tahapan pengembangan sistem AI mulai dari pengumpulan dan praproses data, eksplorasi data, pembangunan model machine learning dan deep
+learning, pelatihan model, evaluasi kinerja, hingga deployment sederhana menggunakan perangkat dan pustaka AI modern. Praktikum mencakup penerapan
+berbagai teknik kecerdasan artifisial seperti klasifikasi, regresi, clustering, computer vision, natural language processing, dan generative AI menggunakan bahasa
+pemrograman Python serta framework pendukung seperti Scikit-Learn, TensorFlow, atau PyTorch. Selain aspek teknis, mahasiswa juga dilatih untuk menerapkan
+prinsip etika, keamanan, dan tanggung jawab dalam pengembangan teknologi AI. Pada akhir perkuliahan, mahasiswa diharapkan mampu menghasilkan proyek AI
+yang fungsional, terdokumentasi dengan baik, dan relevan dengan kebutuhan industri maupun masyarakat.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menginstal, mengonfigurasi, dan menggunakan lingkungan
+pengembangan untuk eksperimen AI (Python, Orange, Scilab, dll)
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+2
+Mahasiswa mampu mengembangkan sistem AI sederhana menggunakan rule-
+based reasoning.
+Lulusan mampu menunjukkan kesadaran dan kepekaan sosial untuk
+menyebarluaskan ide ke masyarakat dan lingkungan sekitar.
+3
+Mahasiswa mampu membangun dan mengevaluasi model supervised learning
+untuk klasifikasi dan prediksi.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+4
+Mahasiswa mampu menerapkan teknik unsupervised learning untuk
+pengelompokan dan eksplorasi data.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+5
+Mahasiswa mampu merancang dan mengimplementasikan proyek aplikasi
+berbasis AI untuk menyelesaikan masalah nyata berskala kecil.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Konsep dasar AI, sejarah
+dan paradigma AI (symbolic
+vs statistical), AI endto-end
+system
+1. Ceramah
+2.
+Eksperimen/Praktek
+Mahasiswa melakukan
+instalasi environment
+pemrograman (seperti
+Anaconda/Jupyter Notebook
+atau Orange) dan menjalankan
+script dasar Python untuk
+memvalidasi kesiapan tools
+eksperimen AI.
+Mampu
+membangun (C6)
+lingkungan
+pengembangan
+lokal yang siap
+digunakan tanpa
+error instalasi.
+Kehadiran/Keaktifan
+2 x 50
+menit
+1
+2 1, 5
+Arsitektur lingkungan
+pengembangan AI
+1. Ceramah
+2.
+Eksperimen/Praktek
+Praktikum mendefinisikan
+state, initial state, goal state,
+dan action menggunakan
+struktur data dasar (seperti
+Graph atau Tree di Python)
+Mampu merancang
+(C6) kode
+representasi ruang
+masalah dari
+sebuah kasus
+nyata sederhana.
+Kehadiran/Keaktifan
+2 x 50
+menit
+1
+3 1
+Perumusan masalah &
+representasi masalah
+1. Ceramah
+2.
+Eksperimen/Praktek
+Mahasiswa secara hands-on
+menulis algoritma pencarian
+BFS (Breadth-First Search)
+dan DFS (Depth-First Search)
+untuk menelusuri Graph yang
+dibuat pada minggu
+sebelumnya.
+Mampu
+menerapkan (C3)
+algoritma blind
+search yang dapat
+menemukan goal
+state dengan
+benar.
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1
+4 1
+Mengintegrasikan fungsi
+heuristik ke dalam algoritma
+pencarian untuk optimasi
+performa.
+1. Ceramah
+2.
+Eksperimen/Praktek
+Mahasiswa mempraktikkan
+penulisan fungsi heuristik dan
+mengimplementasikan
+algoritma A* (A-Star) untuk
+penyelesaian masalah
+pencarian rute terpendek
+(pathfinding).
+Mampu
+mengkodekan (C6)
+algoritma informed
+search berbasis
+heuristik secara
+efisien.
+Tugas
+2 x 50
+menit
+1
+5 1
+Memodifikasi algoritma A*
+untuk berbagai skenario
+komputasi yang lebih
+kompleks.
+1. Ceramah
+2.
+Eksperimen/Praktek
+Praktikum bereksperimen
+dengan berbagai variasi
+heuristik pada algoritma A* dan
+mengukur metrik performansi
+waktu eksekusinya.
+Mampu
+membandingkan
+(C5) metrik
+performansi dari
+berbagai modifikasi
+algoritma
+pencarian.
+Tugas
+2 x 50
+menit
+2
+6 1, 4
+Menerapkan algoritma
+evolusioner untuk optimasi
+eksplorasi ruang masalah.
+1. Ceramah
+2.
+Eksperimen/Praktek
+Menulis script Genetic
+Algorithm (GA), meliputi
+inisialisasi populasi, crossover,
+dan mutasi untuk
+menyelesaikan studi kasus
+pencarian solusi optimal.
+Kehadiran/Keaktifan
+2 x 50
+menit
+1
+7 2
+Mengembangkan sistem AI
+sederhana menggunakan
+rule-based reasoning.
+1. Ceramah
+2.
+Eksperimen/Praktek
+Menggunakan pustaka Fuzzy
+Logic (misal: scikit-fuzzy di
+Python) untuk merancang
+fungsi keanggotaan dan basis
+aturan (IF-THEN) pada metode
+Mamdani.
+Tugas
+2 x 50
+menit
+1
+8 1, 2, 3 Ujian Tengah Semester Kuis/Evaluasi UTS
+2 x 50
+menit
+1
+9 2
+Menerapkan sistem rule-
+based reasoning metode
+Sugeno untuk kasus riil.
+1. Ceramah
+2.
+Eksperimen/Praktek
+Mahasiswa mendesain sistem
+prediksi sederhana
+menggunakan metode Fuzzy
+Sugeno di mana output-nya
+berupa konstanta matematis.
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2
+10 2, 5
+Mendesain algoritma
+perencanaan otomasi agen
+cerdas.
+1. Ceramah
+2.
+Eksperimen/Praktek
+Tugas
+2 x 50
+menit
+1
+11 3
+Membangun dan
+mengevaluasi model
+supervised learning untuk
+klasifikasi dan prediksi.
+1. Ceramah
+2.
+Eksperimen/Praktek
+Tugas
+2 x 50
+menit
+1, 2
+12 4, 5
+Merancang dan
+mengimplementasikan
+proyek aplikasi berbasis AI
+(Tahap 1: Analisis Data &
+Eksplorasi).
+Tugas/Kerja Mandiri Proyek
+2 x 50
+menit
+1, 2
+13 5
+Merancang dan
+mengimplementasikan
+proyek aplikasi berbasis AI
+(Tahap 2: Pemodelan AI).
+Tugas/Kerja Mandiri
+Mahasiswa bekerja dalam tim
+untuk melatih model utama
+(Searching, Fuzzy, atau
+Machine Learning) untuk
+menyelesaikan masalah nyata
+berskala kecil yang disepakati.
+Proyek
+2 x 50
+menit
+1, 2
+14 5
+Merancang dan
+mengimplementasikan
+proyek aplikasi berbasis AI
+(Tahap 3: Integrasi Sistem).
+Tugas/Kerja Mandiri
+Menyatukan fungsi-fungsi
+script AI ke dalam sebuah
+purwarupa (GUI sederhana,
+Command Line CLI, atau
+antarmuka Web mini) agar
+interaktif.
+Proyek
+2 x 50
+menit
+1, 2
+15 5
+Mengevaluasi dan
+mendemonstrasikan proyek
+aplikasi berbasis AI.
+Tugas/Kerja Mandiri Proyek
+2 x 50
+menit
+1, 2
+16
+1, 2, 3,
+4, 5
+Ujian Akhir Semester Kuis/Evaluasi UAS
+2 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4 CPMK 5
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 0
+c. Tugas 0
+d. UTS 0
+e. UAS 50 20.0 10.0 20.0
+2. Partisipatif
+a. Studi Kasus 50 10.0 10.0 10.0 10.0 10.0
+b. Team Based Project 0
+TOTAL 100 10 10 30 20 30
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60282-Praktik Artificial Intelligence (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 10 1700
+2 Tugas/Kerja Mandiri 4 2400
+3 Demonstrasi 0 0
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 10 1000
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 2 360
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5460 menit
+Total dalam Jam 91 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Russell and Norvig, Artificial Intelligence: A Modern Approach (Third edition)
+1.
+David L Poole and Alan K Mackworth, Artificial Intelligence: Foundations of Computational Agents
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Pipit Utami S.Pd.T., M.Pd.
+NIP: 198804222014042001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60282-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

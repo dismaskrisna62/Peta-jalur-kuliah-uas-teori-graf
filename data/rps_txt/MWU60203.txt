@@ -1,0 +1,546 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Pendidikan dan Pembangunan Berkelanjutan/MWU60203
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Yussi Anggraini M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini merupakan mata kuliah wajib. Tujuan mata kuliah ini untuk : a) membangun kemampuan analisis mahasiswa dalam memahami pendidikan untuk
+pembangunan berkelanjutan; b) membangun kemampuan mahasiswa dalam memahami konsep pembangunan berkelanjutan dan menganalisis tujuan SDGs; c)
+membangun kemampuan mahasiswa untuk mengimplementasikan indikator SDGs dalam praktik pendidikan dan pembangunan berkelanjutan di masyarakat.
+Bahan kajian mata kuliah ini meliputi konsep pendidikan untuk pembangunan, kebijakan internasional dalam pembangunan berkelanjutan, konsep pembangunan
+berkelanjutan, dan Tujuan SDGs yang terangkum dalam 17 indikator. Kegiatan perkuliahan dilakukan melalui metode diskusi, simulasi, studi kasus, presentasi
+dan proyek. Penilaian yang akan dilakukan meliputi kuis, tugas, UTS, UAS, partisipasi, dan proyek
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar pendidikan untuk pembangunan
+berkelanjutan dan peranannya dalam konteks global dan lokal.
+Lulusan mampu menunjukkan keterampilan komunikasi yang
+efektif dengan pemangku kepentingan.
+2
+Mahasiswa mampu menganalisis isu-isu keberlanjutan yang berkaitan dengan
+lingkungan, sosial, dan ekonomi dalam pengembangan teknologi informasi.
+Lulusan mampu menunjukkan keterampilan komunikasi yang
+efektif dengan pemangku kepentingan.
+3
+Mahasiswa mampu merancang solusi berbasis teknologi informasi yang mendukung
+tujuan pembangunan berkelanjutan.
+Lulusan mampu menunjukkan keterampilan komunikasi yang
+efektif dengan pemangku kepentingan.
+4
+Mahasiswa mampu menunjukkan sikap kritis, kolaboratif, dan bertanggung jawab
+dalam mendukung praktik berkelanjutan di lingkungan akademik dan profesional.
+Lulusan mampu menunjukkan keterampilan komunikasi yang
+efektif dengan pemangku kepentingan.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/
+Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Konsep pendidikan untuk
+pembangunan: a. Pendidikan sebagai
+pusat peradaban b. Pembangunan
+multidimensi c. Hubungan dialektis
+pendidikan dengan pembangunan
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+- Membuat ringkasan
+pendidikan untuk
+pembangunan
+- Dapat menyebutkan
+pendidikan sebagai
+pusat peradaban dan
+hubungan pendidikan
+dengan
+pembangunan
+Kehadiran/Keaktifan
+2 x 50
+menit
+2, 4, 6, 7
+2 1
+Pembangunan Berkelanjutan: a.
+Kebijakan internasional pembangunan
+berkelanjutan b. Konsep pembangunan
+berkelanjutan c. Tujuan pembangunan
+berkelanjuan
+1. Ceramah
+2. Diskusi
+3.
+Kuis/Evaluasi
+- Membuat ringkasan
+kebijakan
+internasional, konsep
+dan tujuan
+pembangunan
+berkelanjutan
+- Dapat menyebutkan
+kebijakan
+internasional, konsep
+dan tujuan
+pembangunan
+berkelanjutan
+1.
+Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+2, 4, 6, 7
+3 2
+Peran lembaga pendidikan dalam
+mencapai tujuan SDGs
+1. Ceramah
+2. Diskusi
+- membuat ringkasan
+peran pendidikan
+dapat menyebutkan
+peran pendidikan
+dalam mencapai
+SDGs
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2, 5, 6,
+7
+4 2
+Praktik pendidikan dalam SDGs
+sebagai contoh kasus
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+- membuat analisis
+dari kasus praktik
+pendidikan - membuat
+rekomendasi terhadap
+isu-isu tujuan SDG s
+- Dapat menganalisis
+kasus - Dapat
+menyusun
+rekomendasi dari
+kasus
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 3, 4, 6,
+7
+5 2
+Tema 1 :Tanpa Kemiskinan: a.
+Penduduk yang hidup di bawah garis
+kemiskinan nasional dan internasional.
+b. Sistem perlindungan sosial c. Akses
+layanan dasar d. Ketahanan
+masyarakat Tema 2 : Tanpa Kelaparan
+a. Prevalensi kekurangan gizi b.
+Prevalensi stunting c. Prevalensi
+ketidakamanan pangan d. Produktivitas
+pertanian
+1. Ceramah
+2. Diskusi
+- membuat rangkuman
+- membuat
+rekomendasi terhadap
+isu-isu tujuan SDG s
+- Dapat menyebutkan
+tujuan SDGs dalam
+indikator "tanpa
+kemiskinan dan tanpa
+kelaparan".
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+5, 6, 7
+6 2
+Tema 3: Kehidupan sehat dan
+sejahtera: a. Angka kematian ibu b.
+Angka kematian bayi dan balita c.
+Akses layanan kesehatan d. Kepadatan
+tenaga kesehatan Tema 4: Pendidikan
+Berkualitas a. Tingkat penyelesaian
+pendidikan dasar dan menengah b.
+Akses ke perguruan tinggi dan
+pelatihan c. Literasi dan numerasi
+orang dewasa d. Kualifikasi dan
+pelatihan pendidik
+1. Ceramah
+2. Diskusi
+- Membuat rangkuman
+- Menggarisbawahi
+poin-poin penting -
+Membuat rekomendasi
+terhadap isu-isu
+- Dapat menyebutkan
+tujuan SDGs dalam
+indikator kehidupan
+sehat dan sejahtera,
+pendidikan
+berkualitas.
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 6, 7
+7 3
+Tema 5: Kesetaraan Gender:
+Penghapusan deskriminasi terhadap
+perempuan a. Kekerasan perempuan b.
+Representasi perempuan dalam publik
+c. Akses layanan kesehatan d. Akses
+terhadap teknologi informasi Tema 6:
+Air Bersih dan Sanitasi Layak a.
+Efisiensi penggunaan air dan
+ketersediaan sumber air yang
+berkelanjutan. b. Tingkat implementasi
+pengelolaan terpadu sumber daya c.
+Partisipasi masyarakat lokal dalam
+pengelolaan air dan sanitasi
+1. Ceramah
+2. Diskusi
+- Membuat rangkuman
+- Membuat
+rekomendasi dari isu-
+isu kesetaraan gender
+dan air bersih dan
+sanitasi layak
+- Dapat menyebutkan
+indikator kesetaraan
+gender dan indikator
+air bersih dan sanitasi
+layak
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 4, 6, 7
+8 3 Ujian Tengah Semester
+1. Demonstrasi
+2. Tugas/Kerja
+Mandiri
+Mengerjakan Soal
+Dapat menjawab soal
+dengan pemikiran
+rasional
+Kehadiran/Keaktifan
+2 x 50
+menit
+1, 2, 3, 4,
+5, 6, 7
+9 3
+Tema 7 : Energi Bersih dan Terjangkau
+a. Akses terhadap listrik b. Akses
+terhadap teknologi memasak bersih c.
+Energi terhadap sumber terbarukan
+Tema 8 : Pekerjaan Layak dan
+Pertumbuhan a. Pekerjaan informal
+yang terlindungi secara hukum b.
+Pendapatan rata-rata laki-laki dan
+perempuan c. Tingkat penagngguran d.
+Proporsi pemuda yang tidak bekerja e.
+Industri pariwisata berkelanjutan dalam
+penciptaan lapangan kerja
+1. Diskusi
+2. Membaca
+Referensi
+- Membuat rangkuman
+- Membuat peta
+konsep rekomendasi
+terhadap isu-isu
+indikator SDGs
+- Dapat menyebutkan
+indikator SDGs pada
+tema energi berih dan
+terbarukan dan tema
+pekerjaan layak dan
+pertumbuhan
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 4, 6, 7
+10 3
+Tema 9 : Industri, Inovasi dan
+Infrastruktur a. Kondisi jalan untuk
+akses mobilitas penduduk b. Kontribusi
+sektor industri terhadap PDB c. Akses
+industri kecil (UMKM) d. Akses
+masyarakat ke jaringan seluler dan
+internet Tema 10 : Berkurangnya
+Ketimpangan a. Kesejahteraan
+kelompok miskin b. Proporsi
+diskriminasi atau pelecehan c.
+Pendapatan nasional bagi kelompok
+pendapatan rendah d. Stabilitas
+keuangan e. Migrasi yang tertib aman
+dan bertanggungjawab
+Diskusi
+- membuat rangkuman
+materi - membuat
+rekomendasi atas isu-
+isu indikator SDGs
+- Dapat menyebutkan
+indokator SDGs pada
+tema industri, inovasi
+dan infrastruktur serta
+tema berkurangnya
+ketimpangan
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 5, 6, 7
+11 4
+Tema 11 : Kota dan permukiman
+berkelanjutan a. Proporsi penduduk
+kota di kawasan kumuh b. Akses
+penduduk ke transportasi umum c.
+Pengolahan limbah ramah lingkungan
+d. Tata ruang, ketahana iklim dan akses
+infrastruktur e. Pelestarian warisan
+budaya Tema 12 : Konsmsi dan
+Produksi yang bertanggungjawab a.
+Implementasi kebijakan nasional terkait
+konsumsi b. Tingkat kehilangan dan
+pemborosan pangan c. Tingkat daur
+ulang nasional d. Kesadaran
+masyarakat terhadap konsumsi dan
+gaya hidup berkelanjutan
+Diskusi
+Membuat rangkuman
+materi
+- Dapat menyebutkan
+konsep dan isu-isu
+mengenai indikator
+SDGs
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+4, 6, 7
+12 4
+Tema 13: Penanganan Perubahan Iklim
+a. Rencana strategis nasional
+pengurangan risiko bencana b. Mitigasi
+dan adaptasi perubahan iklim c.
+Pendidikan dan pelatihan dalam
+mitigasi bencana Tema 14 : ekosistem
+lautan a. Tingkat pencemaran laut b.
+Pengelolaan laut secara berkelanjutan
+c. Perubahan iklim terhadap ekosistem
+laut d. Proporsi biota laut yang
+berkelanjutan e. Kontribusi hasil laut
+dalam peningkatan pendapatan
+Diskusi
+Membuat rangkuman
+materi dari tema yang
+disajikan
+- Dapat menyebutkan
+konsep dan indikator
+SDGs pada tema
+ekosistem daratan
+dan tema
+perdamaian, keadilan
+dan kelembagaan
+tangguh
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 4, 6, 7
+13 4
+Tema 15: Ekosistem daratan a.
+Perlindungan kawasan hutan untuk
+keanekaragaman hayati b. Pengelolaan
+hutan berkelanjutan c. Pelestarian
+ekosistem pegunungan d. Luas
+kawasan hutan Tema 16: Perdamaian,
+Keadilan, dan Kelembagaan Tangguh
+a. Tingkat kekerasan fisik, psikologis,
+sosial dan keamanan b. Akses
+terhadap sistem peradilan dan
+kepercayaan terhadap hukum c.
+Tingkat prevalensi suap dan korupsi d.
+Transparansi lembaga publik e.
+Perlindungan kebebasan pers
+Diskusi
+Membuat rangkuman
+tema-tema SDGs
+Dapat menyebutkan
+konsep dan indikator
+SDGs pada tema
+ekosistem daratan
+dan tema
+perdamaian, keadilan
+dan kelembagaan
+tangguh
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 5, 6, 7
+14 4
+Tema 17 : Kemitraan untuk mencapai
+tujuan a. Pengelolaan pendapatan
+domestik b. Kerja sama teknologi dan
+inovasi c. kerjasama pembangunan d.
+harmonisasi kebijakan pembangunan
+nasional Tema 18 (SDGs Desa):
+kelembagaan dinamis dan budaya desa
+adaptif a. Regulasi terkait kelembagaan
+b. Keterlibatan aktif kelembagaan
+dalam pembangunan c. Kapasitas
+perangkat desa yang profesional d.
+Partisipasi masyarakat e. Sistem
+informasi desa
+Diskusi
+Membuat rangkuman
+tema-tema SDGs
+Dapat menyebutkan
+indikator SDG s desa
+pada tema kemitraan
+untuk mencapai
+tujuan dan tema
+kelembagaan dinamis
+dan budaya desa
+adaptif
+1.
+Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 5, 6, 7
+15 4
+Kontribusi mahasiswa dalam tujuan
+pembangunan berkelanjutan yang
+terangkum dalam tema 17 SDGs dan
+tujuan ke 18 SDGs Desa.
+Kerja
+Lapangan
+Membuat kegiatan di
+masyarakat secara
+berkelompok yang
+mencerminkan salah
+satu tujuan SDGs
+Dapat menghasilkan
+tulisan dalam bentuk
+artikel yang dipublish
+di web Desa atau
+dipublish dalam berita
+online baik lokal
+maupun nasional
+Proyek
+2 x 50
+menit
+1, 2, 3, 4,
+5, 6, 7
+16 4
+Kontribusi mahasiswa dalam tujuan
+pembangunan berkelanjutan yang
+terangkum dalam tema 17 SDGs dan
+tujuan ke 18 SDGs Desa.
+Kerja
+Lapangan
+Membuat kegiatan di
+masyarakat secara
+berkelompok yang
+mencerminkan salah
+satu tujuan SDGs
+Dapat menghasilkan
+tulisan dalam bentuk
+artikel yang dipublish
+di web Desa atau
+dipublish dalam berita
+online baik lokal
+maupun nasional
+1.
+Kehadiran/Keaktifan
+2. Proyek
+2 x 50
+menit
+1, 2, 3, 4,
+5, 6, 7
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 5
+c. Tugas 15
+d. UTS 10
+e. UAS 15
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK MWU60203-Pendidikan dan Pembangunan Berkelanjutan (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 2 450
+3 Demonstrasi 1 100
+4 Membaca Referensi 2 150
+5 Term Paper 0 0
+6 Ceramah 6 430
+7 Diskusi 13 3320
+8 Resitasi 0 0
+9 Kerja Lapangan 2 600
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5230 menit
+Total dalam Jam 87.17 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Mulyadi, dkk. 2015. Pembangunan Berkelanjutan Dimensi Sosial, Ekonomi dan Lingkungan. Jakarta : P3DI Setjen DPR RI dan Azza Grafika
+1.
+Tohani, Entoh.2014. Peranan Pendidikan dalam Pembangunan. Yogyakarta : UNY Press
+2.
+Sujarwo & Tristanti. 2025. Pemberdayaan Masyarakat Berbasis Ekowisata. Yogyakarta : UNY Press
+3.
+Sujarwo dkk. 2024. Pemberdayaan Masyarakat Berbasis Ekoliterasi. Yogyakarta: UNY Press
+4.
+Alisjahbana, A.S. & Murniningsih, Endah. (2018).Tujuan Pembangunan Berkelanjutan di Indonesia, Konsep, Target & Strategi Implementasi. Bandung:
+5.
+UNPAD Press.
+UNESCO (2017). Education for Sustainable Development Goals: Learning Objectives
+6.
+United Nations (2015). Transforming Our World: The 2030 Agenda for Sustainable Development.
+7.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Yussi Anggraini M.Pd.
+NIP: 199401032023212042
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-MWU60203-2025-1-J
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

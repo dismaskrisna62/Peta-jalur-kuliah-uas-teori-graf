@@ -1,0 +1,220 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Internet of Things/INF60272
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Suprapto M.T., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Praktik Internet of Things dirancang untuk memberikan pemahaman praktis tentang konsep, teknologi, dan implementasi Internet of Things (IoT).
+Mahasiswa akan terlibat dalam serangkaian praktikum dan proyek nyata yang melibatkan penggunaan perangkat keras dan perangkat lunak IoT. Melalui kegiatan
+praktikum ini, mahasiswa akan memperoleh keterampilan dalam merancang, mengimplementasikan, dan menguji solusi IoT serta memahami aplikasi IoT dalam
+berbagai konteks.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar Internet of Things, arsitektur sistem IoT,
+dan protokol komunikasi yang digunakan.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+2
+Mahasiswa mampu merancang sistem IoT yang melibatkan sensor, aktuator, dan
+perangkat komunikasi sesuai kebutuhan aplikasi.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+3
+Mahasiswa mampu mengimplementasikan dan mengintegrasikan perangkat keras dan
+perangkat lunak dalam sistem IoT menggunakan platform yang relevan.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+4
+Mahasiswa mampu menguji, menganalisis, dan mengevaluasi performa serta
+keamanan sistem IoT berdasarkan standar teknis dan kebutuhan pengguna.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian Bentuk/ Metode Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengantar Praktikum IoT: Konsep
+dasar praktikum IoT dan
+aplikasinya
+1. Diskusi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+2 1
+Pengantar praktikum IoT dan
+pengujian koneksi
+1. Diskusi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+3 1 Project 1 Koneksi Wifi Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+4 2 Project 2 Digital Input
+1. Diskusi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+5 2 Project 3 Kontrol via Webserver
+1. Diskusi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50 menit 1, 2
+6 3 Project 4 Kontrol LED dg Blynk IoT
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+7 3
+Project 5 Kontrol dengan Adafruit
+IO
+1. Diskusi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+8 3
+Project 6 Monitoring DHT11
+Webpage
+1. Diskusi
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2
+9 4 Ujian Tengah Semester
+1. Tugas/Kerja Mandiri
+2. Kuis/Evaluasi
+UTS 2 x 50 menit 1, 2
+10 3
+Project 7 Monitoring DHT11
+mengggunakan Blynk
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2, 3, 4
+11 3
+Project 8 Monitoring Suhu
+Kelembaban menggunakan
+ThingSpeak
+1. Diskusi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2, 3, 4
+12 3
+Project 9 Voltmeter Digital
+Menggunakan Blynk
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Proyek
+2 x 50 menit 1, 2, 3, 4
+13 3 Project 10 Kontrol RGB LED
+1. Demonstrasi
+2. Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Proyek
+2 x 50 menit 1, 2, 3, 4
+14 3 Project 11 Ultrasonik Range Meter Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2, 3, 4
+15 3 Project IoT Akhir Semester Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50 menit 1, 2, 3, 4
+16 4 UJIAN AKHIR SEMESTER
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+3. Kuis/Evaluasi
+UAS 2 x 50 menit 1, 2, 3, 4
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 1.2 1.2 1.2 1.4
+b. Kuis 5 1.2 1.2 1.2 1.4
+c. Tugas 10 2.5 2.5 2.5 2.5
+d. UTS 10 2.5 2.5 2.5 2.5
+e. UAS 20 5.0 5.0 5.0 5.0
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50 12.5 12.5 12.5 12.5
+TOTAL 100 24.9 24.9 24.9 25.3
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60272-Praktik Internet of Things (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 14 2640
+2 Tugas/Kerja Mandiri 2 400
+3 Demonstrasi 2 460
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 1 100
+7 Diskusi 8 1400
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 2 400
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5400 menit
+Total dalam Jam 90 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Shetty, P., & Patel, N. (2019). Internet of Things: A Hands-On Approach. Morgan Kaufmann.
+1.
+Ni, Q., & Cui, J. (2018). Industrial Internet of Things: Cybermanufacturing Systems. Academic Press.
+2.
+Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A Survey. Computer Networks, 54(15), 2787-2805.
+3.
+Borgia, E. (2014). The Internet of Things Vision: Key Features, Applications and Open Issues. Computer Communications, 54, 1-31.
+4.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Suprapto M.T., Ph.D.
+NIP: 197507102005011002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60272-2025-2-J
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

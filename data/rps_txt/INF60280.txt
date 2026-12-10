@@ -1,0 +1,281 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Etika Profesi dan Hak Kekayaan Intelektual/INF60280
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dr.Phil. Ir. Mashoedah S.Pd., M.T.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Deskripsi Mata Kuliah Mata Kuliah : TIN6280 - Etika Profesi/Hak Kekayaan Intelektual SKS : 2
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Menjelaskan prinsip-prinsip etika profesi di bidang teknologi informasi (TI)
+berdasarkan nilai-nilai ketuhanan, nasionalisme, dan tanggung jawab sosial.
+Lulusan mampu menunjukkan ketaatannya kepada Tuhan Yang Maha Esa
+dalam melaksanakan tanggung jawabnya, berperan sebagai warga negara
+yang bangga dan cinta tanah air, sehat jasmani dan rohani.
+2
+Menganalisis studi kasus pelanggaran etika profesi di industri TI (contoh:
+kebocoran data, plagiarisme kode) dan solusi pencegahannya.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang dimiliki
+untuk mengambil keputusan yang tepat dalam menyelesaikan suatu
+permasalahan pekerjaan.
+3
+Mengidentifikasi jenis-jenis HAKI (hak cipta, paten, merek dagang) yang
+relevan dengan produk TI (software, algoritma, desain UI/UX).
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang dimiliki
+untuk mengambil keputusan yang tepat dalam menyelesaikan suatu
+permasalahan pekerjaan.
+4
+Menyusun dokumen pendaftaran HAKI sederhana (contoh: lisensi software,
+open-source license) sesuai regulasi nasional/internasional.
+Lulusan mampu mendesain sistem informasi, multimedia, atau jaringan
+komputer di bidang teknologi informasi.
+5
+Membuat presentasi atau artikel ilmiah tentang tantangan etika dan HAKI
+dalam proyek TI (contoh: AI ethics, privasi data).
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Mahasiswa mengetahui konsep dasar HKI (pengertian,
+prinsip HKI, latar belakang pengaturan HKI di
+Indonesia)
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1
+2 1
+Mahasiswa mengetahui konsep dasar HKI (pengertian,
+prinsip HKI, latar belakang pengaturan HKI di
+Indonesia)
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+2 x 50
+menit
+1
+3 1
+Mahasiswa mengetahui konsep dasar HKI (pengertian,
+prinsip HKI, latar belakang pengaturan HKI di
+Indonesia)
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1
+4 3, 4
+Mahasiswa memahami Hak Cipta (fungsi, sifat, prinsip
+dasar, hak terkait, batasan hak cipta, pendaftaran hak
+cipta, jangka waktu perlindungan, pemegang hak cipta)
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1
+5 1
+Mahasiswa memahami Hak Cipta (fungsi, sifat, prinsip
+dasar, hak terkait, batasan hak cipta, pendaftaran hak
+cipta, jangka waktu perlindungan, pemegang hak cipta)
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1
+6 3, 4
+Mahasiswa memahami Hak Cipta (fungsi, sifat, prinsip
+dasar, hak terkait, batasan hak cipta, pendaftaran hak
+cipta, jangka waktu perlindungan, pemegang hak cipta)
+Ceramah Kehadiran/Keaktifan
+2 x 50
+menit
+1
+7 2
+Mahasiswa memahami permasalahan penegakan
+hukum terhadap perlindungan hak cipta di Indonesia
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1
+8 2
+Mahasiswa memahami permasalahan penegakan
+hukum terhadap perlindungan hak cipta di Indonesia
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1
+9 2
+Mahasiswa memahami permasalahan penegakan
+hukum terhadap perlindungan hak cipta di Indonesia
+1. Ceramah
+2. Diskusi
+Kehadiran/Keaktifan
+2 x 50
+menit
+1
+10 3, 4
+Mahasiswa memahami Hak Merek (pengertian, lingkup
+hak merek, permohonan pendaftaran, pendaftaran
+merek, pengalihan hak atas merek terdaftar, indikasi
+geografis dan indikasi asal, penghapusan dan
+pembatalan pendaftaran merek)
+1. Ceramah
+2. Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UAS
+2 x 50
+menit
+1
+11 3, 4
+Mahasiswa memahami Hak Merek (pengertian, lingkup
+hak merek, permohonan pendaftaran, pendaftaran
+merek, pengalihan hak atas merek terdaftar, indikasi
+geografis dan indikasi asal, penghapusan dan
+pembatalan pendaftaran merek)
+Diskusi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. UAS
+2 x 50
+menit
+1
+12 3, 4
+Mahasiswa memahami Hak Merek (pengertian, lingkup
+hak merek, permohonan pendaftaran, pendaftaran
+merek, pengalihan hak atas merek terdaftar, indikasi
+geografis dan indikasi asal, penghapusan dan
+pembatalan pendaftaran merek)
+Diskusi
+1. Kuis
+2. UAS
+2 x 50
+menit
+1
+13 3, 4
+Mahasiswa memahami Hak Paten (pengertian, lingkup
+paten, subyek paten, jangka waktu perlindungan paten
+hak dan kewajiban pemegang paten, permohonan hak
+paten, pengumuman dan pemerikasaan substantive,
+pengalihan dan lisensi paten, pelaksanaan paten oleh
+pemerintah dan upaya hukum dalam pelanggaran
+paten)
+Ceramah
+1. Tugas
+2. UAS
+2 x 50
+menit
+1
+14 3, 4
+Mahasiswa memahami Hak Paten (pengertian, lingkup
+paten, subyek paten, jangka waktu perlindungan paten
+hak dan kewajiban pemegang paten, permohonan hak
+paten, pengumuman dan pemerikasaan substantive,
+pengalihan dan lisensi paten, pelaksanaan paten oleh
+pemerintah dan upaya hukum dalam pelanggaran
+paten)
+1. Diskusi
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. UAS
+2 x 50
+menit
+1
+15 3, 4
+Mahasiswa mampu memahami konsep desain tata letak
+sirkuit terpadu, konsep rahasia dagang, dan desain
+industri Bahan Kajian Pembelajaran
+Ceramah
+1. Tugas
+2. UAS
+2 x 50
+menit
+1
+16 3, 4
+Mahasiswa mampu memahami konsep desain tata letak
+sirkuit terpadu, konsep rahasia dagang, dan desain
+industri Bahan Kajian Pembelajaran
+1. Diskusi
+2. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Proyek
+4. UAS
+2 x 50
+menit
+1
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4 CPMK 5
+1. Kognitif
+a. Kehadiran 5 5.0
+b. Kuis 10 2.0 2.0 2.0 2.0 2.0
+c. Tugas 10 2.0 2.0 2.0 2.0 2.0
+d. UTS 10 2.0 2.0 2.0 2.0 2.0
+e. UAS 15 1.0 2.0 2.0 5.0 5.0
+2. Partisipatif
+a. Studi Kasus 50 10.0 10.0 10.0 10.0 10.0
+b. Team Based Project 0
+TOTAL 100 22 18 18 21 21
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60280-Etika Profesi dan Hak Kekayaan Intelektual (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 1 360
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 12 1200
+7 Diskusi 6 3600
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 180
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5340 menit
+Total dalam Jam 89 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+referensi online dan offline berupa buku
+1.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dr.Phil. Ir. Mashoedah S.Pd., M.T.
+NIP: 197011082002121003
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60280-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:32 WIB
+

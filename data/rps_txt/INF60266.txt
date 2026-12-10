@@ -1,0 +1,353 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Voice dan Video Network/INF60266
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Ahmad Awaluddin Baiti S.Pd.T., M.Pd., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini dirancang untuk memberikan pemahaman mendalam dan keterampilan praktis dalam penerapan **Voice over IP (VoIP)** dan **video streaming**
+berbasis **jaringan IP**. Mahasiswa akan mempelajari berbagai aspek teknis yang mencakup instalasi, konfigurasi, analisis kualitas layanan (QoS), serta desain
+sistem komunikasi multimedia. Fokus utama mata kuliah ini adalah untuk mengembangkan kemampuan mahasiswa dalam mengimplementasikan dan mengelola
+layanan komunikasi suara dan video berbasis jaringan IP menggunakan perangkat lunak **opensource** yang populer dan dapat diakses secara gratis. Melalui
+praktik daring, mahasiswa akan menguasai cara kerja berbagai perangkat lunak, seperti **Zoiper** untuk aplikasi VoIP, **VLC** untuk streaming video, serta
+**Wireshark** untuk menganalisis lalu lintas jaringan. Selain itu, mahasiswa juga akan belajar cara menginstal dan mengonfigurasi **Asterisk** (sebagai server
+VoIP) dan **VirtualBox** (untuk virtualisasi server), sehingga mereka dapat memperoleh pengalaman langsung dalam mengatur dan mengelola sistem komunikasi
+multimedia berbasis IP. Sebagai bagian dari pendekatan pembelajaran **Project Based Learning (PjBL)**, mahasiswa tidak hanya akan memperoleh teori, tetapi
+juga keterampilan praktis melalui proyek yang relevan dengan kebutuhan dunia nyata. Mahasiswa akan diberikan tugas untuk merancang dan
+mengimplementasikan proyek komunikasi multimedia, termasuk namun tidak terbatas pada pembuatan sistem VoIP, setup server streaming video, hingga
+pengukuran dan analisis QoS pada jaringan. Pendekatan pembelajaran ini juga dirancang untuk memungkinkan mahasiswa mengerjakan tugas-tugas praktikum
+secara mandiri melalui perangkat laptop/PC pribadi mereka, dengan menggunakan software yang ringan dan gratis. Hal ini memastikan bahwa mahasiswa dapat
+mengakses materi praktik tanpa hambatan perangkat keras dan perangkat lunak yang mahal. Dengan demikian, mahasiswa diharapkan dapat menerapkan
+keterampilan ini di lingkungan profesional maupun dalam penelitian lebih lanjut dalam bidang teknologi komunikasi multimedia.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu mengidentifikasi jenis, fungsi, dan spesifikasi perangkat
+jaringan serta perangkat lunak pendukung yang digunakan dalam layanan suara
+dan video berbasis IP.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia,
+atau jaringan komputer.
+2
+Mahasiswa mampu melakukan instalasi dan konfigurasi awal server VoIP dan
+video streaming menggunakan protokol yang umum digunakan seperti SIP, RTP,
+dan RTSP.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia,
+atau jaringan komputer.
+3
+Mahasiswa mampu menganalisis kebutuhan sistem, spesifikasi perangkat,
+parameter QoS, dan keamanan untuk mendukung layanan Helpdesk, Callcenter,
+atau layanan audio-video berbasis IP.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia,
+atau jaringan komputer.
+4
+Mahasiswa mampu merancang sebuah layanan VoIP atau video streaming yang
+dapat digunakan untuk layanan Helpdesk, Callcenter, atau layanan audio-video
+secara optimal, aman, dan sesuai kebutuhan pengguna beserta hasil uji kualitas
+layanan (QoS) menggunakan parameter seperti latency, jitter, packet loss, dan
+throughput, serta memberikan rekomendasi perbaikan.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang
+diperlukan untuk mengimplementasikan sistem informasi, multimedia,
+atau jaringan komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengantar VoIP & Video,
+instalasi software (Zoiper,
+VLC, Wireshark)
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+instalasi Software
+Instalasi Software
+terdokumentasi dengan
+baik
+Tugas
+2 x 50
+menit
+1, 2, 6
+2 1
+Instalasi server VoIP
+(Asterisk/FreePBX di
+VirtualBox)
+Demonstrasi
+Instalasi server di
+VM
+Server dapat running
+dengan baik serta,
+mahasiswa dapat
+memahami prosesnya
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 6
+3 1
+Konfigurasi akun SIP &
+softphone (Zoiper)
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+Registrasi akun
+SIP, test call
+Panggilan berhasil
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+4 1
+Streaming video dengan
+VLC
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+Membuat server
+streaming & akses
+client
+Streaming berjalan
+Ditunjukkan dengan
+rekaman video praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+4, 6
+5 2
+Analisis kebutuhan sistem
+VoIP/Streaming
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+Menyusun draft
+kebutuhan
+perangkat,
+bandwidth
+Draft sistem benar Studi Kasus
+2 x 50
+menit
+1, 3, 5
+6 2
+Pengukuran QoS (latency,
+jitter, packet loss)
+1. Eksperimen/Praktek
+2. Kuis/Evaluasi
+Mengukur QoS
+dengan ping &
+Wireshark
+Data QoS tercatat dan
+Upload tabel analisis
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+4, 5
+7 2
+Keamanan VoIP dasar
+(password, firewall)
+Eksperimen/Praktek
+Konfigurasi
+keamanan SIP
+Konfigurasi berhasil
+serta Upload config +
+catatan
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 3
+8 2
+UTS: Simulasi call antar
+akun SIP + streaming
+sederhana
+Eksperimen/Praktek
+Merekam video
+panggilan &
+streaming
+Sistem berjalan Upload
+video dan laporan
+1. Kehadiran/Keaktifan
+2. UTS
+2 x 50
+menit
+1, 2, 4
+9 3
+Simulasi Call Center
+(IVR/voicemail)
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+Setup IVR
+sederhana
+IVR berjalan beserta
+Upload rekaman hasil
+tes
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+10 3
+Streaming publik
+(multicast/unicast via VLC)
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+Broadcast video ke
+2 device
+Streaming berjalan
+Rekaman video praktik
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+4, 6
+11 3 video call berbasis SIP
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+Membuat video call
+antar akun
+Video call berhasil
+Rekaman video
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2
+12 3 Troubleshooting QoS
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+Uji & analisis hasil
+Wireshark
+Ketepatan Analisis dan
+hasil laporan
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+4, 5
+13 4
+Desain project akhir
+(Helpdesk/Call
+Center/Streaming)
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+Membuat proposal
+project
+Proposal selesai Dan
+upload
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 3
+14 4
+Implementasi project
+kelompok
+Eksperimen/Praktek
+Setup project
+sesuai rancangan
+Sistem berjalan dan
+Rekaman implementasi
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+1, 2, 4, 6
+15 4 Uji QoS project Eksperimen/Praktek
+Mengukur QoS
+project akhir
+Mengukur QoS project
+akhir
+1. Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+4, 5
+16 4
+UAS: Presentasi & Demo
+Project
+Eksperimen/Praktek
+Mahasiswa dapat
+merancang projek
+Project berjalan
+Presentasi & laporan
+1. Kehadiran/Keaktifan
+2. Presentasi
+3. UAS
+2 x 50
+menit
+1, 2, 3, 4,
+5, 6
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 5
+c. Tugas 5
+d. UTS 15
+e. UAS 20
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60266-Praktik Voice dan Video Network (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 15 2530
+2 Tugas/Kerja Mandiri 8 240
+3 Demonstrasi 1 150
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 1 20
+7 Diskusi 1 30
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 1 30
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 3000 menit
+Total dalam Jam 50 jam
+Keterangan: Beban kerja mahasiswa kurang.
+F. REFERENSI
+Jonathan Davidson, et al., Voice over IP Fundamentals, Cisco Press.
+1.
+Flanagan, VoIP and Unified Communications, O'Reilly.
+2.
+William Stallings, Data and Computer Communications, Pearson.
+3.
+VLC Media Player Documentation (www.videolan.org).
+4.
+Asterisk Project Documentation (www.asterisk.org).
+5.
+Wireshark User Guide (www.wireshark.org).
+6.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Ahmad Awaluddin Baiti S.Pd.T., M.Pd., Ph.D.
+NIP: 198704142015041002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60266-2025-1-J1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

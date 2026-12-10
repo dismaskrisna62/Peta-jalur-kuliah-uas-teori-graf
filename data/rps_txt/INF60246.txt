@@ -1,0 +1,278 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Pengembangan Aplikasi Mobile/INF60246
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dzul Fadli Rahman S.Kom., M.Sc.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Praktik Pengembangan Aplikasi Mobile membekali mahasiswa dengan keterampilan teknis dalam membangun aplikasi Android secara bertahap dan
+terstruktur. Mahasiswa diperkenalkan pada penggunaan Android Studio, pengembangan antarmuka interaktif, pengaturan layout, elemen teks dan scrollable
+views, serta pemanfaatan komponen Activity, Intent, dan siklus hidup aplikasi (Activity Lifecycle). Materi juga mencakup debugging, penggunaan support libraries,
+unit testing, serta integrasi elemen visual seperti clickable images. Melalui latihan praktis mingguan dan proyek akhir, mahasiswa mampu menerapkan konsep inti
+pengembangan aplikasi mobile untuk menghasilkan aplikasi Android yang fungsional dan sesuai standar industri pemula.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan fungsi dan penggunaan perangkat
+lunak yang mendukung pengembangan aplikasi Android.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+2
+Mahasiswa mampu menggunakan bahasa pemrograman Java atau
+Kotlin dalam membangun aplikasi Android.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+3
+Mahasiswa mampu merancang antarmuka aplikasi Android
+menggunakan desain low-fidelity dan high-fidelity.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+4
+Mahasiswa mampu menganalisis dan menerapkan design pattern
+yang sesuai dalam pengembangan aplikasi Android.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+5
+Mahasiswa mampu mengintegrasikan aplikasi Android dengan
+cloud service/API serta mempublikasikannya ke Google Play.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Konsep dasar mobile development,
+lingkungan kerja Android, perangkat lunak
+pendukung pengembangan aplikasi
+Android.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+2 1, 2
+Struktur proyek Android Studio, instalasi
+IDE, pembuatan aplikasi sederhana Hello
+World.
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+3 3
+UI dasar (Button, TextView, EditText),
+event handling, interaksi pengguna.
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+4 3
+Layout Editor, ConstraintLayout, hierarki
+tampilan.
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+5 3
+ScrollView, pengelolaan konten panjang,
+pengaturan teks.
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+6 2
+Activity, explicit intents, navigasi antar
+halaman.
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+7 2, 4
+Lifecycle, callback methods, penyimpanan
+state.
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+8 2, 4
+Implicit intents, pemanggilan komponen
+eksternal, permissions.
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+9 4
+Debugging, Logcat, breakpoints,
+troubleshooting error.
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+10 4
+AndroidX, dependency management,
+kompatibilitas versi.
+Eksperimen/Praktek
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+11 4
+Unit testing, instrumented testing,
+assertions.
+1. Eksperimen/Praktek
+2. Resitasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+12 3, 4
+ImageView, event klik, drawable
+resources.
+1. Eksperimen/Praktek
+2. Tugas/Kerja Mandiri
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+2 x 50
+menit
+2, 3
+13 5
+Lingkup proyek, struktur aplikasi, integrasi
+API, standar penilaian.
+Diskusi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Proyek
+2 x 50
+menit
+1, 2
+14 2, 3, 5
+Implementasi UI, dasar pemrograman,
+penyiapan request API.
+1. Eksperimen/Praktek
+2. Resitasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Proyek
+2 x 50
+menit
+1, 2
+15 5
+Integrasi API, parsing JSON/XML,
+finalisasi fitur aplikasi.
+1. Eksperimen/Praktek
+2. Resitasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Proyek
+2 x 50
+menit
+1, 2
+16 5
+Presentasi aplikasi, evaluasi integrasi API,
+showcase fitur.
+1. Diskusi
+2. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Presentasi
+2 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 10
+c. Tugas 15
+d. UTS 0
+e. UAS 20
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60246-Praktik Pengembangan Aplikasi Mobile (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 13 2210
+2 Tugas/Kerja Mandiri 1 600
+3 Demonstrasi 1 360
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 1 100
+7 Diskusi 2 1200
+8 Resitasi 3 1080
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5550 menit
+Total dalam Jam 92.5 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Debashis De, Mobile Cloud Computing: Architectures, Algorithms and Applications (Chapman and Hall/CRC, 2015)
+1.
+Burd, B, & Mueller, J P (2020) Android application development all-in-one for dummies John Wiley & Sons
+2.
+Griffiths, D, & Griffiths, D (2017) Head first Android development: A brain-friendly guide " O'Reilly Media, Inc"
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dzul Fadli Rahman S.Kom., M.Sc.
+NIP: 199505112024061001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60246-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

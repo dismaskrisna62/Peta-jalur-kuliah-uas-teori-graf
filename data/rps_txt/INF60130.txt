@@ -1,0 +1,460 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Sistem Pendukung Keputusan/INF60130
+Jumlah SKS : 1
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Handaru Jati ST., M.M., M.T., Ph.D.
+Bahasa Pengantar :
+1. Bahasa Indonesia
+2. Bahasa Inggris
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Sistem Pendukung Keputusan berbobot 1 sks, berfokus pada penggunaan dan penerapan sistem informasi untuk mendukung proses pengambilan
+keputusan. Sistem berbasis pengetahuan, jaringan saraf, sistem pakar, sistem pertemuan elektronik (electronic meeting systems), sistem grup dan sistem
+berbasis web dibahas sebagai dasar untuk merancang dan mengembangkan sistem pendukung keputusan yang sangat efektif. Model data, proses interaktif,
+pendekatan berbasis pengetahuan, dan integrasi dengan sistem basis data juga dijelaskan. Konsep teoritis diterapkan pada aplikasi dunia nyata. Di akhir kuliah
+mahasiswa diharapkan akan mampu untuk memilih teknik pemodelan yang tepat untuk mendukung pengambilan keputusan bisnis semi-terstruktur,
+mengidentifikasi dan memilih sistem pendukung keputusan yang tepat untuk menghasilkan solusi yang inovatif, dan merancang dan mengimplementasikan sistem
+pendukung keputusan untuk menghasilkan solusi bisnis yang inovatif
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu memahami teknologi sistem informasi
+dan konsep pengambilan keputusan
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+2
+Mahasiswa mengenali perbedaan tipe sistem pendukung
+keputusan yang digunakan di tempat kerja
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+3
+Mahasiswa mampu menganalisis penggunaan beberapa
+teknologi pengambilan keputusan sesuai kasus yang
+dihadapi
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+4
+Mahasiswa mampu menganalisis dan mengevaluasi suatu
+desain sistem pengambilan keputusan
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator Penilaian
+Teknik
+Penilaian
+Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Sistem Pendukung
+Manajemen: Gambaran
+Umum (Management
+Support Systems: An
+Overview)
+1. Ceramah
+2. Tugas/Kerja
+Mandiri
+3. Membaca
+Referensi
+Memahami bagaimana teknologi komputer dapat
+membantu manajer dalam pekerjaan Memahami
+konsep dasar pengambilan keputusan Memahami
+konsep dasar sistem pendukung keputusan
+Memahami berbagai jenis sistem pendukung
+keputusan yang digunakan dalam praktik Mengenali
+kapan sistem pendukung keputusan tertentu dapat
+diterapkan untuk jenis masalah tertentu Memahami
+bagaimana World Wide Web/Internet telah
+mempengaruhi sistem pendukung keputusan
+Kuis
+1 x 50
+menit
+1
+2 1
+Decision-Making Systems,
+Models, dan Support
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Memahami konsep dasar pengambilan keputusan
+Memahami pendekatan sistem Memahami empat fase
+pengambilan keputusan Simon Memahami konsep
+rasionalitas dan rasionalitas terbatas Membedakan
+antara membuat pilihan dan menetapkan prinsip
+pilihan Menyebutkan faktor apa saja yang
+memengaruhi pengambilan keputusan Memahami
+bagaimana DSS mendukung pengambilan keputusan
+dalam praktik
+Kuis
+1 x 50
+menit
+1
+3 2
+Sistem Pendukung
+Keputusan: Tinjauan
+(Decision Support Systems:
+An Overview)
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Memahami konsep dasar pengambilan keputusan
+Memahami pendekatan sistem Memahami empat fase
+pengambilan keputusan Simon Memahami konsep
+rasionalitas dan rasionalitas terbatas Membedakan
+antara membuat pilihan dan menetapkan prinsip
+pilihan Memahami faktor mana yang mempengaruhi
+pengambilan keputusan Memahami bagaimana DSS
+mendukung pengambilan keputusan dalam praktik
+Kuis
+1 x 50
+menit
+1
+4 2, 3 Modeling dan Analysis
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Memahami konfigurasi DSS Menjelaskan karakteristik
+dan kemampuan DSS Memahami komponen DSS
+menjelaskan struktur komponen DSS Memahami
+bagaimana DSS dan Web berinteraksi Menjelaskan
+peran pengguna dalam DSS Memahami perangkat
+keras dan integrasi DSS Menjelaskan konfigurasi DSS
+Kuis
+1 x 50
+menit
+1
+5 2, 3
+Business Intelligence: Data
+Warehousing, Data
+Acquisition, Data Mining,
+Business Analytics, dan
+Visualization
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Menjelaskan isu-isu dalam pengelolaan data
+Memahami konsep dan penggunaan DBMS
+Menjelaskan tentang data warehousing dan data mart
+Menjelaskan intelijen bisnis/analisis bisnis
+Menjelaskan bagaimana pengambilan keputusan
+dapat ditingkatkan melalui manipulasi data dan analitik
+Kuis
+1 x 50
+menit
+1
+6 2, 3
+Business Intelligence: Data
+Warehousing, Data
+Acquisition, Data Mining,
+Business Analytics, dan
+Visualization
+1. Ceramah
+2. Diskusi
+Memahami interaksi antara teknologi Web dan
+database Menjelaskan bagaimana teknologi database
+digunakan dalam analisis bisnis Memahami dampak
+Web pada kecerdasan bisnis dan analitik
+Kuis
+1 x 50
+menit
+1
+7 2, 3
+Pengembangan Sistem
+Pendukung Keputusan
+(Decision Support System
+Development)
+1. Ceramah
+2. Demonstrasi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Memahami konsep pengembangan sistem Memahami
+PADI, fase-fase SDLC Menjelaskan pembuatan
+prototipe Memahami faktor mana yang menyebabkan
+keberhasilan atau kegagalan DSS Menjelaskan
+pentingnya manajemen proyek Menjelaskan tiga
+tingkat teknologi DSS Memahami proses
+pembelajaran yang terlibat dalam pengembangan
+DSS
+Tugas
+1 x 50
+menit
+1
+8 2, 3
+Teknologi Komputasi
+Kolaboratif (Collaborative
+Computing Technologies) :
+Group Support Systems
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Memahami konsep dan dasar-dasar kerja kelompok,
+komunikasi, dan kolaborasi Menjelaskan bagaimana
+sistem komputer meningkatkan komunikasi dan
+kolaborasi Memahami prinsip dan kemampuan GSS
+Menjelaskan konsep kerangka waktu/tempat
+Menjelaskan bagaimana GSS berinteraksi dengan
+konsep keuntungan dan kerugian proses, serta
+keuntungan dan kerugian tugas Memehami
+bagaimana GSS memanfaatkan paralelisme dan
+anonimitas Memahami dasar-dasar rapat elektronik
+Menjelaskan tiga teknologi GSS Menjelaskan
+bagaimana Web memungkinkan GSS, rapat
+elektronik, dan komputasi kolaboratif Menjelaskan
+bahwa pembelajaran jarak jauh diaktifkan oleh GSS
+Menunjukkan bagaimana GSS meningkatkan
+kreativitas
+Kuis
+1 x 50
+menit
+1
+9 2, 3
+Enterprise Information
+Systems
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Menjelaskan konsep dasar dalam sistem informasi
+perusahaan Menentukan cara mengekstrak
+kebutuhan informasi untuk DSS Membandingkan fitur
+dan kemampuan EIS dan DSS menjelaskan
+hubungan antara dan di antara sistem intelijen
+bisnis/DSS Memahami kemampuan portal informasi
+perusahaan Menyebutkan masalah manajemen rantai
+pasokan Menjelaskan konsep manajemen hubungan
+pelanggan Memahami bagaimana Web memengaruhi
+EIS
+Kuis
+1 x 50
+menit
+1
+10 2, 3 Knowledge Management
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Mendefinisikan pengetahuan Menjelaskan
+karakteristik manajemen pengetahuan Menjelaskan
+pembelajaran organisasi Memahami siklus
+manajemen pengetahuan Memahami teknologi sistem
+manajemen pengetahuan dan bagaimana
+penerapannya Menjelaskan pendekatan manajemen
+pengetahuan Memahami kegiatan CKO dan pekerja
+pengetahuan Menjelaskan peran manajemen
+pengetahuan dalam organisasi Mampu mengevaluasi
+modal intelektual Memahami pengetahuan
+Kuis
+1 x 50
+menit
+1
+11 2, 3
+Intelligent Decision Support
+Systems
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Menjelaskan konsep dasar dalam kecerdasan buatan
+Memahami pentingnya pengetahuan dalam
+pendukung keputusan Periksa konsep sistem pakar
+berbasis aturan Pelajari arsitektur sistem pakar
+berbasis aturan Memahami manfaat dan keterbatasan
+sistem berbasis aturan untuk pendukung keputusan
+Kuis
+1 x 50
+menit
+1
+12 2, 3
+Knowledge Acquisition,
+Representation, and
+Reasoning
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Memahami sifat pengetahuan Memahami proses
+rekayasa pengetahuan Mengevaluasi pendekatan
+yang berbeda untuk akuisisi pengetahuan
+Menjelaskan pro dan kontra dari pendekatan yang
+berbeda Mengilustrasikan metode untuk verifikasi dan
+validasi pengetahuan Menjelaskan strategi inferensi
+Memahami pemrosesan kepastian dan ketidakpastian
+Kuis
+1 x 50
+menit
+1
+13 3, 4
+Advanced Intelligent
+Systems
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Memahami sistem cerdas generasi kedua Memahami
+konsep dasar dan aplikasi sistem berbasis kasus
+(case-based systems) Memahami penggunaan
+jaringan saraf tiruan Menjelaskan kelebihan dan
+kekurangan jaringan syaraf tiruan (artificial neural
+networks) Menjelaskan tentang algoritma genetika
+(genetic algorithms)
+Kuis
+1 x 50
+menit
+1
+14 3, 4
+Sistem Cerdas Melalui
+Internet (Intelligent Systems
+Over the Internet)
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Memahami sistem cerdas yang beroperasi di Internet
+Menjelaskan konsep agen cerdas (intelligent agents)
+Menjelaskan aplikasi agen cerdas Memahami konsep
+pengetahuan semantik berbasis web Memahami
+sistem rekomendasi (recommendation systems)
+Mendisain Sistem rekomendasi
+Kuis
+1 x 50
+menit
+1
+15 4 Electronic Commerce
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Menjelaskan konsep yang terlibat dalam perdagangan
+elektronik (electronic commerce) Memahami lelang
+dan mekanisme portal Menjelaskan aplikasi yang
+terlibat dalam e-commerce online advertising
+Menentukan perdagangan kolaboratif dan aplikasi
+B2B Memahami kegiatan e-government Menjelaskan
+perdagangan seluler dan komputasi pervasif
+Menjelaskan infrastruktur e-niaga dan layanan
+dukungan
+Tugas
+1 x 50
+menit
+1
+16 4
+Integrasi, Dampak, dan
+Masa Depan Sistem
+Dukungan Manajemen
+(Integration, Impacts, dan
+Future of Management-
+Support Systems)
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Menjelaskan proses integrasi sistem untuk MSS
+Memahami kesulitan dalam mengintegrasikan sistem
+Menjelaskan model utama dalam integrasi
+Menentukan DSS cerdas (intelligent DSS) Memahami
+konsep pemodelan cerdas Memahami integrasi MSS
+(Management Support System) dengan sistem
+perusahaan dan Web Menjelaskan dampak MSS
+pada organisasi mengetahui dampak potensial MSS
+pada individu Mendefinisikan dampak sosial dari MSS
+menjelaskan masalah etika dan hukum MSS
+Memahami kesenjangan digital Jelaskan komunitas
+Internet Ikhtisar masa depan MSS
+Kuis
+1 x 50
+menit
+1
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 25 5.0 5.0 5.0 10.0
+c. Tugas 0
+d. UTS 0
+e. UAS 25 5.0 5.0 5.0 10.0
+2. Partisipatif
+a. Studi Kasus 50 12.5 12.5 12.5 12.5
+b. Team Based Project 0
+TOTAL 100 22.5 22.5 22.5 32.5
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60130-Sistem Pendukung Keputusan (1 sks) = 44.8 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 15 750
+3 Demonstrasi 1 360
+4 Membaca Referensi 15 750
+5 Term Paper 0 0
+6 Ceramah 16 480
+7 Diskusi 14 278
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 2618 menit
+Total dalam Jam 43.63 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Turban, Aronson, and Liang. (2005). Decision Support Systems and Intelligent Systems, Seventh Edition © . Prentice Hall.
+1.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Handaru Jati ST., M.M., M.T., Ph.D.
+NIP: 197405111999031002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60130-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

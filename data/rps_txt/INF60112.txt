@@ -1,0 +1,312 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Struktur Data/INF60112
+Jumlah SKS : 1
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Teguh Puji Widianto S.Kom., M.Cs.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Praktikum Struktur Data memberikan pengalaman langsung kepada mahasiswa dalam mengimplementasikan berbagai struktur data menggunakan
+bahasa pemrograman Python. Materi praktikum mencakup pengenalan lingkungan pemrograman Python, tipe data dasar, list, array, string, linked list, stack,
+queue, deque, binary tree, binary search tree, graph, hash table, sorting, searching, vektor, matriks, tensor, sparse matrix, ndarray, DataFrame, serta proyek akhir
+berbasis pemecahan masalah. Melalui mata kuliah ini, mahasiswa diharapkan mampu memahami karakteristik setiap struktur data, memilih struktur data yang
+sesuai dengan permasalahan, mengimplementasikan operasi dasar seperti insert, delete, traversal, search, update, push, pop, enqueue, dequeue, serta
+menganalisis efisiensi sederhana dari program yang dibuat.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mengimplementasikan berbagai struktur data dalam kode
+program menggunakan Java dan Python.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+2
+Menguji dan membandingkan efisiensi algoritma manipulasi
+data secara praktis.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk menyediakan solusi
+dalam pemanfaatan teknologi.
+3
+Menerapkan prinsip pemilihan struktur data berdasarkan
+kebutuhan masalah nyata.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang dimiliki untuk
+mengambil keputusan yang tepat dalam menyelesaikan suatu permasalahan pekerjaan.
+4
+Mengembangkan program sederhana berbasis struktur data
+sebagai solusi masalah.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang dimiliki untuk
+mengambil keputusan yang tepat dalam menyelesaikan suatu permasalahan pekerjaan.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengenalan lingkungan praktikum,
+instalasi Anaconda, Jupyter
+Notebook, Spyder, pengecekan
+versi Python, tipe data dasar, list,
+tuple, set, dictionary, class
+sederhana.
+Demonstrasi
+Instalasi tools, menjalankan
+Python, membuat notebook,
+latihan manipulasi list dan
+dictionary sederhana.
+1. Kehadiran/Keaktifan
+2. Tugas
+1 x 50
+menit
+1, 2
+2 1, 2
+Pengenalan Python, array, dan
+string.
+Demonstrasi
+Praktik input-output, variabel,
+percabangan, perulangan, fungsi
+sederhana, manipulasi string.
+1. Kehadiran/Keaktifan
+2. Tugas
+1 x 50
+menit
+1, 2
+3 2, 3
+List sebagai array, array 1D, 2D,
+3D, indexing, iterasi, manipulasi
+string.
+Demonstrasi
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+4 2, 3
+Konsep node, pointer/referensi,
+class Node, class LinkedList,
+insert, delete, traversal.
+Demonstrasi
+Membuat program single linked
+list dan menguji operasi dasar.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+5 2, 3
+Double linked list dan circular
+linked list.
+Demonstrasi
+Implementasi add node, delete
+node, traverse, studi kasus
+antrian melingkar.
+1. Kuis
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+6 1, 2, 3
+Stack berbasis list, operasi push,
+pop, peek.
+Demonstrasi
+Implementasi stack dan studi
+kasus pengecekan tanda kurung.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+7 1, 2, 3
+Queue berbasis list,
+collections.deque, enqueue,
+dequeue, deque.
+Demonstrasi
+Implementasi sistem antrian
+sederhana.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+8 1, 2, 3
+Binary tree, node, left child, right
+child, traversal preorder, inorder,
+postorder.
+Demonstrasi
+Membuat binary tree dan
+menjalankan traversal.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+9 1, 2, 3
+BST, operasi insert, search, delete,
+analisis performa sederhana.
+Demonstrasi
+Membuat program BST dan
+membandingkan proses
+pencarian dengan list biasa.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+10 1, 2, 3
+Graph, adjacency list, adjacency
+matrix, DFS, BFS.
+Demonstrasi
+Implementasi graph dan traversal
+DFS/BFS.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+11 1, 2, 3
+Hash table, key-value, fungsi hash,
+search, insertion, deletion, update.
+Demonstrasi
+Membuat hash table sederhana
+menggunakan array/list.
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+12 1, 2, 3
+Sorting dan searching, analisis
+Big-O sederhana.
+Demonstrasi
+Implementasi bubble sort,
+selection sort, insertion sort,
+merge sort/quick sort, linear
+search, binary search
+1. Kehadiran/Keaktifan
+2. Tugas
+3. Studi Kasus
+1 x 50
+menit
+1, 2
+13 1, 2, 3
+Vektor, matriks, tensor, sparse
+matrix, ndarray, DataFrame.
+Demonstrasi
+Praktik penggunaan list
+bertingkat, NumPy ndarray,
+pandas DataFrame, dan sparse
+matrix sederhana.
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Tugas
+4. Studi Kasus
+1 x 50
+menit
+1, 2
+14 4
+Proyek akhir: analisis masalah,
+pemilihan minimal tiga struktur
+data, desain algoritma,
+pseudocode, test case.
+Tugas/Kerja
+Mandiri
+Proyek akhir: analisis masalah,
+pemilihan minimal tiga struktur
+data, desain algoritma,
+pseudocode, test case.
+1. Presentasi
+2. UAS
+1 x 50
+menit
+1, 2
+15 4 Presentasi Tugas Akhir
+Tugas/Kerja
+Mandiri
+1. Presentasi
+2. Studi Kasus
+3. UAS
+1 x 50
+menit
+1, 2
+16 4
+Presentasi Tugas Akhir dan
+Pengumpulan laporan Tugas Akhir
+Demonstrasi
+Presentasi Tugas Akhir dan
+Pengumpulan laporan Tugas
+Akhir
+1. Presentasi
+2. Studi Kasus
+3. UAS
+1 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 5 1.0 1.0 1.0 2.0
+b. Kuis 0
+c. Tugas 20 5.0 5.0 5.0 5.0
+d. UTS 0
+e. UAS 25 6.0 6.0 6.0 7.0
+2. Partisipatif
+a. Studi Kasus 50 12.0 12.0 12.0 14.0
+b. Team Based Project 0
+TOTAL 100 24 24 24 28
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60112-Praktik Struktur Data (1 sks) = 44.8 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 2 450
+3 Demonstrasi 14 2280
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 0 0
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 2730 menit
+Total dalam Jam 45.5 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Goodrich, M. T., Tamassia, R., & Goldwasser, M. H. Data Structures and Algorithms in Python. Wiley; 2013.
+1.
+Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. Introduction to Algorithms. 4th ed. MIT Press; 2022.
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Teguh Puji Widianto S.Kom., M.Cs.
+NIP: 1198711292023091081
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60112-2025-2-I.1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

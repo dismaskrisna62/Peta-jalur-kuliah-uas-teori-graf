@@ -1,0 +1,429 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Praktik Komunikasi Nirkabel/INF60248
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Ahmad Awaluddin Baiti S.Pd.T., M.Pd., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini memberikan pengalaman praktis dalam perancangan, implementasi, dan pengujian sistem komunikasi nirkabel. Mahasiswa akan mempelajari
+prinsip dasar transmisi dan penerimaan sinyal radio, pengaturan parameter komunikasi (frekuensi, modulasi, bandwidth), serta penggunaan perangkat pengukur
+seperti spectrum analyzer, network analyzer, dan software SDR (Software Defined Radio). Praktikum meliputi simulasi, perancangan rangkaian pemancar-
+penerima, pengujian kualitas sinyal, analisis interferensi, dan optimasi kinerja jaringan wireless. Dengan pendekatan berbasis proyek, mahasiswa diharapkan
+mampu menguasai keterampilan teknis yang diperlukan untuk mengembangkan aplikasi komunikasi nirkabel di berbagai bidang, termasuk IoT, telekomunikasi
+seluler, dan jaringan data nirkabel.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan prinsip dasar komunikasi nirkabel,
+termasuk spektrum frekuensi, modulasi, dan propagasi sinyal.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+2
+Mahasiswa mampu menganalisis arsitektur dan protokol jaringan
+nirkabel seperti Wi-Fi, Bluetooth, dan seluler.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+3
+Mahasiswa mampu merancang dan mengimplementasikan sistem
+komunikasi nirkabel sederhana menggunakan perangkat dan teknologi
+yang sesuai.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+4
+Mahasiswa mampu menguji dan mengevaluasi performa sistem
+komunikasi nirkabel berdasarkan parameter teknis dan standar industri.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Konsep
+komunikasi
+nirkabel, tren IoT
+& 5G
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+4. Membaca Referensi
+Mahasiswa memperoleh pemahaman
+mendalam mengenai prinsip dasar
+komunikasi nirkabel serta tren terbaru
+dalam IoT dan 5G, yang kemudian
+diterapkan dalam diskusi kasus nyata
+Pemahaman
+Materi
+1.
+Kehadiran/Keaktifan
+2. Studi Kasus
+2 x 50
+menit
+1, 2
+2 1
+Spektrum
+frekuensi
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Membaca Referensi
+Mahasiswa memahami pembagian
+spektrum frekuensi dan regulasi yang
+mengatur ISM band, serta menggunakan
+perangkat lunak untuk memetakan
+spektrum frekuensi.
+Pemahaman
+materi & contoh
+kasus
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+4
+3 1
+Modulasi digital
+modern
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Eksperimen/Praktek
+Mahasiswa memahami berbagai teknik
+modulasi digital dan mengaplikasikannya
+dalam simulasi menggunakan Matlab untuk
+memvisualisasikan cara kerja teknik-teknik
+tersebut
+Ketepatan
+analisis
+modulasi
+Tugas
+2 x 50
+menit
+3
+4 1 Propagasi Sinyal
+1. Ceramah
+2. Diskusi
+3. Demonstrasi
+4. Tugas/Kerja Mandiri
+5. Membaca Referensi
+Mahasiswa memahami teori propagasi
+sinyal dan mengaplikasikannya dalam
+simulasi untuk menganalisis efek fading
+dalam komunikasi nirkabel.
+Pemahaman
+konsep
+propagasi
+Tugas
+2 x 50
+menit
+5
+5 2 Wi-Fi (ESP32)
+1. Eksperimen/Praktek
+2. Kuis/Evaluasi
+Mahasiswa memperoleh pengalaman
+langsung dalam mengkonfigurasi perangkat
+ESP32 dan mempraktikkan penggunaan
+protokol Wi-Fi untuk komunikasi data.
+Konfigurasi
+berhasil &
+analisis hasil
+Tugas
+2 x 50
+menit
+6
+6 2
+Bluetooth Low
+Energy (BLE)
+1. Ceramah
+2. Demonstrasi
+3. Eksperimen/Praktek
+4. Kuis/Evaluasi
+Mahasiswa mengimplementasikan protokol
+BLE untuk mengirimkan data antara ESP32
+dan perangkat mobile, serta mengamati
+hasil eksperimen secara langsung.
+Penilaian praktik
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+7
+7 2
+Jaringan Seluler
+(4G/5G)
+1. Ceramah
+2. Eksperimen/Praktek
+3. Kuis/Evaluasi
+4. Membaca Referensi
+Mahasiswa memperoleh pengalaman
+langsung dalam mengukur dan
+menganalisis kualitas sinyal menggunakan
+alat pengukuran seperti NetMonster, serta
+mengembangkan keterampilan dalam
+evaluasi sinyal.
+Laporan hasil
+pengukuran
+sinyal
+Tugas
+2 x 50
+menit
+8
+8 1, 2
+Ujian Tengah
+Semester
+1. Eksperimen/Praktek
+2. Kuis/Evaluasi
+Mahasiswa merefleksikan pemahaman
+mereka melalui ujian dan diskusi mendalam
+terkait materi yang telah dipelajari.
+Nilai Ujian
+Praktek
+1.
+Kehadiran/Keaktifan
+2. UTS
+2 x 50
+menit
+1, 2, 3, 4,
+5, 6, 7, 8
+9 3 LoRa (SX1278)
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Kuis/Evaluasi
+Mahasiswa belajar merancang sistem IoT
+sederhana menggunakan ESP32 dan
+mengimplementasikan pengiriman data
+sensor melalui Wi-Fi.
+Data sensor
+tampil di
+aplikasi/serial
+monitor
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+6
+10 3
+Wi-Fi Data
+Transfer (ESP32
++ sensor)
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Kuis/Evaluasi
+Mahasiswa belajar merancang sistem IoT
+sederhana menggunakan ESP32 dan
+mengimplementasikan pengiriman data
+sensor melalui Wi-Fi.
+Data sensor
+tampil di
+aplikasi/serial
+monitor
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+6
+11 3
+BLE Data
+Transfer (ESP32
++ sensor)
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Kuis/Evaluasi
+Mahasiswa memperoleh keterampilan
+dalam menggunakan BLE untuk
+komunikasi data nirkabel dan memecahkan
+masalah praktis dalam implementasi.
+Data berhasil
+dikirim via BLE
+1.
+Kehadiran/Keaktifan
+2. Tugas
+2 x 50
+menit
+7
+12 4
+Menguji &
+mengevaluasi
+performa sistem
+komunikasi
+nirkabel
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+Mahasiswa mendapatkan keterampilan
+dalam melakukan pengukuran performa
+Wi-Fi dan memahami faktor-faktor yang
+memengaruhi kinerja jaringan nirkabel.
+Analisis hasil
+pengukuran Wi-
+Fi
+Tugas
+2 x 50
+menit
+8
+13 4 Evaluasi BLE
+1. Ceramah
+2. Diskusi
+3. Eksperimen/Praktek
+4. Kuis/Evaluasi
+Mahasiswa mengembangkan kemampuan
+analisis performa BLE dan melakukan
+perbandingan antara BLE dan Wi-Fi dalam
+pengukuran performa.
+Pengukuran
+sinyal dan
+latency BLE
+Tugas
+2 x 50
+menit
+7
+14 4
+Evaluasi LoRa &
+Jaringan Seluler
+1. Ceramah
+2. Diskusi
+3. Kerja Lapangan
+4. Kuis/Evaluasi
+Mahasiswa belajar melakukan evaluasi
+performa sistem komunikasi nirkabel dalam
+kondisi nyata di luar ruang, serta
+membandingkan berbagai teknologi
+komunikasi.
+Hasil
+pengukuran &
+analisis
+1. Tugas
+2. Presentasi
+2 x 50
+menit
+8
+15 4
+Rancang
+bangun sistem
+IoT sederhana
+berbasis ESP32
+1. Ceramah
+2. Eksperimen/Praktek
+3. Kuis/Evaluasi
+Mahasiswa belajar merancang dan
+mengimplementasikan sistem IoT berbasis
+ESP32 dan melakukan perbaikan proyek
+berdasarkan bimbingan dosen.
+Produk
+berfungsi +
+laporan proyek
+1. Presentasi
+2. Proyek
+2 x 50
+menit
+6
+16
+1, 2, 3,
+4
+Ujian/praktik
+akhir
+1. Diskusi
+2. Demonstrasi
+Mahasiswa mempresentasikan dan
+mempertanggungjawabkan hasil proyek
+akhir mereka serta menerima feedback
+untuk perbaikan lebih lanjut.
+Demo dan
+presentasi
+sukses
+1.
+Kehadiran/Keaktifan
+2. Proyek
+3. UAS
+2 x 50
+menit
+1, 2, 3, 4,
+5, 6, 7, 8
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 5
+c. Tugas 10
+d. UTS 10
+e. UAS 20
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60248-Praktik Komunikasi Nirkabel (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 10 770
+2 Tugas/Kerja Mandiri 1 20
+3 Demonstrasi 5 660
+4 Membaca Referensi 4 410
+5 Term Paper 0 0
+6 Ceramah 13 640
+7 Diskusi 11 530
+8 Resitasi 0 0
+9 Kerja Lapangan 1 110
+10 Kuis/Evaluasi 12 380
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 3520 menit
+Total dalam Jam 58.67 jam
+Keterangan: Beban kerja mahasiswa kurang.
+F. REFERENSI
+Rappaport, T. S. (2002). Wireless Communications: Principles and Practice (2nd ed.). Prentice Hall.
+1.
+Giambene, G. (2014). Wireless Communications Systems: From RF Subsystems to 4G Enabling Technologies (2nd ed.). Springer.
+2.
+Proakis, J. G., & Salehi, M. (2008). Digital Communications (5th ed.). McGraw-Hill.
+3.
+Goldsmith, A. (2005). Wireless Communications. Cambridge University Press.
+4.
+Kurniawan, A. (2019). Internet of Things Projects with ESP32. Packt Publishing.
+5.
+Espressif Systems. ESP32 Series: Datasheet, Technical Reference Manual, and ESP-IDF Programming Guide (online documentation).
+6.
+Townsend, K., Cufí, C., Akiba, & Davidson, R. (2014). Getting Started with Bluetooth Low Energy: Tools and Techniques for Low-Power Networking.
+7.
+O'Reilly.
+Semtech Corporation. (2020). LoRa and LoRaWAN: A Technical Overview (technical white paper).
+8.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Ahmad Awaluddin Baiti S.Pd.T., M.Pd., Ph.D.
+NIP: 198704142015041002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60248-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

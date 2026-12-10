@@ -1,0 +1,199 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Cloud Computing/INF60136
+Jumlah SKS : 1
+Tahun Akademik : 2025
+Semester : 2
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Rizqi Aji Surya Putra M.Pd.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Cloud Computing adalah mata kuliah yang membahas konsep, arsitektur, model layanan, dan implementasi komputasi awan dalam berbagai skenario teknologi
+informasi modern, mencakup pemahaman mendalam mengenai infrastruktur cloud, virtualisasi, containerization, otomasi, orkestrasi, serta pemanfaatan layanan
+cloud publik seperti AWS, GCP, dan Microsoft Azure. Mahasiswa mempelajari cara membangun, mengonfigurasi, dan mengelola layanan cloud, termasuk
+penyediaan sumber daya komputasi, penyimpanan, jaringan, keamanan, dan monitoring dalam lingkungan cloud. Selain itu, mahasiswa diperkenalkan pada
+praktik DevOps, Infrastructure as Code (IaC), scalability, load balancing, distributed systems, serta pengelolaan aplikasi berbasis microservices, sehingga mampu
+merancang solusi berbasis cloud yang efisien, aman, dan skalabel sesuai kebutuhan industri modern.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan prinsip dasar cloud computing, termasuk
+karakteristik, model layanan (IaaS, PaaS, SaaS), serta model deployment (public,
+private, hybrid cloud).
+Lulusan mampu menunjukkan ketaatannya kepada Tuhan Yang
+Maha Esa dalam melaksanakan tanggung jawabnya, berperan
+sebagai warga negara yang bangga dan cinta tanah air, sehat
+jasmani dan rohani.
+2
+Mahasiswa mampu menjelaskan arsitektur infrastruktur cloud dan konsep
+virtualisasi (server, storage, dan jaringan) yang mendasari operasional layanan
+cloud.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+3
+Mahasiswa mampu menganalisis penerapan layanan cloud computing ( storage,
+komputasi, database, dan kontainer) pada platform AWS, Azure, atau GCP untuk
+kebutuhan sistem informasi.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+4
+Mahasiswa mampu menganalisis isu-isu keamanan, privasi, dan ketersediaan data
+dalam cloud computing serta mengevaluasi strategi mitigasi risiko dan pemulihan
+data.
+Lulusan mampu mendesain sistem informasi, multimedia, atau
+jaringan komputer di bidang teknologi informasi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian Bentuk/ Metode Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik
+Penilaian
+Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1 Konsep Grid & Cloud Computing
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+2 1 X as a Service
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+3 1 Paradigma Komputasi
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+4 1 Dasar-Dasar Cloud Computing
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+5 2
+Arsitektur dan Manajemen Cloud
+Computing
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+6 3 Model Penerapan Cloud
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+7 3 Model Layanan Cloud
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+8 2, 3 Teknologi Penggerak Cloud Computing
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+9 2 Virtualisasi
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+10 3
+Model Pemrograman untuk Cloud
+Computing
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+11 2, 3
+Pengembangan Perangkat Lunak di
+Cloud
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+12 2, 3 Data Center
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+13 2, 3 Cloud: Storage
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+14 3 Penyedia Layanan Cloud
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+15 2, 3
+Dukungan Open Source untuk Cloud
+Computing
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+16 4 Cloud: Attack & Security
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca Referensi
+Kuis 1 x 50 menit 1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian CPMK 1 CPMK 2 CPMK 3 CPMK 4
+1. Kognitif
+a. Kehadiran 0
+b. Kuis 10 3.0 3.0 2.0 2.0
+c. Tugas 0
+d. UTS 15 8.0 7.0
+e. UAS 25 7.0 6.0 6.0 6.0
+2. Partisipatif
+a. Studi Kasus 50 13.0 13.0 12.0 12.0
+b. Team Based Project 0
+TOTAL 100 31 29 20 20
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60136-Cloud Computing (1 sks) = 44.8 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 0 0
+4 Membaca Referensi 16 1600
+5 Term Paper 0 0
+6 Ceramah 16 800
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 16 320
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 2720 menit
+Total dalam Jam 45.33 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Furht, B., & Escalante, A. (Eds.). (2010). Handbook of Cloud Computing. New York: Springer Science+Business Media, LLC
+1.
+Santoso, J. T. (2023). Komputasi Awan (Cloud Computing). Semarang: Yayasan Prima Agus Teknik
+2.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 Januari 2026
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Rizqi Aji Surya Putra M.Pd.
+NIP: 1199111302021071073
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60136-2025-2-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

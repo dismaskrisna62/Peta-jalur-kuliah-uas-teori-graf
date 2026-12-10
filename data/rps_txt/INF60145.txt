@@ -1,0 +1,282 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Pengembangan Aplikasi Mobile/INF60145
+Jumlah SKS : 1
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Dzul Fadli Rahman S.Kom., M.Sc.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah Pengembangan Aplikasi Mobile (Teori) membahas konsep dasar dan arsitektur aplikasi mobile modern. Materi meliputi sistem operasi mobile,
+pendekatan dan kerangka pengembangan, alat dan IDE, bahasa pemrograman, pola desain, prinsip UI/UX, serta penyusunan prototipe. Mahasiswa juga
+mempelajari arsitektur frontend-backend, pemanfaatan API dan layanan cloud, serta konsep aplikasi stateless dan stateful. Mata kuliah ini memberikan landasan
+teoritis bagi mahasiswa untuk merancang solusi aplikasi mobile yang efektif dan sesuai kebutuhan pengguna.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa dapat menjelaskan konsep dan teknologi untuk
+pengembangan aplikasi mobile
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+2
+Mahasiswa dapat menentukan bahasa pemrograman, framework,
+design pattern yang tepat dalam pengembangan aplikasi mobile
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+3
+Mahasiswa dapat mendesain prototype tampilan aplikasi mobile
+secara low-fidelity maupun high-fidelity berbasis kaidah UI/UX
+yang baik
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+4
+Mahasiswa dapat merancang arsitektur untuk integrasi layanan
+cloud berbasis application programming interface (API) dengan
+aplikasi mobile
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan untuk
+mengimplementasikan sistem informasi, multimedia, atau jaringan komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman
+Belajar
+Indikator
+Penilaian
+Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Konsep dasar mobile computing, arsitektur umum
+perangkat mobile, perkembangan mobile
+ecosystem, serta peran aplikasi mobile dalam
+industri modern.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+1 x 50
+menit
+1, 2
+2 1
+Jenis sistem operasi mobile (Android, iOS),
+arsitektur OS, model keamanan, sistem file, serta
+perbedaan sistem operasi dalam konteks
+pengembangan.
+Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+1 x 50
+menit
+1, 2
+3 1, 2
+Model pengembangan aplikasi mobile: native,
+hybrid, cross-platform, web mobile; kelebihan dan
+kekurangan masing-masing pendekatan.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+1 x 50
+menit
+1, 2
+4 1, 2
+Android Studio, Xcode, emulator, build tools,
+package manager, dan pipeline pengembangan
+mobile.
+Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Presentasi
+1 x 50
+menit
+1, 2
+5 2
+Perbandingan Java, Kotlin, Swift, Dart; karakteristik
+bahasa; konsep OOP dan struktur program dalam
+mobile development.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+1 x 50
+menit
+1, 2
+6 2
+Framework populer seperti Flutter, React Native,
+Ionic; struktur proyek; arsitektur aplikasi berbasis
+framework.
+Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+1 x 50
+menit
+1, 2
+7 2, 4
+Pola desain umum (MVC, MVVM, Clean
+Architecture), modularisasi, dan pengelolaan state.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+1 x 50
+menit
+1, 2
+8 3
+Prinsip usability, navigasi, visual hierarchy, mobile
+interaction patterns, serta guideline UI (Material
+Design, Human Interface).
+1. Ceramah
+2. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+1 x 50
+menit
+1, 2
+9 3
+embuatan prototype low-fidelity dan high-fidelity;
+wireframe, mockup, dan tools prototyping.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+1 x 50
+menit
+1, 2
+10 3
+Teknik penyusunan wireframe, mockup, dan design
+specification untuk pengembangan aplikasi.
+1. Ceramah
+2. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+1 x 50
+menit
+1, 2
+11 4
+Client-server model, API gateway, komunikasi
+data, struktur backend untuk aplikasi mobile.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+1 x 50
+menit
+1, 3
+12 4
+Konsep API, REST, JSON/XML, endpoint,
+authentication.
+1. Ceramah
+2. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+1 x 50
+menit
+2, 3
+13 4
+Cloud computing, deployment model, mobile
+backend as a service (MBaaS), scalability, security.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Studi Kasus
+1 x 50
+menit
+2, 3
+14 4
+Integrasi API dengan mobile app,
+request-response cycle, error handling,
+middleware.
+1. Ceramah
+2. Kuis/Evaluasi
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+1 x 50
+menit
+2, 3
+15 4
+Perbedaan stateful vs stateless architecture,
+session management, token handling, dan
+dampaknya pada mobile.
+Ceramah
+1. Kehadiran/Keaktifan
+2. Kuis
+3. Presentasi
+1 x 50
+menit
+1, 3
+16
+1, 2, 3,
+4
+Tidak ada bahan kajian tambahan. Demonstrasi
+1. Kehadiran/Keaktifan
+2. Proyek
+3. UAS
+1 x 50
+menit
+1, 2, 3
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 20
+c. Tugas 10
+d. UTS 0
+e. UAS 15
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60145-Pengembangan Aplikasi Mobile (1 sks) = 44.8 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 1 360
+4 Membaca Referensi 0 0
+5 Term Paper 0 0
+6 Ceramah 12 1200
+7 Diskusi 0 0
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 7 1260
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 2820 menit
+Total dalam Jam 47 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Talukder, A. K., Ahmed H., Yavagal R.R.,. (2010). Mobile Computing: Technology, Application, and service creation, second edition. Tata McGraw-Hill
+1.
+Education.
+B'Far, Reza,. (2005). Mobile Computing Principles: Designing and Developing Mobile Applications with UML and XML. Cambridge University Press.
+2.
+Debashis De. (2015). Mobile Cloud Computing: Architectures, Algorithms and Applications. Chapman and Hall/CRC.
+3.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Dzul Fadli Rahman S.Kom., M.Sc.
+NIP: 199505112024061001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60145-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

@@ -1,0 +1,372 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Komunikasi Nirkabel/INF60147
+Jumlah SKS : 1
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Ahmad Awaluddin Baiti S.Pd.T., M.Pd., Ph.D.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membahas konsep, prinsip, dan teknologi dalam sistem komunikasi nirkabel yang digunakan pada berbagai aplikasi modern. Topik yang dikaji
+meliputi dasar-dasar komunikasi nirkabel, spektrum frekuensi, teknik modulasi, propagasi sinyal, arsitektur dan protokol jaringan nirkabel (Wi-Fi, Bluetooth, dan
+jaringan seluler), serta faktor-faktor yang memengaruhi kualitas sinyal. Mahasiswa juga mempelajari standar industri dan prinsip perancangan sistem komunikasi
+nirkabel sederhana, serta evaluasi kinerjanya berdasarkan parameter teknis. Melalui pembelajaran ini, mahasiswa diharapkan mampu memahami teori,
+menganalisis sistem, dan menerapkan prinsip desain yang sesuai dengan kebutuhan dan standar industri
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan prinsip dasar komunikasi nirkabel,
+termasuk spektrum frekuensi, modulasi, dan propagasi sinyal.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+2
+Mahasiswa mampu menganalisis arsitektur dan protokol jaringan
+nirkabel seperti Wi-Fi, Bluetooth, dan seluler.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+3
+Mahasiswa mampu merancang dan mengimplementasikan sistem
+komunikasi nirkabel sederhana menggunakan perangkat dan teknologi
+yang sesuai.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+4
+Mahasiswa mampu menguji dan mengevaluasi performa sistem
+komunikasi nirkabel berdasarkan parameter teknis dan standar industri.
+Lulusan memiliki pengetahuan mendalam tentang ilmu teknik yang diperlukan
+untuk mengimplementasikan sistem informasi, multimedia, atau jaringan
+komputer.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengenalan mata
+kuliah, kontrak
+perkuliahan, sejarah
+dan perkembangan
+komunikasi nirkabel,
+spektrum frekuensi.
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Mendengarkan penjelasan
+dosen, diskusi tentang aplikasi
+komunikasi nirkabel.
+Kehadiran, keaktifan,
+kemampuan
+memberi contoh.
+Kehadiran/Keaktifan
+1 x 50
+menit
+1, 2, 3
+2 1
+Prinsip dasar
+komunikasi nirkabel,
+regulasi spektrum
+1. Ceramah
+2. Kuis/Evaluasi
+3. Membaca
+Referensi
+Analisis regulasi spektrum
+Pemahaman konsep
+spektrum & regulasi
+1.
+Kehadiran/Keaktifan
+2. Kuis
+1 x 50
+menit
+1, 7, 8
+3 1
+Modulasi analog dan
+digital
+1. Ceramah
+2. Diskusi
+3. Tugas/Kerja
+Mandiri
+4. Membaca
+Referensi
+Membandingkan teknik
+modulasi
+Pemahaman jenis
+modulasi
+1. Kuis
+2. Tugas
+1 x 50
+menit
+1, 2
+4 1
+Propagasi sinyal,
+multipath, fading,
+interferensi
+1. Ceramah
+2. Diskusi
+3. Kuis/Evaluasi
+4. Membaca
+Referensi
+Menjelaskan faktor propagasi
+dari literatur teknis
+Kemampuan
+menjelaskan teori
+propagas
+Kuis
+1 x 50
+menit
+3
+5 2
+Arsitektur WiFi (IEEE
+802.11), evolusi Wi-Fi
+4/5/6
+Tugas/Kerja
+Mandiri
+Mahasiswa menganalisis kasus
+penggunaan Wi-Fi di lingkungan
+kampus/industri
+Mahasiswa dapat
+mengetahui kasus di
+lapangan serta
+mengetahui solusi
+yang tepat
+Studi Kasus
+1 x 50
+menit
+1, 2, 3, 4
+6 2
+Bluetooth & BLE:
+prinsip kerja & aplikasi
+Diskusi
+Mahasiswa mengkaji penerapan
+BLE dalam aplikasi nyata (IoT,
+kesehatan, dll)
+Mahasiswa dapat
+manganalisis aplikasi
+Studi Kasus
+1 x 50
+menit
+5, 6
+7 2
+Evolusi seluler
+(2G-5G), konsep dasar
+5G & menuju 6G
+1. Ceramah
+2. Diskusi
+3. Membaca
+Referensi
+Mahasiswa membandingkan
+generasi jaringan seluler
+Analisis
+perkembangan
+teknologi
+Tugas
+1 x 50
+menit
+1, 7
+8 1, 2
+Evaluasi teori minggu
+1-7
+Kuis/Evaluasi
+Mahasiswa menguasai konsep
+dasar & teknologi nirkabel
+Nilai UTS UTS
+1 x 50
+menit
+1, 2, 3, 4, 5,
+6, 7, 8, 9,
+10, 11, 12
+9 2
+Jaringan Adhoc, Mesh
+dan sensor network
+Diskusi
+Mahasiswa menganalisis studi
+kasus smart city berbasis mesh
+network
+Analisis Kasus Nyata Tugas
+1 x 50
+menit
+6, 7
+10 3
+IoT & LPWAN (LoRa,
+Sigfox, NB-IoT)
+1. Diskusi
+2. Membaca
+Referensi
+Mahasiswa membandingkan
+teknologi LPWAN
+Analisis
+perbandingan
+teknolog
+Studi Kasus
+1 x 50
+menit
+1, 7
+11 3
+Arsitektur jaringan 5G:
+Massive MIMO,
+beamforming, slicing
+1. Ceramah
+2. Membaca
+Referensi
+Mahasiswa memahami
+komponen penting jaringan 5G
+Pemahaman konsep
+standar 5G
+1.
+Kehadiran/Keaktifan
+2. Kuis
+1 x 50
+menit
+1, 7
+12 3
+Quality of Service
+(QoS), throughput,
+latency, reliability
+Diskusi
+Mahasiswa menganalisisQoS
+pada kasus nyata (streaming,
+gaming,telemedicine)
+Analisis kasus Studi Kasus
+1 x 50
+menit
+1, 3
+13 4
+Keamanan jaringan
+nirkabel (WiFi, BLE, 5G
+security)
+1. Diskusi
+2. Tugas/Kerja
+Mandiri
+Mahasiswa membahas isu
+keamanan pada sistem nirkabel
+Analisis risiko
+keamanan
+Studi Kasus
+1 x 50
+menit
+1, 3, 7
+14 4
+Emerging technologies:
+6G, satelit LEO, Wi-Fi 7
+1. Ceramah
+2. Membaca
+Referensi
+Mahasiswa memahami tren
+teknologi masa depan
+Kemampuan
+mengaitkan tren
+teknologi
+Tugas
+1 x 50
+menit
+1, 2, 7, 8
+15
+1, 2, 3,
+4
+Studi kasus aplikasi
+komunikasi nirkabel di
+industri/IoT
+Demonstrasi
+Mahasiswa mempresentasikan
+hasil analisis kasus nyata
+Kualitas presentasi &
+analisis
+Presentasi
+1 x 50
+menit
+1, 2, 6, 7
+16
+1, 2, 3,
+4
+Ujian teori akhir Kuis/Evaluasi
+Mahasiswa mengintegrasikan
+seluruh konsep komunikasi
+nirkabel
+Nilai ujian akhir UAS
+1 x 50
+menit
+1, 2, 3, 4, 5,
+6, 7, 8, 9,
+10, 11, 12
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 5
+b. Kuis 5
+c. Tugas 5
+d. UTS 15
+e. UAS 20
+2. Partisipatif
+a. Studi Kasus 50
+b. Team Based Project 0
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK INF60147-Komunikasi Nirkabel (1 sks) = 44.8 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 0 0
+2 Tugas/Kerja Mandiri 3 655
+3 Demonstrasi 1 50
+4 Membaca Referensi 8 215
+5 Term Paper 0 0
+6 Ceramah 7 320
+7 Diskusi 9 840
+8 Resitasi 0 0
+9 Kerja Lapangan 0 0
+10 Kuis/Evaluasi 4 415
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 2495 menit
+Total dalam Jam 41.58 jam
+Keterangan: Beban kerja mahasiswa kurang.
+F. REFERENSI
+Rappaport, T. S. (2014). *Wireless Communications: Principles and Practice* (2nd ed.). Prentice Hall.
+1.
+Stallings, W. (2021). *Wireless Communications & Networks* (2nd ed.). Pearson.
+2.
+Goldsmith, A. (2005). *Wireless Communications*. Cambridge University Press
+3.
+Molisch, A. F. (2011). *Wireless Communications* (2nd ed.). Wiley-IEEE Press.
+4.
+Theodore, S. Rappaport, Robert W. Heath Jr., & Jeffrey G. Andrews. (2018). *Millimeter Wave Wireless Communications*. Pearson.
+5.
+Misra, P., & Enge, P. (2011). *Global Positioning System: Signals, Measurements, and Performance* (2nd ed.). Ganga-Jamuna Press.
+6.
+IEEE 802.11 Standards for Wireless LANs - IEEE Standards Association.
+7.
+3GPP Specifications for LTE and 5G - 3rd Generation Partnership Project (3GPP)
+8.
+Peraturan Menteri Kominfo Republik Indonesia tentang Penggunaan Spektrum Frekuensi Radio.
+9.
+ITU Radio Regulations - International Telecommunication Union.
+10.
+Cisco Networking Academy: Wireless Networking Modules.
+11.
+NPTEL (National Programme on Technology Enhanced Learning) - Wireless Communication Lectures.
+12.
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Ahmad Awaluddin Baiti S.Pd.T., M.Pd., Ph.D.
+NIP: 198704142015041002
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-INF60147-2025-1-I
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+

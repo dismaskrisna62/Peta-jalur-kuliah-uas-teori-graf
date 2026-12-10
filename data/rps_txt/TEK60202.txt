@@ -1,0 +1,345 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI
+UNIVERSITAS NEGERI YOGYAKARTA
+FAKULTAS TEKNIK
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+RENCANA PEMBELAJARAN SEMESTER (RPS)
+Program Studi : TEKNOLOGI INFORMASI - S1
+Mata Kuliah/Kode : Proyek Kewirausahaan/TEK60202
+Jumlah SKS : 2
+Tahun Akademik : 2025
+Semester : 1
+Mata Kuliah Prasyarat : -
+Dosen Pengampu : Tika Novita Sari S.Pd., M.Cs.
+Bahasa Pengantar : Bahasa Indonesia
+A. DESKRIPSI MATA KULIAH
+Mata kuliah ini membekali mahasiswa dengan pengetahuan, keterampilan, dan sikap wirausaha berbasis nilai keberlanjutan, etika, dan tanggung jawab sosial-
+lingkungan. Pembelajaran mencakup pemahaman konsep dasar kewirausahaan, pengembangan entrepreneurial mindset, identifikasi dan analisis peluang usaha
+ramah lingkungan, perancangan model bisnis berkelanjutan, strategi pemasaran hijau, manajemen operasional dan tim, serta keterampilan pitching untuk menarik
+investor. Dengan pendekatan pembelajaran berbasis proyek (project-based learning), mahasiswa akan mengintegrasikan prinsip inovasi, teknologi digital, dan
+green technology untuk menghasilkan ide produk/jasa kewirausahaan hijau. Proyek ini diwujudkan dalam bentuk prototipe dan dipresentasikan secara profesional
+melalui bazar kewirausahaan.
+B. CAPAIAN PEMBELAJARAN LULUSAN (CPL) DAN CAPAIAN PEMBELAJARAN MATA KULIAH (CPMK)
+Nomor Capaian Pembelajaran Mata Kuliah (CPMK) Capaian Pembelajaran Lulusan (CPL)
+1
+Mahasiswa mampu menjelaskan konsep dasar kewirausahaan hijau dan
+pentingnya keberlanjutan dalam dunia usaha berbasis nilai sosial, etika, dan
+tanggung jawab lingkungan.
+Lulusan mampu menunjukkan ketaatannya kepada Tuhan Yang Maha
+Esa dalam melaksanakan tanggung jawabnya, berperan sebagai
+warga negara yang bangga dan cinta tanah air, sehat jasmani dan
+rohani.
+2
+Mahasiswa mampu mengidentifikasi dan menganalisis peluang usaha ramah
+lingkungan dengan mengintegrasikan prinsip inovasi dan pemanfaatan teknologi
+digital.
+Lulusan mampu menunjukkan kinerja yang independen, berkualitas,
+dan dapat terukur.
+3
+Mahasiswa mampu merancang model bisnis berkelanjutan berbasis green
+technology dengan pendekatan kreatif, kolaboratif, dan interdisipliner.
+Lulusan mampu menerapkan pengetahuan dan keterampilan yang
+dimiliki untuk mengambil keputusan yang tepat dalam menyelesaikan
+suatu permasalahan pekerjaan.
+4
+Mahasiswa mampu menerapkan dan mempresentasikan ide produk/jasa
+kewirausahaan hijau dalam bentuk proyek nyata dan bazar kewirausahaan secara
+profesional.
+Lulusan mampu menganalisis isu dan permasalahan terkini untuk
+menyediakan solusi dalam pemanfaatan teknologi.
+C. KEGIATAN PERKULIAHAN:
+Minggu
+Ke-
+CPMK Bahan Kajian
+Bentuk/ Metode
+Pembelajaran
+Pengalaman Belajar Indikator Penilaian Teknik Penilaian Waktu Referensi
+(1) (2) (3) (4) (5) (6) (7) (8) (9)
+1 1
+Pengantar
+kewirausahaan hijau &
+sustainability
+1. Ceramah
+2. Diskusi
+Memahami konsep
+dasar green
+entrepreneurship
+Mampu menjelaskan
+konsep kewirausahaan
+hijau
+1.
+Kehadiran/Keaktifan
+2. Kuis
+2 x 50
+menit
+1, 2
+2 1
+Konsep nilai sosial,
+etika & tanggung jawab
+lingkungan
+1. Ceramah
+2. Diskusi
+Mengkaji contoh bisnis
+hijau sukses dari
+referensi
+Mampu mengidentifikasi
+nilai etika & sosial dalam
+usaha hijau
+Tugas
+2 x 50
+menit
+1, 2
+3 2
+Brainstorming peluang
+usaha hijau
+1. Diskusi
+2. Membaca Referensi
+Menghasilkan 5-10 ide
+bisnis hijau per
+kelompok
+Mampu menghasilkan ide
+usaha berbasis dampak
+lingkungan
+Tugas
+2 x 50
+menit
+1, 2
+4 2
+Analisis peluang usaha
+(market scanning,
+customer needs)
+1. Diskusi
+2. Eksperimen/Praktek
+Melakukan riset pasar
+sederhana
+Mampu menganalisis
+peluang berdasarkan
+kebutuhan pasar
+1. Tugas
+2. Studi Kasus
+2 x 50
+menit
+1, 2
+5 2
+Validasi ide bisnis &
+pengambilan
+keputusan memilih 1
+produk
+1. Diskusi
+2. Demonstrasi
+Melakukan customer
+validation
+Mampu memilih ide terbaik
+berdasarkan data
+Presentasi
+2 x 50
+menit
+1, 2
+6 3
+Perancangan konsep
+produk dan
+perhitungan biaya awal
+1. Demonstrasi
+2. Eksperimen/Praktek
+Mendesain prototipe
+awal produk hijau
+Mampu merancang konsep
+produk yang layak
+1. Tugas
+2. Proyek
+2 x 50
+menit
+1, 2
+7 3, 4
+Mulai Produksi:
+perencanaan bahan,
+proses produksi hijau
+1. Eksperimen/Praktek
+2. Kerja Lapangan
+Membeli bahan,
+memulai produksi tahap
+1
+Mampu memulai proses
+produksi secara efisien &
+ramah lingkungan
+Proyek
+2 x 50
+menit
+1, 2
+8 4
+Produksi tahap 2 &
+pengujian kualitas
+produk
+Eksperimen/Praktek
+Memperbaiki kualitas
+produk setelah uji coba
+Mampu menghasilkan
+produk yang siap dijual
+Proyek
+2 x 50
+menit
+1, 2
+9 4
+Branding produk dan
+strategi pemasaran
+digital
+1. Diskusi
+2. Demonstrasi
+Mendesain logo,
+kemasan, leaflet, konten
+online
+Mampu membuat identitas
+brand berkelanjutan
+1. Tugas
+2. Presentasi
+2 x 50
+menit
+1, 2
+10 4
+Penjualan awal (soft
+selling)
+Eksperimen/Praktek
+Melakukan penjualan
+online/offline skala kecil
+Mampu melakukan
+penjualan dengan strategi
+efektif
+Proyek
+2 x 50
+menit
+1, 2
+11 4
+Perbaikan produk &
+peningkatan produksi
+Eksperimen/Praktek
+Memperbaiki produk
+berdasarkan feedback
+pelanggan
+Mampu menerapkan iterasi
+produk
+Proyek
+2 x 50
+menit
+1, 2
+12 3, 4
+Perhitungan keuangan,
+pricing, margin, break-
+even
+1. Ceramah
+2. Eksperimen/Praktek
+Membuat perhitungan
+harga jual & BEP
+Mampu menyusun laporan
+keuangan sederhana
+Tugas
+2 x 50
+menit
+1, 2
+13 4
+Persiapan bazar:
+display, strategi
+penjualan, teamwork
+1. Diskusi
+2. Demonstrasi
+Menyiapkan booth,
+materi promosi, simulasi
+penjualan
+Mampu menyiapkan materi
+bazar secara profesional
+1. Presentasi
+2. Proyek
+2 x 50
+menit
+1, 2
+14 4
+Gladi bersih presentasi
+& teknik komunikasi
+bisnis
+1. Diskusi
+2. Demonstrasi
+Latihan pitching &
+penjualan
+Mampu mempresentasikan
+produk
+Presentasi
+2 x 50
+menit
+1, 2
+15 4
+Bazar Proyek
+Kewirausahaan
+Kerja Lapangan
+Menjual produk di bazar,
+interaksi pelanggan
+langsung
+Mampu memasarkan
+produk secara profesional
+Proyek
+2 x 50
+menit
+1, 2
+16 4
+Evaluasi & Refleksi
+Proyek
+Diskusi
+Menyampaikan laporan
+akhir & pembelajaran
+Mampu mengevaluasi
+keberhasilan proyek secara
+komprehensif
+1. Presentasi
+2. UAS
+2 x 50
+menit
+1, 2
+D. KOMPONEN PENILAIAN:
+Nomor Teknik Penilaian Persentase Bobot Penilaian
+1. Kognitif
+a. Kehadiran 10
+b. Kuis 0
+c. Tugas 20
+d. UTS 10
+e. UAS 10
+2. Partisipatif
+a. Studi Kasus 0
+b. Team Based Project 50
+TOTAL 100
+E. BEBAN KERJA MAHASISWA
+Beban kerja ideal untuk 1 sks = 2,8 jam per minggu, atau 44,8 jam per semester.
+Beban kerja ideal untuk MK TEK60202-Proyek Kewirausahaan (2 sks) = 89.6 jam per semester.
+No Metode Pembelajaran Jumlah (frekuensi) Workload (dalam menit)
+1 Eksperimen/Praktek 7 1480
+2 Tugas/Kerja Mandiri 0 0
+3 Demonstrasi 5 500
+4 Membaca Referensi 1 100
+5 Term Paper 0 0
+6 Ceramah 3 260
+7 Diskusi 9 1600
+8 Resitasi 0 0
+9 Kerja Lapangan 2 1200
+10 Kuis/Evaluasi 0 0
+TOTAL Beban Kerja Mahasiswa (16 pertemuan) 5140 menit
+Total dalam Jam 85.67 jam
+Keterangan: Beban kerja mahasiswa memenuhi.
+F. REFERENSI
+Mellor, R. B. et al. (2009). Entrepreneurship for everyone: A student textbook. SAGE Publications Ltd.
+1.
+Scott, J. T. (2017). The entrepreneur's guide to building a successful business (2nd ed.): With collective advice from seasoned practitioners. EFMD. ISBN:
+2.
+978-0-9818-2601-1
+Mengetahui,
+Ketua Jurusan/Koorprodi
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+PROGRAM STUDI TEKNOLOGI INFORMASI - S1
+KODE PRODI: 53714
+Yogyakarta, 1 September 2025
+Dosen Pengampu,
+[dokumen disahkan secara elektronik melalui Sistem RPS UNY]
+Tika Novita Sari S.Pd., M.Cs.
+NIP: 199211072024062001
+Dokumen Elektronik Sistem RPS Universitas Negeri Yogyakarta
+Dokumen ini diterbitkan secara elektronik melalui Sistem RPS Universitas Negeri Yogyakarta. Dokumen dinyatakan VALID selama data pada sistem belum
+mengalami perubahan.
+Nomor Dokumen : RPS-53714-TEK60202-2025-1-I.1
+Status : VALID
+Tanggal Cetak : 02 September 2026 09:31 WIB
+
