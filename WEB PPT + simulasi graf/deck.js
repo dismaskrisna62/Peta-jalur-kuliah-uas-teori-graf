@@ -665,7 +665,7 @@
         <div><dt>SKS</dt><dd>${n.sks}</dd></div>
         <div><dt>Tertahan bila gagal</dt><dd>${n.blocking} MK / ${n.blocking_sks} SKS</dd></div>
         <div><dt>Kompleksitas</dt><dd>${n.kompleksitas} <small>(${n.kompleksitas_sks} berbobot SKS)</small></dd></div>
-        <div><dt>Reverse PageRank</dt><dd>${n.pagerank_rev.toFixed(4).replace(".", ",")} <small>(peringkat ${PRANK[n.kode]} dari ${D.nodes.length})</small></dd></div>
+        <div><dt>PageRank (graf terbalik)</dt><dd>${n.pagerank_rev.toFixed(4).replace(".", ",")} <small>(peringkat ${PRANK[n.kode]} dari ${D.nodes.length})</small></dd></div>
         <div><dt>Prasyarat / dibutuhkan</dt><dd>${n.in_degree} / ${n.out_degree} MK</dd></div>
       </dl>
       `;
