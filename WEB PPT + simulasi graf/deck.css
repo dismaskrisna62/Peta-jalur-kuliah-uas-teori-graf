@@ -342,3 +342,50 @@ svg.dg .lbl { font-weight: 700; }
   .amb { display: none; }
   .live iframe { display: none; }
 }
+
+/* ===== Paket A/B: link lampiran, tooltip MK, QR, pencarian Ctrl+K (lapisan tampilan saja) ===== */
+.lnk { color: var(--blue); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+.lnk:hover { color: var(--navy); }
+.dg .nd[data-tip] { cursor: help; }
+#tip { position: fixed; z-index: 45; max-width: 340px; padding: 10px 14px; border-radius: 10px; background: #021F3D; color: #fff;
+  font: 400 13px/1.45 Poppins, sans-serif; white-space: pre-line; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); pointer-events: none;
+  opacity: 0; transition: opacity .12s; }
+#tip.on { opacity: 1; }
+#tip::first-line { font-weight: 700; color: var(--cyan); }
+.qr-card { background: #fff; border-radius: 28px; padding: 30px 30px 24px; display: flex; flex-direction: column; align-items: center; gap: 14px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .35); }
+.qr-svg { width: 100%; height: auto; aspect-ratio: 1; display: block; padding: 6px; }
+.qr-cap { color: var(--navy); font: 700 22px/1.25 Poppins; text-align: center; margin: 0; }
+.qr-url { color: var(--blue); font: 400 16px Poppins; margin: 0; }
+#search { position: fixed; inset: 0; z-index: 60; background: rgba(1, 18, 36, .66); display: none; align-items: flex-start; justify-content: center; padding-top: 9vh; }
+#search.open { display: flex; }
+#search .sbox { width: min(980px, 94vw); max-height: 80vh; display: flex; flex-direction: column; background: #fff; border-radius: 16px; overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .45); font-family: Poppins, sans-serif; color: #10263F; }
+#search .shead { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-bottom: 1px solid #E3EBF2; }
+#search input { flex: 1; border: 0; outline: 0; font: 400 19px Poppins; color: #033C73; background: none; }
+#search kbd { font: 700 12px Poppins; color: #6B7F93; border: 1px solid #D5DFE8; border-radius: 6px; padding: 2px 8px; }
+#search .sbody { display: grid; grid-template-columns: 340px 1fr; min-height: 0; flex: 1; }
+#s-list { list-style: none; margin: 0; padding: 6px; overflow: auto; max-height: 62vh; border-right: 1px solid #E3EBF2; }
+#s-list li { padding: 8px 12px; border-radius: 8px; cursor: pointer; display: flex; flex-direction: column; }
+#s-list li b { font-size: 14px; color: #033C73; }
+#s-list li small { font-size: 12px; color: #6B7F93; }
+#s-list li[aria-selected="true"] { background: #E6F6FB; }
+#s-list li.none { color: #6B7F93; cursor: default; }
+#s-det { padding: 22px 26px; overflow: auto; max-height: 62vh; }
+#s-det .s-kode { margin: 0; font: 700 13px Poppins; color: #02A2D7; letter-spacing: .04em; }
+#s-det h3 { margin: 4px 0 0; font: 700 26px/1.15 Poppins; color: #033C73; }
+#s-det .s-en { margin: 2px 0 0; font-style: italic; color: #6B7F93; font-size: 14px; }
+#s-det dl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; margin: 14px 0 0; }
+#s-det dl div { background: #F3F8FB; border-radius: 10px; padding: 10px 14px; }
+#s-det dt { font-size: 12px; color: #6B7F93; }
+#s-det dd { margin: 2px 0 0; font-weight: 700; font-size: 17px; color: #033C73; }
+#s-det dd small { font-weight: 400; font-size: 12px; color: #6B7F93; }
+#s-det .s-dmp { margin: 14px 0 0; padding: 12px 14px; border-radius: 10px; border: 1px solid #E3EBF2; font-size: 15px; }
+#s-det .s-dmp span:first-child { display: block; font-size: 12px; color: #6B7F93; margin-bottom: 2px; }
+#s-det .ok { color: #0F8A5F; } #s-det .bad { color: #D2452F; } #s-det .t-muted { color: #6B7F93; font-weight: 400; }
+#s-det .s-act { display: flex; gap: 10px; margin-top: 14px; }
+#s-det .s-act button { border: 0; border-radius: 999px; padding: 10px 20px; cursor: pointer; font: 700 14px Poppins; background: #033C73; color: #fff; }
+#s-det .s-act button + button { background: #09D1D7; color: #033C73; }
+#search .sfoot { margin: 0; padding: 8px 18px; font-size: 12px; color: #6B7F93; border-top: 1px solid #E3EBF2; }
+@media (max-width: 700px) { #search .sbody { grid-template-columns: 1fr; } #s-list { max-height: 30vh; border-right: 0; border-bottom: 1px solid #E3EBF2; } }
+@media print { #tip, #search { display: none !important; } }

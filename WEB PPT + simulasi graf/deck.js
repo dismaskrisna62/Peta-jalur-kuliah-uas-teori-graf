@@ -97,8 +97,10 @@
     ["Total SKS pasti > 150", "jatah pilihan semester 5 tidak bisa pas"]]
     .map(([a, b], i) => `<div class="row" style="gap:26px;height:125px"><span class="badge" style="width:60px;height:60px;font-size:24px">${i + 1}</span><div><p class="b t-cyan" style="font-size:25px">${a}</p><p style="font-size:21px;margin-top:6px">${b}</p></div></div>`).join(""));
 
-  fill("berkas", [["Syntax program", "scripts/ (01–07) · [link]"], ["Database", "data/ (CSV + GEXF) · [link]"], ["Simulasi web", "sim/ · [link]"], ["Data asli", "ti.ft.uny.ac.id/id/kurikulum"]]
-    .map(([a, b], i) => `<div class="row" style="gap:22px;height:110px"><span class="badge" style="width:58px;height:58px;background:${C.navy};color:${C.cyan}">${i + 1}</span><div><p class="b t-navy" style="font-size:24px">${a}</p><p style="font-size:20px">${b}</p></div></div>`).join(""));
+  const REPO = "https://github.com/dismaskrisna62/Peta-jalur-kuliah-uas-teori-graf";
+  fill("berkas", [["Syntax program", "scripts/ (01–07) · GitHub", REPO + "/tree/main/scripts"], ["Database", "data/ (CSV + GEXF) · GitHub", REPO + "/tree/main/data"],
+    ["Simulasi web", "sim/ · buka simulasi", "./sim/index.html"], ["Data asli", "ti.ft.uny.ac.id/id/kurikulum", "https://ti.ft.uny.ac.id/id/kurikulum"]]
+    .map(([a, b, u], i) => `<div class="row" style="gap:22px;height:110px"><span class="badge" style="width:58px;height:58px;background:${C.navy};color:${C.cyan}">${i + 1}</span><div><p class="b t-navy" style="font-size:24px">${a}</p><p style="font-size:20px"><a class="lnk" href="${u}" target="_blank" rel="noopener">${b} ↗</a></p></div></div>`).join(""));
 
   fill("pustaka", [["Heileman dkk. (2018)", "Curricular analytics. arXiv:1811.09676"],
     ["Stavrinides & Zuev (2023)", "Course-prerequisite networks for analyzing and understanding academic curricula. Applied Network Science, 8, 19"],
@@ -125,7 +127,7 @@
     return `<text x="${x}" y="${y0}" font-size="${size}" fill="${o.color || C.navy}" font-weight="${o.bold === false ? 400 : 700}" text-anchor="${o.align || "middle"}" dominant-baseline="${o.base || "central"}" ${o.italic ? 'font-style="italic"' : ""}>${lines.map((l, i) =>
       `<tspan x="${x}" dy="${i ? lh : 0}" ${i && o.sub ? `font-size="${size * 0.78}" font-weight="400"` : ""}>${esc(l)}</tspan>`).join("")}</text>`;
   };
-  const node = (x, y, w, h, t, o = {}) => `<g class="nd ${o.cls || ""}" ${o.s ? `data-s="${o.s}"` : ""}><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${o.r ?? h / 2}" fill="${o.fill || C.ice}" ${o.stroke ? `stroke="${o.stroke}" stroke-width="${pt(o.sw || 2)}"` : ""}/>${txt(x + w / 2, y + h / 2, t, { size: o.size || 12, color: o.color || C.navy, anchorMid: true, sub: o.sub !== false })}</g>`;
+  const node = (x, y, w, h, t, o = {}) => `<g class="nd ${o.cls || ""}" ${o.s ? `data-s="${o.s}"` : ""} ${o.tip ? `data-tip="${esc(o.tip)}"` : ""}><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${o.r ?? h / 2}" fill="${o.fill || C.ice}" ${o.stroke ? `stroke="${o.stroke}" stroke-width="${pt(o.sw || 2)}"` : ""}/>${txt(x + w / 2, y + h / 2, t, { size: o.size || 12, color: o.color || C.navy, anchorMid: true, sub: o.sub !== false })}</g>`;
   // sisi digambar dengan stroke-dashoffset (pathLength=1); kepala panah dipasang setelah garis selesai
   const line = (pts, o = {}) => {
     const mk = o.head === false ? "" : `MARK(${o.color || C.cyan})`;
@@ -150,6 +152,12 @@
     return svg([0, 0, 8.43, 11.25], b, [C.cyan]);
   };
 
+  // tooltip kotak MK (slide 4 & 12): data diambil dari dataset simulasi yang sama
+  const BYNAME = Object.fromEntries(D.nodes.map((n) => [n.nama.toLowerCase(), n]));
+  const tipOf = (label) => {
+    const n = BYNAME[String(label).replace(/\n/g, " ").replace(/\s*(\+ praktik|· gagal)$/, "").trim().toLowerCase()];
+    return n ? `${n.nama} · ${n.kode}\nSemester ${n.semester} · ${n.sks} SKS · ${n.status}\nBila gagal menahan ${n.blocking} MK / ${n.blocking_sks} SKS` : "";
+  };
   const DAG_NODES = { LOG: [0, 0, "Logika"], ELD: [0, 1, "Elektronika Digital"], P1: [0, 2, "Pemrograman 1"], KD: [0, 3, "Kalkulus\nDiferensial"],
     SD: [1, 0.5, "Struktur Diskret"], P2: [1, 2, "Pemrograman 2"], KI: [1, 3, "Kalkulus Integral"], STD: [1, 4, "Struktur Data"],
     TG: [2, 0.5, "Teori Graf dan\nAplikasinya"], PV: [2, 1.6, "Pemrograman\nVisual"], ALG: [2, 3.5, "Algoritma\nPemrograman"],
@@ -170,7 +178,7 @@
     for (let i = 0; i < 4; i++) b += txt(x0 + i * (cw + gx) + cw / 2, 1.35, `SEMESTER ${i + 1}`, { size: 12, color: C.sky });
     for (const [k, [c, r]] of Object.entries(DAG_NODES)) pos[k] = [x0 + c * (cw + gx), 1.8 + r * 1.25, cw, 0.95];
     b += grp(1, DAG_EDGES.map(([a, c, w]) => line(route(pos, a, c, 0.21), { color: C.cyan, w: 1 + 5 * w })).join(""));
-    for (const [k, v] of Object.entries(DAG_NODES)) b += node(...pos[k], v[2], { size: 11, r: 0.16, sub: false });
+    for (const [k, v] of Object.entries(DAG_NODES)) b += node(...pos[k], v[2], { size: 11, r: 0.16, sub: false, tip: tipOf(v[2]) });
     b += grp(2, `<rect x="11.35" y="8.25" width="8.15" height="1.95" rx="0.2" fill="${C.navy2}"/>` + node(11.7, 8.5, 1.6, 0.6, "Simpul", { size: 12, r: 0.14 })
       + txt(13.55, 8.8, "mata kuliah, bobot = SKS", { size: 15, color: "#fff", bold: false, align: "start" })
       + line([[11.7, 9.55], [13.3, 9.55]], { color: C.cyan, w: 6, head: false }) + line([[11.7, 9.95], [13.3, 9.95]], { color: C.cyan, w: 1.5, head: false })
@@ -222,7 +230,7 @@
     const pos = Object.fromEntries(Object.entries(n).map(([k, [x, s]]) => [k, [x, ys[s], W, H]]));
     let b = txt(0.8, 0.75, "JIKA PEMROGRAMAN 1 GAGAL", { size: 15, color: C.cyan, align: "start" });
     for (const [s, y] of Object.entries(ys)) b += txt(0.75, y + H / 2, `Smt ${s}`, { size: 14, color: C.sky, align: "start" });
-    b += node(...pos.P1, "Pemrograman 1", { fill: C.cyan, size: 15, r: 0.2 });
+    b += node(...pos.P1, "Pemrograman 1", { fill: C.cyan, size: 15, r: 0.2, tip: tipOf("Pemrograman 1") });
     const E = [["P1", "P2", 1], ["P1", "ALG", 1], ["P2", "PV", 2], ["P2", "APL", 2], ["PV", "PAM", 3], ["APL", "PSBO", 3]];
     const lv = { 1: "", 2: "", 3: "" };
     for (const [a, c, s] of E) {
@@ -234,8 +242,8 @@
       lv[s] += line(p, { color: C.orange, w: 2.5 });
     }
     lv[3] += line([[A + W, 1.6], [8.15, 1.6], [8.15, ys[5] + H / 2], [B + W, ys[5] + H / 2]], { color: C.orange, w: 2.5 });
-    lv[1] += node(...pos.P1, "Pemrograman 1 · gagal", { fill: C.red, color: "#fff", size: 15, r: 0.2 });
-    [["P2", 1], ["ALG", 1], ["PV", 2], ["APL", 2], ["PAM", 3], ["SCR", 3], ["PSBO", 3]].forEach(([k, s]) => { lv[s] += node(...pos[k], n[k][2], { fill: C.orange, size: 13, r: 0.2 }); });
+    lv[1] += node(...pos.P1, "Pemrograman 1 · gagal", { fill: C.red, color: "#fff", size: 15, r: 0.2, tip: tipOf("Pemrograman 1") });
+    [["P2", 1], ["ALG", 1], ["PV", 2], ["APL", 2], ["PAM", 3], ["SCR", 3], ["PSBO", 3]].forEach(([k, s]) => { lv[s] += node(...pos[k], n[k][2], { fill: C.orange, size: 13, r: 0.2, tip: tipOf(n[k][2]) }); });
     lv[3] += node(0.8, 9.95, 7.2, 0.8, "12 MK · 22 SKS ikut tertahan", { fill: C.cyan, size: 17, r: 0.4 });
     return svg([0, 0, 8.43, 11.25], b + grp(1, lv[1]) + grp(2, lv[2]) + grp(3, lv[3]), [C.orange]);
   };
@@ -604,9 +612,89 @@
     grid.classList.add("open");
   }
 
+
+  // ------------------------------------------------------------------ tooltip kotak MK (slide 4 & 12), hanya tampilan
+  const tipEl = document.createElement("div"); tipEl.id = "tip"; document.body.appendChild(tipEl);
+  $("#deck").addEventListener("pointerover", (e) => {
+    const g = e.target.closest && e.target.closest(".nd[data-tip]");
+    if (!g) { tipEl.classList.remove("on"); return; }
+    tipEl.textContent = g.dataset.tip; tipEl.classList.add("on");
+    const r = g.getBoundingClientRect();
+    tipEl.style.left = Math.min(innerWidth - tipEl.offsetWidth - 8, Math.max(8, r.left + r.width / 2 - tipEl.offsetWidth / 2)) + "px";
+    tipEl.style.top = (r.top - tipEl.offsetHeight - 10 < 8 ? r.bottom + 10 : r.top - tipEl.offsetHeight - 10) + "px";
+  });
+  $("#deck").addEventListener("pointerleave", () => tipEl.classList.remove("on"));
+
+  // ------------------------------------------------------------------ cari MK cepat (Ctrl+K), memakai dataset simulasi
+  const srch = $("#search"), sIn = $("#s-in"), sList = $("#s-list"), sDet = $("#s-det");
+  const PRANK = Object.fromEntries([...D.nodes].sort((a, b) => b.pagerank_rev - a.pagerank_rev).map((n, i) => [n.kode, i + 1]));
+  const KONS = (k) => (D.konsentrasi[k] ? D.konsentrasi[k].label : k);
+  const norm = (t) => String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  let sHits = [], sAct = 0;
+  function dampak(k) {
+    const r = D.simulasi_tunggal.filter((x) => x.kode === k);
+    if (!r.length) return `<span class="t-muted">Tidak ada di rencana studi bawaan, jadi tidak disimulasikan.</span>`;
+    const worst = r.reduce((a, b) => (b.keterlambatan > a.keterlambatan ? b : a));
+    const where = r.map((x) => KONS(x.konsentrasi)).join(", ");
+    if (!worst.keterlambatan) return `<b class="ok">Tetap lulus semester 8</b> <span class="t-muted">(rencana ${esc(where)})</span>`;
+    return `<b class="bad">Lulus semester ${worst.semester_lulus} · +${worst.keterlambatan}</b> <span class="t-muted">· ${worst.mk_bergeser} MK bergeser (rencana ${esc(where)})</span>`;
+  }
+  function sRender() {
+    const q = norm(sIn.value.trim());
+    sHits = D.nodes.map((n) => {
+      const a = norm(n.nama), k = norm(n.kode), e = norm(n.nama_en || "");
+      const sc = !q ? 3 : k.startsWith(q) || a.startsWith(q) ? 0 : a.includes(" " + q) ? 1 : a.includes(q) || k.includes(q) || e.includes(q) ? 2 : -1;
+      return [sc, n];
+    }).filter(([sc]) => sc >= 0).sort((x, y) => x[0] - y[0] || x[1].semester - y[1].semester || x[1].nama.localeCompare(y[1].nama)).map(([, n]) => n);
+    sAct = Math.min(sAct, Math.max(0, sHits.length - 1));
+    sList.innerHTML = sHits.length ? sHits.map((n, i) => `<li role="option" data-i="${i}" aria-selected="${i === sAct}"><b>${esc(n.nama)}</b><small>${n.kode} · Smt ${n.semester} · ${n.sks} SKS</small></li>`).join("")
+      : `<li class="none">Tidak ada mata kuliah yang cocok.</li>`;
+    sShow();
+  }
+  function sShow() {
+    $$("#s-list li[data-i]").forEach((li) => li.setAttribute("aria-selected", String(+li.dataset.i === sAct)));
+    const cur = $(`#s-list li[data-i="${sAct}"]`); if (cur) cur.scrollIntoView({ block: "nearest" });
+    const n = sHits[sAct];
+    if (!n) { sDet.innerHTML = ""; return; }
+    const kel = n.konsentrasi === "wajib" ? "Wajib" : n.konsentrasi === "umum" ? n.status : `Pilihan ${KONS(n.konsentrasi)}`;
+    sDet.innerHTML = `<p class="s-kode">${n.kode} · ${esc(kel)}</p><h3>${esc(n.nama)}</h3>${n.nama_en ? `<p class="s-en">${esc(n.nama_en)}</p>` : ""}
+      <div class="s-act"><button data-a="peta">Buka di Peta</button><button data-a="gagal">Simulasikan Gagal</button></div>
+      <p class="s-dmp"><span>Dampak kelulusan bila gagal</span>${dampak(n.kode)}</p>
+      <dl>
+        <div><dt>Semester</dt><dd>${n.semester} (${n.semester % 2 ? "gasal" : "genap"})</dd></div>
+        <div><dt>SKS</dt><dd>${n.sks}</dd></div>
+        <div><dt>Tertahan bila gagal</dt><dd>${n.blocking} MK / ${n.blocking_sks} SKS</dd></div>
+        <div><dt>Kompleksitas</dt><dd>${n.kompleksitas} <small>(${n.kompleksitas_sks} berbobot SKS)</small></dd></div>
+        <div><dt>Reverse PageRank</dt><dd>${n.pagerank_rev.toFixed(4).replace(".", ",")} <small>(peringkat ${PRANK[n.kode]} dari ${D.nodes.length})</small></dd></div>
+        <div><dt>Prasyarat / dibutuhkan</dt><dd>${n.in_degree} / ${n.out_degree} MK</dd></div>
+      </dl>
+      `;
+  }
+  function sAction(a) {
+    const n = sHits[sAct]; if (!n) return;
+    const kons = D.konsentrasi[n.konsentrasi] ? `&kons=${n.konsentrasi}` : "";
+    closeSearch();
+    if (a === "peta") openSim(`tab=graf&view=semua${kons}&pin=${n.kode}`, n.nama);
+    else openSim(`tab=cek${kons}&sem=${n.semester}&gagal=${n.kode}`, `${n.nama} gagal`);
+  }
+  function openSearch() { srch.classList.add("open"); sIn.value = ""; sAct = 0; sRender(); setTimeout(() => sIn.focus(), 0); }
+  function closeSearch() { srch.classList.remove("open"); sIn.blur(); }
+  sIn.addEventListener("input", () => { sAct = 0; sRender(); });
+  sIn.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); sAct = Math.max(0, Math.min(sHits.length - 1, sAct + (e.key === "ArrowDown" ? 1 : -1))); sShow(); }
+    else if (e.key === "Enter") { e.preventDefault(); sAction(e.shiftKey ? "gagal" : "peta"); }
+  });
+  sList.addEventListener("mousemove", (e) => { const li = e.target.closest("li[data-i]"); if (li && +li.dataset.i !== sAct) { sAct = +li.dataset.i; sShow(); } });
+  sList.addEventListener("click", (e) => { const li = e.target.closest("li[data-i]"); if (li) { sAct = +li.dataset.i; sShow(); sIn.focus(); } });
+  sDet.addEventListener("click", (e) => { const b = e.target.closest("button[data-a]"); if (b) sAction(b.dataset.a); });
+  srch.addEventListener("click", (e) => { if (e.target === srch) closeSearch(); });
+  $("#b-search").onclick = openSearch;
+
   // ------------------------------------------------------------------ input
   addEventListener("keydown", (e) => {
+    if (srch.classList.contains("open")) { if (e.key === "Escape") { e.preventDefault(); closeSearch(); } else if ((e.ctrlKey || e.metaKey) && (e.key === "k" || e.key === "K")) e.preventDefault(); return; }
     if (ov.classList.contains("open")) { if (e.key === "Escape") closeSim(); return; }
+    if ((e.ctrlKey || e.metaKey) && (e.key === "k" || e.key === "K")) { e.preventDefault(); grid.classList.remove("open"); openSearch(); return; }
     if (grid.classList.contains("open")) { if (e.key === "Escape" || e.key === "o" || e.key === "O") grid.classList.remove("open"); return; }
     if (["ArrowRight", "PageDown", " ", "Enter"].includes(e.key)) { e.preventDefault(); next(); }
     else if (["ArrowLeft", "PageUp", "Backspace"].includes(e.key)) { e.preventDefault(); prev(); }
@@ -627,6 +715,7 @@
   $("#b-next").onclick = next; $("#b-prev").onclick = prev;
   $("#b-grid").onclick = openGrid; $("#b-full").onclick = toggleFull;
 
+  addEventListener("hashchange", () => { const n = parseInt(location.hash.slice(1), 10); if (Number.isFinite(n) && n - 1 !== cur) go(n - 1); });
   const start = parseInt(location.hash.slice(1), 10);
   go(Number.isFinite(start) ? start - 1 : 0);
   window.__DECK__ = { go, next, prev, get cur() { return cur; }, get step() { return step; } };
